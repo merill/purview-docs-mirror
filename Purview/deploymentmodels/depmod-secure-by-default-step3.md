@@ -1,51 +1,40 @@
 ---
-layout: Conceptual
 title: 'Step 3: Expand protection to your entire Microsoft 365 data estate - Secure by default with Microsoft Purview | Microsoft Learn'
+description: Securing by default - Step 3 - Expand to your entire Microsoft 365 data estate.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-secure-by-default-step3
+platformId: 3c3bb0a6-d4e3-4566-d4b6-5eddb52d6816
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: maximebombardier
+ms.author: maximeb
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Securing by default - Step 3 - Expand to your entire Microsoft 365 data estate.
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: maximeb
-ms.date: 2026-09-11T00:00:00.0000000Z
+ms.date: 2026-09-11T00:00:00Z
 audience: ITPro
 ms.topic: best-practice
 ms.service: purview
-ms.collection:
-- purview-deployment-models
+ms.collection: purview-deployment-models
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1028
-locale: en-us
 document_id: 439d54b2-803f-1b33-791d-1751d9a2293c
 document_version_independent_id: 439d54b2-803f-1b33-791d-1751d9a2293c
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-secure-by-default-step3.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploymentmodels/depmod-secure-by-default-step3
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/deploymentmodels/depmod-secure-by-default-step3.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 3c3bb0a6-d4e3-4566-d4b6-5eddb52d6816
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-secure-by-default-step3.md
 ---
 
-# Step 3: Expand protection to your entire Microsoft 365 data estate - Secure by default with Microsoft Purview | Microsoft Learn
+# Step 3: Expand protection to your entire Microsoft 365 data estate - Secure by default with Microsoft Purview
 
 This guide is divided into four steps:
 

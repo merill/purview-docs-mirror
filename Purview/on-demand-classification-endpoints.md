@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Get started with on-demand classification for endpoints - Microsoft Purview | Microsoft Learn
+description: Identify and classify sensitive content in files at rest on Windows endpoints using Microsoft Purview on-demand classification.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/on-demand-classification-endpoints
+platformId: e156d2a8-b0e8-1c1f-34af-5cdfd6bee4a0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Identify and classify sensitive content in files at rest on Windows endpoints using Microsoft Purview on-demand classification.
-f1.keywords:
-- CSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-08-20T00:00:00.0000000Z
+f1.keywords: CSH
+ms.date: 2026-08-20T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.service: purview
@@ -19,28 +19,24 @@ ms.subservice: purview-data-loss-prevention
 ms.collection:
 - tier1
 - M365-security-compliance
-search.appverid:
-- MET150
-locale: en-us
+search.appverid: MET150
 document_id: 037bd350-0d1e-1a16-9d6b-272a521c31f8
 document_version_independent_id: 037bd350-0d1e-1a16-9d6b-272a521c31f8
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/on-demand-classification-endpoints.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: on-demand-classification-endpoints
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/on-demand-classification-endpoints.md
-platformId: e156d2a8-b0e8-1c1f-34af-5cdfd6bee4a0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/on-demand-classification-endpoints.md
 ---
 
-# Get started with on-demand classification for endpoints - Microsoft Purview | Microsoft Learn
+# Get started with on-demand classification for endpoints - Microsoft Purview
 
 On-demand classification identifies and classifies sensitive content in files at rest on Windows endpoints. It's the endpoint workload of [on-demand classification](on-demand-classification), which also covers SharePoint and OneDrive.
 

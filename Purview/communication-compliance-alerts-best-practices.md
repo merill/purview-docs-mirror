@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Best practices for managing your alerts queue | Microsoft Learn
+description: Learn best practices for managing the volume of alerts in Microsoft Purview Communication Compliance.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/communication-compliance-alerts-best-practices
+platformId: a1a8ceda-9b40-5bbe-2181-3cf7f7d0b443
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn best practices for managing the volume of alerts in Microsoft Purview Communication Compliance.
 keywords: Microsoft 365, Microsoft Purview, compliance, Communication Compliance
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-06-26T00:00:00.0000000Z
+ms.date: 2026-06-26T00:00:00Z
 audience: Admin
 ms.topic: best-practice
 ms.service: purview
@@ -25,32 +26,23 @@ ms.custom: admindeeplinkCOMPLIANCE
 search.appverid:
 - MET150
 - MOE150
-locale: en-us
 document_id: fc1f5974-ccf6-4699-78bc-67c51c8b5ba4
 document_version_independent_id: fc1f5974-ccf6-4699-78bc-67c51c8b5ba4
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/communication-compliance-alerts-best-practices.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: communication-compliance-alerts-best-practices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/communication-compliance-alerts-best-practices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: a1a8ceda-9b40-5bbe-2181-3cf7f7d0b443
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/communication-compliance-alerts-best-practices.md
 ---
 
-# Best practices for managing your alerts queue | Microsoft Learn
+# Best practices for managing your alerts queue
 
 Important
 

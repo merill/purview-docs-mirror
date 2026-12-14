@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: Set up data integration runtime Kubernetes in Unified Catalog (preview) | Microsoft Learn
+description: Learn how to set up data integration runtime Kubernetes for data quality in Microsoft Purview Unified Catalog (preview)
 canonicalUrl: https://learn.microsoft.com/en-us/purview/unified-catalog-data-integration-runtime-kubernetes
+platformId: e1f6bb5c-2210-d9d4-839d-0f5db4961add
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+f1.keywords: NOCSH
 ms.reviewer: mannan
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
 ms.subservice: purview-data-governance
-ms.collection: 
+ms.collection: ''
 search.appverid:
 - MET150
 - MOE150
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-description: Learn how to set up data integration runtime Kubernetes for data quality in Microsoft Purview Unified Catalog (preview)
-locale: en-us
 document_id: 37e4c2dc-df5b-23cf-b7b0-1c1d8842a02c
 document_version_independent_id: 37e4c2dc-df5b-23cf-b7b0-1c1d8842a02c
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/unified-catalog-data-integration-runtime-kubernetes.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: unified-catalog-data-integration-runtime-kubernetes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/unified-catalog-data-integration-runtime-kubernetes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: e1f6bb5c-2210-d9d4-839d-0f5db4961add
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/unified-catalog-data-integration-runtime-kubernetes.md
 ---
 
-# Set up data integration runtime Kubernetes in Unified Catalog (preview) | Microsoft Learn
+# Set up data integration runtime Kubernetes in Unified Catalog (preview)
 
 Important
 

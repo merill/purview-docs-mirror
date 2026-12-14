@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Use relative date filters in adaptive scopes | Microsoft Learn
+description: Use relative date filters in Microsoft Purview adaptive scopes to target users, Microsoft 365 groups, and SharePoint sites with rolling date ranges.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/purview-adaptive-scopes-relative-date-filters
+platformId: f6cedf59-57a9-d9a6-687f-c1e91411e4fd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: anirudhbharadwaj
+ms.author: amuralidhara
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-ms.author: amuralidhara
-author: anirudhbharadwaj
-ms.date: 2026-11-23T00:00:00.0000000Z
+ms.date: 2026-11-23T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
 ms.subservice: purview-adaptive-scopes
-ms.collection:
-- purview-compliance
+ms.collection: purview-compliance
 ai-usage: ai-assisted
-description: Use relative date filters in Microsoft Purview adaptive scopes to target users, Microsoft 365 groups, and SharePoint sites with rolling date ranges.
-locale: en-us
 document_id: 52541f54-4bfc-7ed6-2321-350212902a82
 document_version_independent_id: 52541f54-4bfc-7ed6-2321-350212902a82
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview-adaptive-scopes-relative-date-filters.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: purview-adaptive-scopes-relative-date-filters
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/purview-adaptive-scopes-relative-date-filters.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/64b65f6c-101f-411a-9b83-9f577fab52d0
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1a667fd1-8145-4b11-af0f-9f5de205a6e5
-platformId: f6cedf59-57a9-d9a6-687f-c1e91411e4fd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview-adaptive-scopes-relative-date-filters.md
 ---
 
-# Use relative date filters in adaptive scopes | Microsoft Learn
+# Use relative date filters in adaptive scopes
 
 Relative date filters let you define [adaptive scope](purview-adaptive-scopes) membership by a date relative to the time of evaluation. For example, you can target recently created mailboxes, groups that are more than a year old, or sites whose project completion date falls within the past six months.
 

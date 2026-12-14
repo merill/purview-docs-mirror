@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Create policy to detect and alert on U.S. PII data exposure | Microsoft Learn
+description: Enable real-time alerts on an existing Microsoft Purview DLP policy for U.S. PII matches so administrators are notified immediately while users continue working without restrictions.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/endpoint-dlp-create-policy-detect-pii-data-exposure
+platformId: 4a8c3df5-cbc3-a59e-d643-f8a9ce755fdc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- CSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-06-26T00:00:00.0000000Z
+f1.keywords: CSH
+ms.date: 2026-06-26T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.service: purview
@@ -22,36 +23,25 @@ ms.collection:
 - m365solution-mip
 - m365initiative-compliance
 ms.custom: admindeeplinkCOMPLIANCE, msecd-doc-authoring-1014
-search.appverid:
-- MET150
-description: Enable real-time alerts on an existing Microsoft Purview DLP policy for U.S. PII matches so administrators are notified immediately while users continue working without restrictions.
+search.appverid: MET150
 ai-usage: ai-assisted
-locale: en-us
 document_id: ab5815bb-3031-e6e2-325d-3da0d2e750a6
 document_version_independent_id: ab5815bb-3031-e6e2-325d-3da0d2e750a6
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/endpoint-dlp-create-policy-detect-PII-data-exposure.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: endpoint-dlp-create-policy-detect-pii-data-exposure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/endpoint-dlp-create-policy-detect-PII-data-exposure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 4a8c3df5-cbc3-a59e-d643-f8a9ce755fdc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/endpoint-dlp-create-policy-detect-PII-data-exposure.md
 ---
 
-# Create policy to detect and alert on U.S. PII data exposure | Microsoft Learn
+# Create policy to detect and alert on U.S. PII data exposure
 
 This scenario shows how to enhance an existing Microsoft Purview DLP policy by enabling **real-time alerting** for policy matches involving U.S. PII data. Alerts are configured to notify administrators each time a match occurs, improving visibility and response readiness while the policy continues to run without restricting user activity.
 

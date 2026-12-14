@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Help prevent Power BI reports with credit card numbers | Microsoft Learn
+description: Create a DLP Policy that helps protect against unintentional sharing of Power BI reports that contain credit card numbers.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/dlp-create-policy-powerbi-cc-numbers
+platformId: 4e86cd30-c574-7f7d-bd79-f2ca343c0634
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- CSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-06-26T00:00:00.0000000Z
+f1.keywords: CSH
+ms.date: 2026-06-26T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.service: purview
@@ -22,34 +23,25 @@ ms.collection:
 - m365solution-mip
 - m365initiative-compliance
 ms.custom: admindeeplinkCOMPLIANCE, msecd-doc-authoring-1014
-search.appverid:
-- MET150
-description: Create a DLP Policy that helps protect against unintentional sharing of Power BI reports that contain credit card numbers.
+search.appverid: MET150
 ai-usage: ai-assisted
-locale: en-us
 document_id: c45ec9a0-00b9-2eb3-7094-5f3f4d2f4935
 document_version_independent_id: c45ec9a0-00b9-2eb3-7094-5f3f4d2f4935
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-create-policy-powerbi-cc-numbers.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dlp-create-policy-powerbi-cc-numbers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/dlp-create-policy-powerbi-cc-numbers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-platformId: 4e86cd30-c574-7f7d-bd79-f2ca343c0634
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-create-policy-powerbi-cc-numbers.md
 ---
 
-# Help prevent Power BI reports with credit card numbers | Microsoft Learn
+# Help prevent Power BI reports with credit card numbers
 
 ## Overview
 

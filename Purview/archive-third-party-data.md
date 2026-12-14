@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Use data connectors to import and archive third-party data in Microsoft 365 | Microsoft Learn
+description: Learn how to import and archive third-party data from social media platforms, instant messaging platforms, and document collaboration platforms to Microsoft 365 mailboxes.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/archive-third-party-data
+platformId: d011e1b3-d7d5-486c-2186-f9345be7ef05
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to import and archive third-party data from social media platforms, instant messaging platforms, and document collaboration platforms to Microsoft 365 mailboxes.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-06-04T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-06-04T00:00:00Z
 audience: Admin
 ms.topic: overview
 ms.service: purview
@@ -23,32 +23,23 @@ search.appverid:
 - MOE150
 - MET150
 ai-usage: ai-assisted
-locale: en-us
 document_id: 970e71d0-4f67-71de-8605-d2695d5b0197
 document_version_independent_id: 970e71d0-4f67-71de-8605-d2695d5b0197
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/archive-third-party-data.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: archive-third-party-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/archive-third-party-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: d011e1b3-d7d5-486c-2186-f9345be7ef05
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/archive-third-party-data.md
 ---
 
-# Use data connectors to import and archive third-party data in Microsoft 365 | Microsoft Learn
+# Use data connectors to import and archive third-party data in Microsoft 365
 
 Microsoft 365 lets administrators use data connectors to import and archive non-Microsoft, third-party data from social media platforms, instant messaging platforms, and document collaboration platforms, to mailboxes in your Microsoft 365 organization. One primary benefit of using data connectors to import and archive third-party data in Microsoft 365 is that you can apply various Microsoft Purview solutions to the data after you import it. This approach helps you ensure that your organization's non-Microsoft data complies with the regulations and standards that affect your organization.
 

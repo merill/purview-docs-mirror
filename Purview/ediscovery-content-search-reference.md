@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Feature reference for Content search | Microsoft Learn
+description: This article contains reference information about the Content search eDiscovery tool in the Microsoft Purview portal to help you learn the many details about Content search.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-content-search-reference
+platformId: 75e1db17-59cd-c16d-ce52-892d68cb1b81
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: This article contains reference information about the Content search eDiscovery tool in the Microsoft Purview portal to help you learn the many details about Content search.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: reference
@@ -28,32 +28,23 @@ ms.custom:
 - seo-marvel-apr2020
 - admindeeplinkMAC
 - sfi-image-nochange
-locale: en-us
 document_id: f184525c-316e-af7e-5471-7b9581e17772
 document_version_independent_id: f184525c-316e-af7e-5471-7b9581e17772
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-content-search-reference.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-content-search-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-content-search-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 75e1db17-59cd-c16d-ce52-892d68cb1b81
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-content-search-reference.md
 ---
 
-# Feature reference for Content search | Microsoft Learn
+# Feature reference for Content search
 
 Caution
 

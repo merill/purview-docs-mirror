@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: ' Best practices for applying sensitivity labels in Microsoft Purview Data Map | Microsoft Learn'
+description: Find best practices for applying sensitivity labels in Microsoft Purview Data Map.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-gov-best-practices-sensitivity-labels
+platformId: c8d8c000-c92c-c4ac-e07c-245c7003d5c6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: blessonj
+ms.author: blessonj
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+f1.keywords: NOCSH
 ms.reviewer: blessonj
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
 ms.subservice: purview-data-map
-ms.collection: 
+ms.collection: ''
 search.appverid:
 - MET150
 - MOE150
-description: Find best practices for applying sensitivity labels in Microsoft Purview Data Map.
-locale: en-us
 document_id: 52b19806-aa38-07ff-7a27-84b0410d7398
 document_version_independent_id: 52b19806-aa38-07ff-7a27-84b0410d7398
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-gov-best-practices-sensitivity-labels.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-gov-best-practices-sensitivity-labels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-gov-best-practices-sensitivity-labels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: c8d8c000-c92c-c4ac-e07c-245c7003d5c6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-gov-best-practices-sensitivity-labels.md
 ---
 
-#  Best practices for applying sensitivity labels in Microsoft Purview Data Map | Microsoft Learn
+#  Best practices for applying sensitivity labels in Microsoft Purview Data Map
 
 Important
 

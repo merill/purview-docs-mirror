@@ -1,19 +1,20 @@
 ---
-layout: Conceptual
 title: Amazon RDS Multicloud scanning connector for Microsoft Purview | Microsoft Learn
+description: Learn how to scan Amazon RDS databases, including both Microsoft SQL and PostgreSQL data, when using Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/register-scan-amazon-rds
+platformId: 6afafec9-f041-ebd4-1d06-6f8bc0943210
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: pragyarathi04
+ms.author: pragyarathi
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to scan Amazon RDS databases, including both Microsoft SQL and PostgreSQL data, when using Microsoft Purview.
-author: chvukosw
-ms.author: chvukosw
-manager: laurawi
 ms.reviewer: pragyarathi
 ms.service: purview
 ms.subservice: purview-data-map
 ms.topic: how-to
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom:
 - references_regions
@@ -21,30 +22,23 @@ ms.custom:
 - msecd-doc-authoring-1030
 - sfi-image-nochange
 - sfi-ropc-blocked
-locale: en-us
 document_id: fa82d06d-5d99-3e2a-10ab-b68695bc1546
 document_version_independent_id: fa82d06d-5d99-3e2a-10ab-b68695bc1546
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/register-scan-amazon-rds.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: register-scan-amazon-rds
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/register-scan-amazon-rds.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 6afafec9-f041-ebd4-1d06-6f8bc0943210
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/register-scan-amazon-rds.md
 ---
 
-# Amazon RDS Multicloud scanning connector for Microsoft Purview | Microsoft Learn
+# Amazon RDS Multicloud scanning connector for Microsoft Purview
 
 Important
 

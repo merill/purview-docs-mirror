@@ -1,19 +1,19 @@
 ---
-layout: Conceptual
 title: New case format in eDiscovery (Premium) | Microsoft Learn
+description: Use the new case format in eDiscovery (Premium) so you can add more items to review sets and take advantage of other increased limits and new functionality.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-new-case-format
+platformId: 77a336f8-f4a8-69e5-b8e8-057829802983
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Use the new case format in eDiscovery (Premium) so you can add more items to review sets and take advantage of other increased limits and new functionality.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
+f1.keywords: NOCSH
 ms.reviewer: ninachen
-ms.date: 2024-10-31T00:00:00.0000000Z
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
-manager: laurawi
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -24,34 +24,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-locale: en-us
 document_id: 5ecdd280-ebea-2658-3972-cc1ae2975fd6
 document_version_independent_id: 5ecdd280-ebea-2658-3972-cc1ae2975fd6
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-new-case-format.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-new-case-format
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-new-case-format.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e4f48d48-dfb7-4973-a019-e504674667cb
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/495840e0-c52f-49d2-a584-185aefeb98c7
-platformId: 77a336f8-f4a8-69e5-b8e8-057829802983
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-new-case-format.md
 ---
 
-# New case format in eDiscovery (Premium) | Microsoft Learn
+# New case format in eDiscovery (Premium)
 
 Caution
 

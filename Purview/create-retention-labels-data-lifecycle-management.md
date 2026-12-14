@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Create retention labels for exceptions | Microsoft Learn
+description: Instructions to create retention labels for exceptions to retention policies for data lifecycle management so you can retain what you need and delete what you don't.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/create-retention-labels-data-lifecycle-management
+platformId: b2e8a11b-47c5-549f-7b3d-5b7a23cada06
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2024-12-03T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-12-03T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -21,33 +22,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-description: Instructions to create retention labels for exceptions to retention policies for data lifecycle management so you can retain what you need and delete what you don't.
-locale: en-us
 document_id: d987ce79-c10e-5c69-f06f-6652dc3bb01d
 document_version_independent_id: d987ce79-c10e-5c69-f06f-6652dc3bb01d
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/create-retention-labels-data-lifecycle-management.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-retention-labels-data-lifecycle-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/create-retention-labels-data-lifecycle-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: b2e8a11b-47c5-549f-7b3d-5b7a23cada06
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/create-retention-labels-data-lifecycle-management.md
 ---
 
-# Create retention labels for exceptions | Microsoft Learn
+# Create retention labels for exceptions
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

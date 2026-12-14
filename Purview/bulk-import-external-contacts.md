@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Bulk import external contacts to Exchange Online | Microsoft Learn
+description: Learn how admins can use Exchange Online PowerShell and a CSV file to bulk import external contacts to the global address list.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/bulk-import-external-contacts
+platformId: f8f924af-6dda-cf04-fe7c-4ee2f7473f5a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how admins can use Exchange Online PowerShell and a CSV file to bulk import external contacts to the global address list.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-06-19T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-06-19T00:00:00Z
 audience: End User
 ms.topic: how-to
 ms.service: purview
@@ -25,30 +25,23 @@ ms.collection:
 - purview-compliance
 - import
 ai-usage: ai-assisted
-locale: en-us
 document_id: 3a3e3864-a635-ad83-7065-6e6ec3384b99
 document_version_independent_id: 3a3e3864-a635-ad83-7065-6e6ec3384b99
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/bulk-import-external-contacts.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: bulk-import-external-contacts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/bulk-import-external-contacts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: f8f924af-6dda-cf04-fe7c-4ee2f7473f5a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/bulk-import-external-contacts.md
 ---
 
-# Bulk import external contacts to Exchange Online | Microsoft Learn
+# Bulk import external contacts to Exchange Online
 
 **This article is for administrators. Are you trying to import contacts to your own mailbox? See [Import contacts to Outlook](https://support.office.com/article/bb796340-b58a-46c1-90c7-b549b8f3c5f8).**
 

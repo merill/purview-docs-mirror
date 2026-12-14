@@ -1,15 +1,16 @@
 ---
-layout: Conceptual
 title: Microsoft Security Copilot agents in Microsoft Purview (preview) | Microsoft Learn
+description: Learn about Security Copilot agents in Microsoft Purview
 canonicalUrl: https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents
+platformId: 9c202164-394c-bec0-2068-3cbb8a69a44d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn about Security Copilot agents in Microsoft Purview
-ms.author: tracyp
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2026-02-24T00:00:00.0000000Z
+ms.date: 2026-02-24T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: overview
 ms.service: security-copilot
@@ -20,34 +21,23 @@ ms.collection:
 search.appverid: MET150
 f1.keywords: NOCSH
 audience: ITPro
-locale: en-us
 document_id: 27318cd4-9a92-a4d7-92c0-24e85c95a1ab
 document_version_independent_id: 27318cd4-9a92-a4d7-92c0-24e85c95a1ab
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/copilot-in-purview-agents.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot-in-purview-agents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/copilot-in-purview-agents.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 9c202164-394c-bec0-2068-3cbb8a69a44d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/copilot-in-purview-agents.md
 ---
 
-# Microsoft Security Copilot agents in Microsoft Purview (preview) | Microsoft Learn
+# Microsoft Security Copilot agents in Microsoft Purview (preview)
 
 In preview, [Microsoft Security Copilot agents](copilot-in-purview-agents-overview) are available in Microsoft Purview to help triage [Microsoft Purview Data Loss Prevention (DLP)](/en-us/purview/dlp-learn-about-dlp) and [Microsoft Purview Insider Risk Management](insider-risk-management) alerts. These Microsoft Purview agents are AI-powered assistants that can help you triage alerts by working seamlessly with Microsoft security products.
 

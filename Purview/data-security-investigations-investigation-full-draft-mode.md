@@ -1,15 +1,16 @@
 ---
-layout: Conceptual
 title: Create an investigation using full draft mode in Data Security Investigations | Microsoft Learn
+description: Learn how to create an investigation using full draft mode in Data Security Investigations. Customize data sources, queries, and scope for flexible analysis.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-security-investigations-investigation-full-draft-mode
+platformId: 6ac4497c-4044-cd5c-18db-9dd07de127d0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to create an investigation using full draft mode in Data Security Investigations. Customize data sources, queries, and scope for flexible analysis.
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-06-11T00:00:00.0000000Z
+ms.date: 2026-06-11T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: purview
@@ -20,35 +21,25 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ai-usage: ai-assisted
-locale: en-us
 document_id: b6908154-e1f6-4c66-5281-007d09a5c8bf
 document_version_independent_id: b6908154-e1f6-4c66-5281-007d09a5c8bf
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-security-investigations-investigation-full-draft-mode.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-security-investigations-investigation-full-draft-mode
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-security-investigations-investigation-full-draft-mode.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 6ac4497c-4044-cd5c-18db-9dd07de127d0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-security-investigations-investigation-full-draft-mode.md
 ---
 
-# Create an investigation using full draft mode in Data Security Investigations | Microsoft Learn
+# Create an investigation using full draft mode in Data Security Investigations
 
 When you create an investigation by using full draft mode in Data Security Investigations, you get the most flexibility and options for analyzing a data security incident. With this process, you can customize the data sources and query in your investigation.
 

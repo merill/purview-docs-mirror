@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Get started with data explorer | Microsoft Learn
+description: Data explorer allows you to natively view labeled items.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-classification-data-explorer
+platformId: d1fc60f5-c0ba-4427-b6c5-f3223d110b3b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-01-23T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-01-23T00:00:00Z
 audience: Admin
 ms.topic: get-started
 ms.service: purview
@@ -25,35 +26,23 @@ ms.custom:
 search.appverid:
 - MOE150
 - MET150
-description: Data explorer allows you to natively view labeled items.
-locale: en-us
 document_id: 5fd46e5b-dc9d-9771-2e6e-559ffccdbb8a
 document_version_independent_id: 5fd46e5b-dc9d-9771-2e6e-559ffccdbb8a
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-classification-data-explorer.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-classification-data-explorer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-classification-data-explorer.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: d1fc60f5-c0ba-4427-b6c5-f3223d110b3b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-classification-data-explorer.md
 ---
 
-# Get started with data explorer | Microsoft Learn
+# Get started with data explorer
 
 Data explorer allows you to natively view the items that were summarized on the overview page.
 

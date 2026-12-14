@@ -1,15 +1,16 @@
 ---
-layout: Conceptual
 title: Group and view items in a review set in eDiscovery | Microsoft Learn
+description: Choose how you group and view content in eDiscovery review sets, including specialized viewers to examine details about individual items.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/edisc-review-set-view
+platformId: 4d4b60bc-4fd2-66ae-201d-a533ef23e91c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Choose how you group and view content in eDiscovery review sets, including specialized viewers to examine details about individual items.
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-06-29T00:00:00.0000000Z
+ms.date: 2026-06-29T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -20,38 +21,26 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1014
-locale: en-us
 document_id: 1343b5c4-dde2-d885-e165-5860682ec80e
 document_version_independent_id: 1343b5c4-dde2-d885-e165-5860682ec80e
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-review-set-view.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: edisc-review-set-view
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/edisc-review-set-view.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4d4b60bc-4fd2-66ae-201d-a533ef23e91c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-review-set-view.md
 ---
 
-# Group and view items in a review set in eDiscovery | Microsoft Learn
+# Group and view items in a review set in eDiscovery
 
 eDiscovery review sets display content using different grouping options and include specialized viewers that you can use to examine details about individual items.
 

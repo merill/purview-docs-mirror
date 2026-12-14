@@ -1,17 +1,18 @@
 ---
-layout: Conceptual
 title: Reliability in Microsoft Purview for Data Governance | Microsoft Learn
+description: Learn how Microsoft Purview ensures reliability with zone redundancy, disaster recovery, and business continuity for resilient data governance.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-governance-reliability
+platformId: 511936e8-c59b-e08f-ec43-6831307220f3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: sidontha
+ms.author: sidontha
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+f1.keywords: NOCSH
 ms.reviewer: sidontha
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
 audience: Admin
@@ -21,31 +22,23 @@ ms.subservice: purview-data-governance
 search.appverid:
 - MET150
 - MOE150
-description: Learn how Microsoft Purview ensures reliability with zone redundancy, disaster recovery, and business continuity for resilient data governance.
-locale: en-us
 document_id: d4b19ef9-4c44-6945-cdbe-7d7ccb0fa22c
 document_version_independent_id: d4b19ef9-4c44-6945-cdbe-7d7ccb0fa22c
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-governance-reliability.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-governance-reliability
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-governance-reliability.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 511936e8-c59b-e08f-ec43-6831307220f3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-governance-reliability.md
 ---
 
-# Reliability in Microsoft Purview for Data Governance | Microsoft Learn
+# Reliability in Microsoft Purview for Data Governance
 
 Important
 

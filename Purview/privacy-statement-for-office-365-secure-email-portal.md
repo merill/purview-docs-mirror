@@ -1,50 +1,39 @@
 ---
-layout: Conceptual
 title: Privacy statement for encrypted message portal | Microsoft Learn
+description: 'Last Updated: January 2025'
 canonicalUrl: https://learn.microsoft.com/en-us/purview/privacy-statement-for-office-365-secure-email-portal
+platformId: 35b5aaf8-c50d-f916-58f2-8891b29ad3d3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2025-01-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-01-31T00:00:00Z
 audience: End User
 ms.topic: reference
 ms.service: purview
-search.appverid:
-- MET150
-ms.collection:
-- purview-compliance
-description: 'Last Updated: January 2025'
-locale: en-us
+search.appverid: MET150
+ms.collection: purview-compliance
 document_id: 6884e551-4b6e-6da2-e60a-81ed833352cb
 document_version_independent_id: 6884e551-4b6e-6da2-e60a-81ed833352cb
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/privacy-statement-for-office-365-secure-email-portal.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy-statement-for-office-365-secure-email-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/privacy-statement-for-office-365-secure-email-portal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 35b5aaf8-c50d-f916-58f2-8891b29ad3d3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/privacy-statement-for-office-365-secure-email-portal.md
 ---
 
-# Privacy statement for encrypted message portal | Microsoft Learn
+# Privacy statement for encrypted message portal
 
 Last Updated: January 2025
 

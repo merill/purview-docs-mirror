@@ -1,55 +1,43 @@
 ---
-layout: Conceptual
 title: Encryption in the Microsoft cloud | Microsoft Learn
+description: Read an overview of the various forms of encryption used to keep customer data safe in the Microsoft cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/office-365-encryption-in-the-microsoft-cloud-overview
+platformId: c68450fd-81a9-8b54-6550-53b64fa092d4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2024-03-18T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-03-18T00:00:00Z
 audience: ITPro
 ms.topic: article
 ms.service: purview
 ms.subservice: purview-encryption
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.collection:
 - purview-compliance
 - Strat_O365_Enterprise
-description: Read an overview of the various forms of encryption used to keep customer data safe in the Microsoft cloud.
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 2725db86-7bce-7ec1-dc3c-27adeb19f5b8
 document_version_independent_id: 2725db86-7bce-7ec1-dc3c-27adeb19f5b8
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/office-365-encryption-in-the-microsoft-cloud-overview.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: office-365-encryption-in-the-microsoft-cloud-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/office-365-encryption-in-the-microsoft-cloud-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: c68450fd-81a9-8b54-6550-53b64fa092d4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/office-365-encryption-in-the-microsoft-cloud-overview.md
 ---
 
-# Encryption in the Microsoft cloud | Microsoft Learn
+# Encryption in the Microsoft cloud
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

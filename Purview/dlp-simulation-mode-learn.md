@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Learn about data loss prevention simulation mode | Microsoft Learn
+description: Learn about the foundational concepts of Microsoft Purview Data Loss Prevention policy simulation mode
 canonicalUrl: https://learn.microsoft.com/en-us/purview/dlp-simulation-mode-learn
+platformId: f344b297-6eed-b551-82b2-2041fcbff23a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2024-03-27T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-03-27T00:00:00Z
 audience: ITPro
 ms.topic: article
 ms.service: purview
@@ -18,35 +19,24 @@ ms.subservice: purview-data-loss-prevention
 ms.collection:
 - highpri
 - purview-compliance
-search.appverid:
-- MET150
-description: Learn about the foundational concepts of Microsoft Purview Data Loss Prevention policy simulation mode
-locale: en-us
+search.appverid: MET150
 document_id: 7dcdb47d-63a1-7750-6158-12fd7a3666b6
 document_version_independent_id: 7dcdb47d-63a1-7750-6158-12fd7a3666b6
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-simulation-mode-learn.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dlp-simulation-mode-learn
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/dlp-simulation-mode-learn.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: f344b297-6eed-b551-82b2-2041fcbff23a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-simulation-mode-learn.md
 ---
 
-# Learn about data loss prevention simulation mode | Microsoft Learn
+# Learn about data loss prevention simulation mode
 
 **Run the policy in simulation mode**, otherwise known as simulation mode, for Microsoft Purview Data Loss Prevention (DLP) policies replaces the **Test** and **Test with policy tips** policy states. When a policy is in simulation mode, it's run as if it were being enforced, without any actual enforcement. Unlike the **Test** modes, all matched items and alerts are reported in a separate dashboard. This makes it easy to see the impact of the policy before you enforce it by keeping all the simulation results separate from the results of policies that are being enforced.
 

@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Set up encryption in Microsoft 365 Enterprise | Microsoft Learn
+description: With Microsoft 365, some encryption capabilities are turned on by default; other capabilities can be configured to meet certain compliance or legal requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/set-up-encryption
+platformId: 5184d77a-5861-4d62-c0ba-464aa1649026
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2025-01-10T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-01-10T00:00:00Z
 audience: Admin
 ms.topic: landing-page
 ms.service: purview
@@ -18,33 +19,24 @@ ms.subservice: purview-encryption
 search.appverid:
 - MET150
 - MOE150
-ms.collection:
-- purview-compliance
-description: With Microsoft 365, some encryption capabilities are turned on by default; other capabilities can be configured to meet certain compliance or legal requirements.
-locale: en-us
+ms.collection: purview-compliance
 document_id: 370f581d-6772-fb62-c504-d05a6308eb31
 document_version_independent_id: 370f581d-6772-fb62-c504-d05a6308eb31
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/set-up-encryption.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: set-up-encryption
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/set-up-encryption.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 5184d77a-5861-4d62-c0ba-464aa1649026
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/set-up-encryption.md
 ---
 
-# Set up encryption in Microsoft 365 Enterprise | Microsoft Learn
+# Set up encryption in Microsoft 365 Enterprise
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

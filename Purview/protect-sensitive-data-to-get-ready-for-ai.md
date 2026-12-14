@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Protect sensitive data to get ready for AI - Microsoft Purview | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/purview/protect-sensitive-data-to-get-ready-for-ai
-breadcrumb_path: /purview/breadcrumb/toc.json
-feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
 description: Learn how to prepare for AI with Microsoft Purview by discovering sensitive data, reducing exposure, applying protections, and governing AI interactions.
+canonicalUrl: https://learn.microsoft.com/en-us/purview/protect-sensitive-data-to-get-ready-for-ai
+platformId: b5d43820-c680-62e6-fdf8-281a4b140941
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
 author: cjwoodling6
 ms.author: v_cjwoodling
-ms.date: 2026-10-23T00:00:00.0000000Z
+breadcrumb_path: /purview/breadcrumb/toc.json
+feedback_system: Standard
+ms.date: 2026-10-23T00:00:00Z
 ms.topic: concept-article
 ms.service: purview
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1028
-locale: en-us
 document_id: 4fb62fcb-31e8-b588-579d-e819a2ab8fac
 document_version_independent_id: 4fb62fcb-31e8-b588-579d-e819a2ab8fac
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/protect-sensitive-data-to-get-ready-for-ai.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: protect-sensitive-data-to-get-ready-for-ai
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/protect-sensitive-data-to-get-ready-for-ai.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: b5d43820-c680-62e6-fdf8-281a4b140941
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/protect-sensitive-data-to-get-ready-for-ai.md
 ---
 
-# Protect sensitive data to get ready for AI - Microsoft Purview | Microsoft Learn
+# Protect sensitive data to get ready for AI - Microsoft Purview
 
 **Security imperative: Get ready for AI** **Job to be done: Protect sensitive data**
 

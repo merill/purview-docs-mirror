@@ -1,15 +1,16 @@
 ---
-layout: Conceptual
 title: Manage review sets in eDiscovery | Microsoft Learn
+description: Learn how to analyze, organize, annotate, and redact items in review sets in eDiscovery for your cases.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/edisc-review-set-manage
+platformId: 86d7e9de-6baf-f072-412b-d2c1a6cd10b1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to analyze, organize, annotate, and redact items in review sets in eDiscovery for your cases.
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-04-02T00:00:00.0000000Z
+ms.date: 2026-04-02T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: purview
@@ -20,35 +21,25 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2c1871a3-190d-0575-b9d9-e6dbbf3f7310
 document_version_independent_id: 2c1871a3-190d-0575-b9d9-e6dbbf3f7310
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-review-set-manage.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: edisc-review-set-manage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/edisc-review-set-manage.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 86d7e9de-6baf-f072-412b-d2c1a6cd10b1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-review-set-manage.md
 ---
 
-# Manage review sets in eDiscovery | Microsoft Learn
+# Manage review sets in eDiscovery
 
 Review sets are a static set of documents where you can analyze, query, view, tag, and export data in a case. To view all review sets in a case, select the **Review sets** tab. You can't delete items from a review set, and you can't delete review sets from a case. To delete a review set and its data, you must delete the eDiscovery case that contains the review set.
 

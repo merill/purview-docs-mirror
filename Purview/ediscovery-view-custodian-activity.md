@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: View custodian audit activity | Microsoft Learn
+description: Use the eDiscovery (Premium) Custodian Management tool to easily access and search the activity for custodians within your case.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-view-custodian-activity
+platformId: afb7ef18-9f97-f2c3-d04a-249960a738ee
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Use the eDiscovery (Premium) Custodian Management tool to easily access and search the activity for custodians within your case.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: how-to
@@ -26,30 +26,23 @@ search.appverid:
 ms.custom:
 - seo-marvel-mar2020
 - admindeeplinkEXCHANGE
-locale: en-us
 document_id: b4dd1bf8-36d4-20fc-08df-b0d966be09c3
 document_version_independent_id: b4dd1bf8-36d4-20fc-08df-b0d966be09c3
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-view-custodian-activity.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-view-custodian-activity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-view-custodian-activity.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: afb7ef18-9f97-f2c3-d04a-249960a738ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-view-custodian-activity.md
 ---
 
-# View custodian audit activity | Microsoft Learn
+# View custodian audit activity
 
 Caution
 

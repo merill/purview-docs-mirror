@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: 'Step 1: Configure pattern-based sensitive data detection - Reduce false positives | Microsoft Learn'
+description: Choose, customize, and refine sensitive information types for accurate pattern-based detection with fewer false positives.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-reduce-false-positives-step1
+platformId: e04dae70-2ebb-247a-d5d6-5a58ef2b2aee
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: maximebombardier
+ms.author: maximeb
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Choose, customize, and refine sensitive information types for accurate pattern-based detection with fewer false positives.
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: maximeb
-ms.date: 2026-10-14T00:00:00.0000000Z
+ms.date: 2026-10-14T00:00:00Z
 audience: ITPro
 ms.topic: best-practice
 ms.service: purview
@@ -20,34 +21,23 @@ ms.collection:
 - purview-deployment-models
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 1e4aade4-05f8-3792-83f6-30f7f524d947
 document_version_independent_id: 1e4aade4-05f8-3792-83f6-30f7f524d947
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-reduce-false-positives-step1.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploymentmodels/depmod-reduce-false-positives-step1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/deploymentmodels/depmod-reduce-false-positives-step1.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7e593268-8d01-46ef-aa78-9d1388e6a294
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/264d03ab-bab8-454b-a56c-0fedead7f602
-platformId: e04dae70-2ebb-247a-d5d6-5a58ef2b2aee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-reduce-false-positives-step1.md
 ---
 
-# Step 1: Configure pattern-based sensitive data detection - Reduce false positives | Microsoft Learn
+# Step 1: Configure pattern-based sensitive data detection - Reduce false positives
 
 This guide is divided into four steps:
 

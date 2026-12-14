@@ -1,15 +1,16 @@
 ---
-layout: Conceptual
 title: Double-byte character language support in eDiscovery | Microsoft Learn
+description: Learn how eDiscovery supports a double-byte character set in Chinese, Japanese, and Korean (CJK) languages.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/edisc-cjk-support
+platformId: a7775466-2114-bdba-a675-d6bbb146f29b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how eDiscovery supports a double-byte character set in Chinese, Japanese, and Korean (CJK) languages.
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-06-29T00:00:00.0000000Z
+ms.date: 2026-06-29T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: purview
@@ -20,35 +21,25 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ai-usage: ai-assisted
-locale: en-us
 document_id: 791fb145-53c3-914d-26a9-a6def1d21110
 document_version_independent_id: 791fb145-53c3-914d-26a9-a6def1d21110
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-cjk-support.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: edisc-cjk-support
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/edisc-cjk-support.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: a7775466-2114-bdba-a675-d6bbb146f29b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-cjk-support.md
 ---
 
-# Double-byte character language support in eDiscovery | Microsoft Learn
+# Double-byte character language support in eDiscovery
 
 eDiscovery supports double-byte character set languages (these include Simplified Chinese, Traditional Chinese, Japanese, and Korean, which are collectively known as *CJK* languages) for the following scenarios in a review set:
 

@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Use the Natural Language Query builder to create search queries (preview) | Microsoft Learn
+description: Use the Natural Language Query builder to narrow the scope of the search when searching for data using eDiscovery (Premium) in Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-natural-language-query
+platformId: b42fc5d9-27fd-ed13-1a41-ccd03afb3511
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Use the Natural Language Query builder to narrow the scope of the search when searching for data using eDiscovery (Premium) in Microsoft Purview.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: how-to
@@ -24,34 +24,23 @@ search.appverid:
 - MOE150
 - MET150
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: d24fe152-bec8-f142-8337-c1e1cfbb29b0
 document_version_independent_id: d24fe152-bec8-f142-8337-c1e1cfbb29b0
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-natural-language-query.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-natural-language-query
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-natural-language-query.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: b42fc5d9-27fd-ed13-1a41-ccd03afb3511
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-natural-language-query.md
 ---
 
-# Use the Natural Language Query builder to create search queries (preview) | Microsoft Learn
+# Use the Natural Language Query builder to create search queries (preview)
 
 Caution
 

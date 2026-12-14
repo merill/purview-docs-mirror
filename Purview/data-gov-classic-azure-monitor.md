@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: How to monitor Microsoft Purview | Microsoft Learn
+description: Learn how to configure Microsoft Purview metrics, alerts, and diagnostic settings by using Azure Monitor.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-gov-classic-azure-monitor
+platformId: ce89865d-7ec6-2e45-12bd-e0dd3e230dc2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: blessonj
+ms.author: blessonj
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+f1.keywords: NOCSH
 ms.reviewer: blessonj
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
 ms.subservice: purview-data-map
-ms.collection: 
+ms.collection: ''
 search.appverid:
 - MET150
 - MOE150
-description: Learn how to configure Microsoft Purview metrics, alerts, and diagnostic settings by using Azure Monitor.
-locale: en-us
 document_id: b057231a-f037-de74-5885-839c07fece80
 document_version_independent_id: b057231a-f037-de74-5885-839c07fece80
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-gov-classic-azure-monitor.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-gov-classic-azure-monitor
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-gov-classic-azure-monitor.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: ce89865d-7ec6-2e45-12bd-e0dd3e230dc2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-gov-classic-azure-monitor.md
 ---
 
-# How to monitor Microsoft Purview | Microsoft Learn
+# How to monitor Microsoft Purview
 
 Important
 

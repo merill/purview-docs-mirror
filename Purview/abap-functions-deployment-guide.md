@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: SAP ABAP function module deployment guide - Microsoft Purview | Microsoft Learn
+description: This article outlines the steps to deploy the ABAP function module in your SAP server.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/abap-functions-deployment-guide
+platformId: b665c3e3-8fc8-4435-ef5a-4d6fb69c7fba
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: pragyarathi04
+ms.author: pragyarathi
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: This article outlines the steps to deploy the ABAP function module in your SAP server.
-author: chvukosw
-ms.author: chvukosw
-manager: laurawi
 ms.reviewer: jingwant
 ms.service: purview
 ms.subservice: purview-data-map
 ms.topic: install-set-up-deploy
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 82ec4adf-5f0f-8c9c-9f0c-a8f13a249776
 document_version_independent_id: 82ec4adf-5f0f-8c9c-9f0c-a8f13a249776
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/abap-functions-deployment-guide.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: abap-functions-deployment-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/abap-functions-deployment-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: b665c3e3-8fc8-4435-ef5a-4d6fb69c7fba
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/abap-functions-deployment-guide.md
 ---
 
-# SAP ABAP function module deployment guide - Microsoft Purview | Microsoft Learn
+# SAP ABAP function module deployment guide - Microsoft Purview
 
 Important
 

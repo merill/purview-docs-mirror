@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Purview deployment models | Microsoft Learn
+description: Microsoft Purview deployment models are scenario-based guides created by the engineering team from proven customer deployments.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-overview
+platformId: 15613f6e-fd7b-547e-3f36-895d55d34e18
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: maximebombardier
+ms.author: maximeb
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Microsoft Purview deployment models are scenario-based guides created by the engineering team from proven customer deployments.
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: maximeb
-ms.date: 2026-03-31T00:00:00.0000000Z
+ms.date: 2026-03-31T00:00:00Z
 audience: ITPro
 ms.topic: best-practice
 ms.service: purview
-ms.collection:
-- purview-deployment-models
+ms.collection: purview-deployment-models
 ai-usage: ai-assisted
-locale: en-us
 document_id: a16856e9-6e9d-1bf9-754a-c976717579f6
 document_version_independent_id: a16856e9-6e9d-1bf9-754a-c976717579f6
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-overview.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploymentmodels/depmod-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/deploymentmodels/depmod-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 15613f6e-fd7b-547e-3f36-895d55d34e18
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-overview.md
 ---
 
-# Microsoft Purview deployment models | Microsoft Learn
+# Microsoft Purview deployment models
 
 Microsoft Purview provides integrated solutions and features that complement each other. For new Microsoft Purview administrators, it can be overwhelming to know where to start. But even existing administrators might be unfamiliar with how some Microsoft Purview features can enhance their data security.
 

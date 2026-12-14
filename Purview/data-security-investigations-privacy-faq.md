@@ -1,18 +1,19 @@
 ---
-layout: FAQ
 title: Privacy FAQ for Data Security Investigations | Microsoft Learn
+description: Find answers to frequently asked questions about privacy and Data Security Investigations.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-security-investigations-privacy-faq
+platformId: 5c21b939-ec9c-eb90-a67e-9070fd9bbf65
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: faq
 summary: ''
+schema: FAQ
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-ms.date: 2025-08-19T00:00:00.0000000Z
-description: Find answers to frequently asked questions about privacy and Data Security Investigations.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+ms.date: 2025-08-19T00:00:00Z
+f1.keywords: NOCSH
 audience: Admin
 ms.topic: faq
 ms.service: purview
@@ -23,34 +24,22 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-locale: en-us
 document_id: 5b11af76-e8a2-ca72-f905-9d34201736bb
 document_version_independent_id: 5b11af76-e8a2-ca72-f905-9d34201736bb
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-security-investigations-privacy-faq.yml
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: faq
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-security-investigations-privacy-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-security-investigations-privacy-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 5c21b939-ec9c-eb90-a67e-9070fd9bbf65
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-security-investigations-privacy-faq.yml
 ---
 
-# Privacy FAQ for Data Security Investigations | Microsoft Learn
+# Privacy FAQ for Data Security Investigations
 
 ## How is my data stored in Microsoft Purview Data Security Investigations?
 

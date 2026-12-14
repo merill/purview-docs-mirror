@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Apply IRM to a list or library | Microsoft Learn
+description: Configure Information Rights Management (IRM) for SharePoint lists and libraries to restrict and protect downloaded files. Supported only in the Microsoft global cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/apply-irm-to-a-list-or-library
+platformId: 84604485-4fbe-4332-aad0-bb257e7e6191
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-06-22T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-06-22T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -23,37 +24,25 @@ search.appverid:
 ms.collection:
 - purview-compliance
 - SPO_Content
-description: Configure Information Rights Management (IRM) for SharePoint lists and libraries to restrict and protect downloaded files. Supported only in the Microsoft global cloud.
 ms.custom: seo-marvel-apr2020, msecd-doc-authoring-1014
 ai-usage: ai-assisted
-locale: en-us
 document_id: f127ccee-700c-5889-47ab-cf624afdd47f
 document_version_independent_id: f127ccee-700c-5889-47ab-cf624afdd47f
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/apply-irm-to-a-list-or-library.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: apply-irm-to-a-list-or-library
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/apply-irm-to-a-list-or-library.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/dc29fde7-b949-4135-9273-ad8e4a53d516
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/25d6050c-71f5-4b48-8bc7-575debd6530a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 84604485-4fbe-4332-aad0-bb257e7e6191
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/apply-irm-to-a-list-or-library.md
 ---
 
-# Apply IRM to a list or library | Microsoft Learn
+# Apply IRM to a list or library
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

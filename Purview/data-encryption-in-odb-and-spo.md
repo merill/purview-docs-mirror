@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Data encryption in OneDrive and SharePoint | Microsoft Learn
+description: Understand the basic elements of encryption for data security in OneDrive and SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-encryption-in-odb-and-spo
+platformId: c3995c48-4e55-68d6-db1a-a9d90c3802ef
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2025-01-10T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-01-10T00:00:00Z
 audience: ITPro
 ms.topic: overview
 ms.service: purview
@@ -21,36 +22,24 @@ search.appverid:
 ms.collection:
 - purview-compliance
 - SPO_Content
-description: Understand the basic elements of encryption for data security in OneDrive and SharePoint.
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 0a0a496f-286d-6cbc-01e6-898b7c435e32
 document_version_independent_id: 0a0a496f-286d-6cbc-01e6-898b7c435e32
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-encryption-in-odb-and-spo.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-encryption-in-odb-and-spo
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-encryption-in-odb-and-spo.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: c3995c48-4e55-68d6-db1a-a9d90c3802ef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-encryption-in-odb-and-spo.md
 ---
 
-# Data encryption in OneDrive and SharePoint | Microsoft Learn
+# Data encryption in OneDrive and SharePoint
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

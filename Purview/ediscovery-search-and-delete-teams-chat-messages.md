@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Search for and delete chat messages in Teams | Microsoft Learn
+description: Use eDiscovery (Premium) and the Microsoft Graph Explorer to search for and delete chat messages in Microsoft Teams, and respond to data spillage incidents in Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-search-and-delete-teams-chat-messages
+platformId: 56f058aa-52d5-a40e-ad14-19d67aa5901f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Use eDiscovery (Premium) and the Microsoft Graph Explorer to search for and delete chat messages in Microsoft Teams, and respond to data spillage incidents in Teams.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: how-to
@@ -23,32 +23,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-locale: en-us
 document_id: ed18701a-c250-7915-fb29-2aadbbeb9976
 document_version_independent_id: ed18701a-c250-7915-fb29-2aadbbeb9976
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-search-and-delete-teams-chat-messages.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-search-and-delete-teams-chat-messages
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-search-and-delete-teams-chat-messages.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 56f058aa-52d5-a40e-ad14-19d67aa5901f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-search-and-delete-teams-chat-messages.md
 ---
 
-# Search for and delete chat messages in Teams | Microsoft Learn
+# Search for and delete chat messages in Teams
 
 Caution
 

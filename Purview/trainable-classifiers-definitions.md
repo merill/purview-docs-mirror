@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Trainable classifier definitions - Microsoft Purview | Microsoft Learn
+description: This document contains all trainable classifiers, their definitions and all the file types they search through to find sensitive information
 canonicalUrl: https://learn.microsoft.com/en-us/purview/trainable-classifiers-definitions
+platformId: b90f1bca-57b0-5239-6631-066516bc2805
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: sanjayhr-Docs
+ms.author: saramaswamy
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: saramaswamy
-author: sanjayhr-Docs
-manager: laurawi
-ms.date: 2026-10-16T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-10-16T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: purview
@@ -24,31 +25,23 @@ ai-usage: ai-assisted
 search.appverid:
 - MOE150
 - MET150
-description: This document contains all trainable classifiers, their definitions and all the file types they search through to find sensitive information
-locale: en-us
 document_id: c362cabe-fc51-bfe3-cdd4-e65d0eb3cc6a
 document_version_independent_id: c362cabe-fc51-bfe3-cdd4-e65d0eb3cc6a
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/trainable-classifiers-definitions.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: trainable-classifiers-definitions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/trainable-classifiers-definitions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: b90f1bca-57b0-5239-6631-066516bc2805
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/trainable-classifiers-definitions.md
 ---
 
-# Trainable classifier definitions - Microsoft Purview | Microsoft Learn
+# Trainable classifier definitions - Microsoft Purview
 
 Microsoft Purview comes with multiple pretrained classifiers. They appear in the **Microsoft Purview portal** &gt; **Data classification** &gt; **Trainable classifiers** view with the status of `Ready to use`.
 

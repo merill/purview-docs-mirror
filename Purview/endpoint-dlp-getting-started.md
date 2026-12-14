@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Get started with endpoint data loss prevention | Microsoft Learn
+description: Set up Endpoint data loss prevention to monitor file activities and implement protective actions for those files to endpoints.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/endpoint-dlp-getting-started
+platformId: 84c3b14b-52c5-3d2c-4332-834319f69851
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- CSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-08-20T00:00:00.0000000Z
+f1.keywords: CSH
+ms.date: 2026-08-20T00:00:00Z
 audience: ITPro
 ms.topic: get-started
 ms.service: purview
@@ -21,39 +22,26 @@ ms.collection:
 - m365solution-mip
 - m365initiative-compliance
 - highpri
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.custom: admindeeplinkCOMPLIANCE, msecd-doc-authoring-1023
-description: Set up Endpoint data loss prevention to monitor file activities and implement protective actions for those files to endpoints.
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9c73a306-88b0-c1c3-8427-b1e5966b3c02
 document_version_independent_id: 9c73a306-88b0-c1c3-8427-b1e5966b3c02
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/endpoint-dlp-getting-started.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: endpoint-dlp-getting-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/endpoint-dlp-getting-started.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 84c3b14b-52c5-3d2c-4332-834319f69851
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/endpoint-dlp-getting-started.md
 ---
 
-# Get started with endpoint data loss prevention | Microsoft Learn
+# Get started with endpoint data loss prevention
 
 Endpoint data loss prevention (Endpoint DLP) is part of the Microsoft Purview Data Loss Prevention (DLP) suite of features you can use to discover and protect sensitive items across Microsoft 365 services. For more information about all of Microsoft's DLP offerings, see [Learn about data loss prevention](dlp-learn-about-dlp). To learn more about Endpoint DLP, see [Learn about Endpoint data loss prevention](endpoint-dlp-learn-about)
 

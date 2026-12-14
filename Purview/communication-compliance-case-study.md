@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Case study - Contoso configures a Communication Compliance policy to identify potentially inappropriate text | Microsoft Learn
+description: A case study for Contoso and how they quickly configure a Communication Compliance policy to detect potentially inappropriate text in Microsoft Teams, Exchange Online, and Viva Engage communications.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/communication-compliance-case-study
+platformId: f7d0ba72-a7e2-42d2-5f46-664f9aa86c37
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: A case study for Contoso and how they quickly configure a Communication Compliance policy to detect potentially inappropriate text in Microsoft Teams, Exchange Online, and Viva Engage communications.
 keywords: Microsoft 365, Microsoft Purview, compliance, Communication Compliance
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2025-02-18T00:00:00.0000000Z
+ms.date: 2025-02-18T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.custom:
@@ -20,39 +21,27 @@ ms.custom:
 - sfi-image-nochange
 ms.service: purview
 ms.subservice: purview-communication-compliance
-ms.collection:
-- purview-compliance
+ms.collection: purview-compliance
 search.appverid:
 - MET150
 - MOE150
-locale: en-us
 document_id: 1f194208-6185-f76c-afb5-015de379e561
 document_version_independent_id: 1f194208-6185-f76c-afb5-015de379e561
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/communication-compliance-case-study.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: communication-compliance-case-study
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/communication-compliance-case-study.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e4f48d48-dfb7-4973-a019-e504674667cb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/495840e0-c52f-49d2-a584-185aefeb98c7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: f7d0ba72-a7e2-42d2-5f46-664f9aa86c37
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/communication-compliance-case-study.md
 ---
 
-# Case study - Contoso configures a Communication Compliance policy to identify potentially inappropriate text | Microsoft Learn
+# Case study - Contoso configures a Communication Compliance policy to identify potentially inappropriate text
 
 Important
 

@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Learn about data loss prevention | Microsoft Learn
+description: Learn how to protect your sensitive information using Microsoft Purview Data Loss Prevention policies and tools and take a tour through the DLP lifecycle.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp
+platformId: 917b3f87-3591-fdbd-88db-b55b07fdaf28
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-06-26T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-06-26T00:00:00Z
 audience: ITPro
 ms.topic: article
 ms.service: purview
@@ -18,39 +19,26 @@ ms.subservice: purview-data-loss-prevention
 ms.collection:
 - highpri
 - purview-compliance
-search.appverid:
-- MET150
-description: Learn how to protect your sensitive information using Microsoft Purview Data Loss Prevention policies and tools and take a tour through the DLP lifecycle.
+search.appverid: MET150
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8500a360-3500-115e-dfcb-a310fb9eb85e
 document_version_independent_id: 8500a360-3500-115e-dfcb-a310fb9eb85e
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-learn-about-dlp.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dlp-learn-about-dlp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/dlp-learn-about-dlp.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 917b3f87-3591-fdbd-88db-b55b07fdaf28
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-learn-about-dlp.md
 ---
 
-# Learn about data loss prevention | Microsoft Learn
+# Learn about data loss prevention
 
 Organizations control sensitive information like:
 

@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: Create and manage self-hosted integration runtimes in Microsoft Purview | Microsoft Learn
+description: Learn how to create and manage self-hosted integration runtimes in Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-map-integration-runtime-self-hosted
+platformId: ec7e3895-b48c-c3a1-6aa1-7be57d1532db
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: blessonj
+ms.author: blessonj
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+f1.keywords: NOCSH
 ms.reviewer: blessonj
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
 ms.subservice: purview-data-map
-ms.collection: 
+ms.collection: ''
 search.appverid:
 - MET150
 - MOE150
-description: Learn how to create and manage self-hosted integration runtimes in Microsoft Purview.
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
-locale: en-us
 document_id: a61a5cc0-9e9f-6a78-4840-b6ef558fbbdb
 document_version_independent_id: a61a5cc0-9e9f-6a78-4840-b6ef558fbbdb
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-map-integration-runtime-self-hosted.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-map-integration-runtime-self-hosted
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-map-integration-runtime-self-hosted.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: ec7e3895-b48c-c3a1-6aa1-7be57d1532db
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-map-integration-runtime-self-hosted.md
 ---
 
-# Create and manage self-hosted integration runtimes in Microsoft Purview | Microsoft Learn
+# Create and manage self-hosted integration runtimes in Microsoft Purview
 
 Important
 

@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Manage audit log retention policies | Microsoft Learn
+description: Discover how to create and customize audit log retention policies in Microsoft Purview to meet your organization's data retention needs.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/audit-log-retention-policies
+platformId: 044c9489-e80c-a1cd-af6d-35232fb0022c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Discover how to create and customize audit log retention policies in Microsoft Purview to meet your organization's data retention needs.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-06-19T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-06-19T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -24,32 +24,23 @@ search.appverid:
 - MET150
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: ad974e17-d2ee-f532-5a54-f745d9f53156
 document_version_independent_id: ad974e17-d2ee-f532-5a54-f745d9f53156
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/audit-log-retention-policies.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: audit-log-retention-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/audit-log-retention-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 044c9489-e80c-a1cd-af6d-35232fb0022c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/audit-log-retention-policies.md
 ---
 
-# Manage audit log retention policies | Microsoft Learn
+# Manage audit log retention policies
 
 You can create and manage audit log retention policies in the [Microsoft Purview portal](purview-portal). Audit log retention policies are part of the new Microsoft Purview Audit (Premium) capabilities. An audit log retention policy lets you specify how long to retain audit logs in your organization. You can retain audit logs for up to 10 years. You can create policies based on the following criteria:
 

@@ -1,14 +1,15 @@
 ---
-layout: Conceptual
 title: Permissions for Data Estate Insights in Microsoft Purview | Microsoft Learn
+description: This article describes what permissions are needed to access access and managed Data Estate Insights in Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/legacy/insights-permissions
+platformId: 9170ddb6-b605-cab4-ba1d-db9268d049e5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: This article describes what permissions are needed to access access and managed Data Estate Insights in Microsoft Purview.
-author: chvukosw
-ms.author: chvukosw
-manager: laurawi
 ms.reviewer: suvirdi
 ms.service: purview
 ms.subservice: purview-data-governance-classic
@@ -17,34 +18,25 @@ ms.custom:
 - sfi-image-nochange
 - msecd-doc-authoring-1030
 ms.topic: how-to
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 094123a6-90cf-0373-fa98-6fe6488f982a
 document_version_independent_id: 094123a6-90cf-0373-fa98-6fe6488f982a
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/legacy/insights-permissions.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: legacy/insights-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/legacy/insights-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 9170ddb6-b605-cab4-ba1d-db9268d049e5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/legacy/insights-permissions.md
 ---
 
-# Permissions for Data Estate Insights in Microsoft Purview | Microsoft Learn
+# Permissions for Data Estate Insights in Microsoft Purview
 
 Important
 

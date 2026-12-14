@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Add your brand to encrypted messages | Microsoft Learn
+description: Learn how to apply your organization's branding to encrypted email messages and the contents of the encryption portal.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/add-your-organization-brand-to-encrypted-messages
+platformId: 797f2db8-e340-f817-40f9-7d7278ba7bf9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: tommoser
+ms.author: tommos
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: tommos
-author: tommoser
+f1.keywords: NOCSH
 manager: kkunes
-ms.date: 2026-11-25T00:00:00.0000000Z
+ms.date: 2026-11-25T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -18,39 +20,26 @@ ms.subservice: purview-encryption
 search.appverid:
 - MET150
 - MOE150
-ms.collection:
-- purview-compliance
+ms.collection: purview-compliance
 ms.custom: msecd-doc-authoring-1014, seo-marvel-apr2020, seo-marvel-jun2020, admindeeplinkMAC, admindeeplinkEXCHANGE, sfi-ga-nochange
-description: Learn how to apply your organization's branding to encrypted email messages and the contents of the encryption portal.
 ai-usage: ai-assisted
-locale: en-us
 document_id: 720ba950-dabf-65c2-2772-208cb87065c9
 document_version_independent_id: 720ba950-dabf-65c2-2772-208cb87065c9
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/add-your-organization-brand-to-encrypted-messages.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: add-your-organization-brand-to-encrypted-messages
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/add-your-organization-brand-to-encrypted-messages.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 797f2db8-e340-f817-40f9-7d7278ba7bf9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/add-your-organization-brand-to-encrypted-messages.md
 ---
 
-# Add your brand to encrypted messages | Microsoft Learn
+# Add your brand to encrypted messages
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

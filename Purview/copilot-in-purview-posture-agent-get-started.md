@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Get started with the Microsoft Purview Posture Agent | Microsoft Learn
+description: Learn how to enable, configure, and monitor Microsoft Purview Posture Agent in Microsoft Purview solutions for enhanced compliance and protection.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/copilot-in-purview-posture-agent-get-started
+platformId: 51d08a71-a569-560a-f61e-6e623fd724aa
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- CSH
-ms.author: tracyp
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2026-06-23T00:00:00.0000000Z
+f1.keywords: CSH
+ms.date: 2026-06-23T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.service: purview
@@ -19,35 +20,24 @@ ms.collection:
 - m365solution-mip
 - m365initiative-compliance
 ms.custom: admindeeplinkCOMPLIANCE
-search.appverid:
-- MET150
-description: Learn how to enable, configure, and monitor Microsoft Purview Posture Agent in Microsoft Purview solutions for enhanced compliance and protection.
-locale: en-us
+search.appverid: MET150
 document_id: fad87f86-5f05-7a95-dd4e-3db92df370c9
 document_version_independent_id: fad87f86-5f05-7a95-dd4e-3db92df370c9
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/copilot-in-purview-posture-agent-get-started.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot-in-purview-posture-agent-get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/copilot-in-purview-posture-agent-get-started.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 51d08a71-a569-560a-f61e-6e623fd724aa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/copilot-in-purview-posture-agent-get-started.md
 ---
 
-# Get started with the Microsoft Purview Posture Agent | Microsoft Learn
+# Get started with the Microsoft Purview Posture Agent
 
 This feature is in preview.
 

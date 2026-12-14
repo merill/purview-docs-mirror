@@ -1,20 +1,20 @@
 ---
-layout: Conceptual
 title: Review conversations in eDiscovery (Premium) | Microsoft Learn
+description: Learn about the conversation reconstruction feature in Microsoft Purview eDiscovery (Premium) (called conversation threading) to reconstruct, review, and export chat conversations in Microsoft Teams and Viva Engage groups.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-conversation-review-sets
+platformId: c6b5bca7-d299-cf68-e1fa-10a341ee0f70
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn about the conversation reconstruction feature in Microsoft Purview eDiscovery (Premium) (called conversation threading) to reconstruct, review, and export chat conversations in Microsoft Teams and Viva Engage groups.
 ms.custom:
 - seo-marvel-mar2020
 - sfi-image-nochange
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: how-to
@@ -26,34 +26,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-locale: en-us
 document_id: 17000d1f-93a5-d5c2-6920-cc04086aec7e
 document_version_independent_id: 17000d1f-93a5-d5c2-6920-cc04086aec7e
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-conversation-review-sets.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-conversation-review-sets
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-conversation-review-sets.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: c6b5bca7-d299-cf68-e1fa-10a341ee0f70
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-conversation-review-sets.md
 ---
 
-# Review conversations in eDiscovery (Premium) | Microsoft Learn
+# Review conversations in eDiscovery (Premium)
 
 Caution
 

@@ -1,15 +1,16 @@
 ---
-layout: Conceptual
 title: Learn about the eDiscovery workflow | Microsoft Learn
+description: Learn about the eDiscovery workflow in the Microsoft Purview portal.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/edisc-workflow
+platformId: 5f2736c4-bfbe-e672-5200-e490735f4248
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn about the eDiscovery workflow in the Microsoft Purview portal.
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-04-02T00:00:00.0000000Z
+ms.date: 2026-04-02T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: purview
@@ -20,33 +21,25 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ai-usage: ai-assisted
-locale: en-us
 document_id: b41ce67a-e04c-2433-189f-cb504bc029a6
 document_version_independent_id: b41ce67a-e04c-2433-189f-cb504bc029a6
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-workflow.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: edisc-workflow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/edisc-workflow.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 5f2736c4-bfbe-e672-5200-e490735f4248
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-workflow.md
 ---
 
-# Learn about the eDiscovery workflow | Microsoft Learn
+# Learn about the eDiscovery workflow
 
 The eDiscovery workflow helps you quickly identify, investigate, and take action on electronically stored information (ESI) in your organization. Identifying and taking action on ESI items by using eDiscovery uses the following improved workflow:
 

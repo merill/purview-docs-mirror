@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: User roles for starting Microsoft 365 trials | Microsoft Learn
+description: Learn which user roles are required in order to sign up for a trial of Microsoft 365 Purview and security products.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/purview-trial-roles
+platformId: ddef7b97-4329-81c4-1a34-6c5188a1cc3a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-04-28T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-04-28T00:00:00Z
 audience: Admin
 ms.topic: get-started
 ms.service: purview
 ms.subservice: purview-compliance-trials
-ms.collection:
-- purview-compliance
+ms.collection: purview-compliance
 search.appverid:
 - MOE150
 - MET150
-description: Learn which user roles are required in order to sign up for a trial of Microsoft 365 Purview and security products.
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 61a337a6-81fa-d801-70b0-cd6bcb5135e8
 document_version_independent_id: 61a337a6-81fa-d801-70b0-cd6bcb5135e8
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview-trial-roles.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: purview-trial-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/purview-trial-roles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: ddef7b97-4329-81c4-1a34-6c5188a1cc3a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview-trial-roles.md
 ---
 
-# User roles for starting Microsoft 365 trials | Microsoft Learn
+# User roles for starting Microsoft 365 trials
 
 This article outlines the user roles required in order to enroll your organization in a Microsoft 365 trial.
 

@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Search for and delete Copilot data | Microsoft Learn
+description: Use eDiscovery (Premium) and the Microsoft Graph Explorer to search for and delete Microsoft 365 Copilot and Microsoft 365 Copilot Chat data.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-search-and-delete-copilot-data
+platformId: c26c4fa1-2b89-66a2-9e38-5730f4929f10
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Use eDiscovery (Premium) and the Microsoft Graph Explorer to search for and delete Microsoft 365 Copilot and Microsoft 365 Copilot Chat data.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 ms.update-cycle: 180-days
 audience: Admin
@@ -26,32 +26,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-locale: en-us
 document_id: cbab3dfc-c4d5-39cf-4fe7-f21adb2079f8
 document_version_independent_id: cbab3dfc-c4d5-39cf-4fe7-f21adb2079f8
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-search-and-delete-copilot-data.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-search-and-delete-copilot-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-search-and-delete-copilot-data.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: c26c4fa1-2b89-66a2-9e38-5730f4929f10
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-search-and-delete-copilot-data.md
 ---
 
-# Search for and delete Copilot data | Microsoft Learn
+# Search for and delete Copilot data
 
 Caution
 

@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Near duplicate detection in eDiscovery | Microsoft Learn
+description: Use near duplicate detection to group textually similar documents when analyzing case data in eDiscovery (Premium).
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-near-duplicate-detection
+platformId: ae279c4c-43ce-c826-9e07-50c8369aab0f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Use near duplicate detection to group textually similar documents when analyzing case data in eDiscovery (Premium).
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: article
@@ -23,36 +23,25 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-ms.assetid: 
+ms.assetid: ''
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: 3cef5412-65d4-2273-82ab-fe3e9bb7ccf6
 document_version_independent_id: 3cef5412-65d4-2273-82ab-fe3e9bb7ccf6
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-near-duplicate-detection.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-near-duplicate-detection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-near-duplicate-detection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: ae279c4c-43ce-c826-9e07-50c8369aab0f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-near-duplicate-detection.md
 ---
 
-# Near duplicate detection in eDiscovery | Microsoft Learn
+# Near duplicate detection in eDiscovery
 
 Caution
 

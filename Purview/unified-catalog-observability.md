@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: Data Observability in Microsoft Purview Unified Catalog (preview) | Microsoft Learn
+description: Learn about data observability (preview) in Microsoft Purview Unified Catalog.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/unified-catalog-observability
+platformId: 2de10a18-45bb-c4a3-8e68-235f02e55e51
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickdoughty
+ms.author: nidought
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+f1.keywords: NOCSH
 ms.reviewer: nidought
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
 ms.subservice: purview-data-governance
-ms.collection: 
+ms.collection: ''
 search.appverid:
 - MET150
 - MOE150
-description: Learn about data observability (preview) in Microsoft Purview Unified Catalog.
-locale: en-us
 document_id: 69c75a13-d4e8-e550-e998-509d913ad2a8
 document_version_independent_id: 69c75a13-d4e8-e550-e998-509d913ad2a8
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/unified-catalog-observability.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: unified-catalog-observability
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/unified-catalog-observability.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 2de10a18-45bb-c4a3-8e68-235f02e55e51
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/unified-catalog-observability.md
 ---
 
-# Data Observability in Microsoft Purview Unified Catalog (preview) | Microsoft Learn
+# Data Observability in Microsoft Purview Unified Catalog (preview)
 
 Important
 

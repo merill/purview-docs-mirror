@@ -1,55 +1,45 @@
 ---
-layout: Conceptual
 title: Apply encryption using sensitivity labels | Microsoft Learn
+description: Configure sensitivity labels for encryption that protects your data by restricting access and usage.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/encryption-sensitivity-labels
+platformId: e08c87e6-4f76-ea57-a19d-7d6cef041ea0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2026-04-15T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-04-15T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
 ms.subservice: purview-information-protection
-ms.collection:
-- purview-compliance
+ms.collection: purview-compliance
 search.appverid:
 - MOE150
 - MET150
-description: Configure sensitivity labels for encryption that protects your data by restricting access and usage.
 ms.custom:
 - seo-marvel-apr2020
 - sfi-image-nochange
-locale: en-us
 document_id: 744066d6-5b45-31cf-8d7c-a723b077e5ac
 document_version_independent_id: 744066d6-5b45-31cf-8d7c-a723b077e5ac
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/encryption-sensitivity-labels.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: encryption-sensitivity-labels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/encryption-sensitivity-labels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: e08c87e6-4f76-ea57-a19d-7d6cef041ea0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/encryption-sensitivity-labels.md
 ---
 
-# Apply encryption using sensitivity labels | Microsoft Learn
+# Apply encryption using sensitivity labels
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

@@ -1,50 +1,39 @@
 ---
-layout: Conceptual
 title: 'Step 2: Expand protection to endpoints - Lightweight guide to mitigate data leakage | Microsoft Learn'
+description: Create custom sensitive information types, configure client-side auto-labeling, and deploy DLP for Teams, endpoints, and email.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-lightweight-dlp-step2
+platformId: 2ab225d3-37d7-3f7b-e8c3-d57d34c37abc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: maximebombardier
+ms.author: maximeb
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Create custom sensitive information types, configure client-side auto-labeling, and deploy DLP for Teams, endpoints, and email.
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: maximeb
-ms.date: 2026-03-31T00:00:00.0000000Z
+ms.date: 2026-03-31T00:00:00Z
 audience: ITPro
 ms.topic: best-practice
 ms.service: purview
-ms.collection:
-- purview-deployment-models
+ms.collection: purview-deployment-models
 ai-usage: ai-assisted
-locale: en-us
 document_id: cca2968c-7948-c27f-4eaf-6fd5f9683930
 document_version_independent_id: cca2968c-7948-c27f-4eaf-6fd5f9683930
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-lightweight-dlp-step2.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploymentmodels/depmod-lightweight-dlp-step2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/deploymentmodels/depmod-lightweight-dlp-step2.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 2ab225d3-37d7-3f7b-e8c3-d57d34c37abc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-lightweight-dlp-step2.md
 ---
 
-# Step 2: Expand protection to endpoints - Lightweight guide to mitigate data leakage | Microsoft Learn
+# Step 2: Expand protection to endpoints - Lightweight guide to mitigate data leakage
 
 This guide is divided into three steps:
 

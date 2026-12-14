@@ -1,15 +1,16 @@
 ---
-layout: Conceptual
 title: Configure tag templates in eDiscovery | Microsoft Learn
+description: Learn about tag templates in eDiscovery in the Microsoft Purview portal.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/edisc-settings-tag-templates
+platformId: 5bfd6581-cee7-b020-02a2-5c371d6f9905
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn about tag templates in eDiscovery in the Microsoft Purview portal.
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-04-02T00:00:00.0000000Z
+ms.date: 2026-04-02T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -20,35 +21,25 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ai-usage: ai-assisted
-locale: en-us
 document_id: d9e1921c-a6d3-031a-bf61-f238e2948b70
 document_version_independent_id: d9e1921c-a6d3-031a-bf61-f238e2948b70
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-settings-tag-templates.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: edisc-settings-tag-templates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/edisc-settings-tag-templates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 5bfd6581-cee7-b020-02a2-5c371d6f9905
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-settings-tag-templates.md
 ---
 
-# Configure tag templates in eDiscovery | Microsoft Learn
+# Configure tag templates in eDiscovery
 
 Use tag templates to define and standardize tags and the review workflow across all [cases](edisc-cases-manage) and [review sets](edisc-review-set-manage) in your organization. Each tag template contains tag groups where you can create a grouping structure for individual tags.
 

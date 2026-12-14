@@ -1,19 +1,19 @@
 ---
-layout: Conceptual
 title: Overview of collections in eDiscovery (Premium) | Microsoft Learn
+description: Use collections in eDiscovery (Premium) to search for and collect content that's relative to your case or investigation.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-collections
+platformId: e0da1945-bfb5-d095-d6f4-654593336b9a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Use collections in eDiscovery (Premium) to search for and collect content that's relative to your case or investigation.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
+f1.keywords: NOCSH
 ms.reviewer: nickrob
-ms.date: 2024-10-31T00:00:00.0000000Z
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
-manager: laurawi
 audience: Admin
 ms.topic: article
 ms.service: purview
@@ -24,30 +24,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-locale: en-us
 document_id: 2e919c52-dc71-31b0-997f-0b720b0e301d
 document_version_independent_id: 2e919c52-dc71-31b0-997f-0b720b0e301d
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-collections.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-collections
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-collections.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: e0da1945-bfb5-d095-d6f4-654593336b9a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-collections.md
 ---
 
-# Overview of collections in eDiscovery (Premium) | Microsoft Learn
+# Overview of collections in eDiscovery (Premium)
 
 Caution
 

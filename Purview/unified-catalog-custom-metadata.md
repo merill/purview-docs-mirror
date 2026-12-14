@@ -1,53 +1,46 @@
 ---
-layout: Conceptual
 title: Custom metadata (preview) in Microsoft Purview Unified Catalog | Microsoft Learn
+description: Learn about the different types of custom metadata (preview) in Microsoft Purview Unified Catalog and how to apply it to your data assets and business concepts.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/unified-catalog-custom-metadata
+platformId: f35f8d20-6a39-e7ff-3049-f06fe3d7d127
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: sidontha
+ms.author: sidontha
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+f1.keywords: NOCSH
 ms.reviewer: sidontha
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
 ms.subservice: purview-data-governance
-ms.collection: 
+ms.collection: ''
 search.appverid:
 - MET150
 - MOE150
 ai.usage: ai-assisted
-description: Learn about the different types of custom metadata (preview) in Microsoft Purview Unified Catalog and how to apply it to your data assets and business concepts.
-locale: en-us
 document_id: 43d07fbe-ebc8-a20b-b08f-b9efe75290cd
 document_version_independent_id: 43d07fbe-ebc8-a20b-b08f-b9efe75290cd
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/unified-catalog-custom-metadata.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: unified-catalog-custom-metadata
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/unified-catalog-custom-metadata.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: f35f8d20-6a39-e7ff-3049-f06fe3d7d127
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/unified-catalog-custom-metadata.md
 ---
 
-# Custom metadata (preview) in Microsoft Purview Unified Catalog | Microsoft Learn
+# Custom metadata (preview) in Microsoft Purview Unified Catalog
 
 Important
 

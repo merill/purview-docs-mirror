@@ -1,15 +1,16 @@
 ---
-layout: Conceptual
 title: Use Data Security Posture Management analytics trends and reports - (classic) | Microsoft Learn
+description: Learn how analytics reports with Data Security Posture Management (classic).
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-security-posture-management-reports
+platformId: df6a1f3b-ddf6-fefd-794f-632248a88595
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how analytics reports with Data Security Posture Management (classic).
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2025-12-15T00:00:00.0000000Z
+ms.date: 2025-12-15T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: purview
@@ -20,32 +21,24 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-f1.keywords:
-- NOCSH
-locale: en-us
+f1.keywords: NOCSH
 document_id: fdfd28b7-483a-e433-7bc4-8e7882eb1704
 document_version_independent_id: fdfd28b7-483a-e433-7bc4-8e7882eb1704
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-security-posture-management-reports.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-security-posture-management-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-security-posture-management-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: df6a1f3b-ddf6-fefd-794f-632248a88595
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-security-posture-management-reports.md
 ---
 
-# Use Data Security Posture Management analytics trends and reports - (classic) | Microsoft Learn
+# Use Data Security Posture Management analytics trends and reports - (classic)
 
 Note
 

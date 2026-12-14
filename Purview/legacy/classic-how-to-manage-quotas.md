@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Manage resources and quotas for classic data governance - Microsoft Purview | Microsoft Learn
+description: Learn about the quotas and limits on resources for classic Microsoft Purview Data Governance and how to request quota increases.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/legacy/classic-how-to-manage-quotas
+platformId: ae5cc1b1-0c0e-fbcd-e08e-c965776b2a54
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: blessonj
+ms.author: blessonj
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn about the quotas and limits on resources for classic Microsoft Purview Data Governance and how to request quota increases.
-author: chvukosw
-ms.author: chvukosw
-manager: laurawi
 ms.reviewer: blessonj
 ms.service: purview
 ms.subservice: purview-data-map-classic
 ms.topic: limits-and-quotas
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 664f3721-8faa-420e-b6cd-68505c46d8a2
 document_version_independent_id: 664f3721-8faa-420e-b6cd-68505c46d8a2
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/legacy/classic-how-to-manage-quotas.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: legacy/classic-how-to-manage-quotas
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/legacy/classic-how-to-manage-quotas.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: ae5cc1b1-0c0e-fbcd-e08e-c965776b2a54
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/legacy/classic-how-to-manage-quotas.md
 ---
 
-# Manage resources and quotas for classic data governance - Microsoft Purview | Microsoft Learn
+# Manage resources and quotas for classic data governance - Microsoft Purview
 
 Important
 

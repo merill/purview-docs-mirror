@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Export policy configuration in Microsoft Purview | Microsoft Learn
+description: Learn how to export your Microsoft Purview policy configuration as a ZIP file for support requests, configuration backup, and policy analysis.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/purview-policy-export
+platformId: 4ef5c27b-c5ad-09d7-1d80-ac3c28b4b28d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: None
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to export your Microsoft Purview policy configuration as a ZIP file for support requests, configuration backup, and policy analysis.
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-04-13T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-04-13T00:00:00Z
 ms.service: purview
 ms.subservice: purview-portal
 audience: ITPro
@@ -23,32 +23,23 @@ ms.custom:
 - admindeeplinkCOMPLIANCE
 - intro-overview
 ai-usage: ai-assisted
-locale: en-us
 document_id: cb351098-e45e-71ba-a04d-62c76c0d8196
 document_version_independent_id: cb351098-e45e-71ba-a04d-62c76c0d8196
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview-policy-export.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: purview-policy-export
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/purview-policy-export.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 4ef5c27b-c5ad-09d7-1d80-ac3c28b4b28d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview-policy-export.md
 ---
 
-# Export policy configuration in Microsoft Purview | Microsoft Learn
+# Export policy configuration in Microsoft Purview
 
 The **Export to zip** option on the policies page downloads a point-in-time snapshot of all your policy configurations as a ZIP file in XML format. The export captures the full configuration details for every policy in the current solution at the moment of export, including rules, conditions, actions, scoping, and priority settings where relevant. For example, Label policies include the labels in the export, but not rules or conditions as they don't have any. You can't select individual policies for export—the ZIP file always contains all policies.
 

@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Configure permissions filtering for eDiscovery | Microsoft Learn
+description: Use search permissions filtering to let eDiscovery managers search only a subset of mailboxes and sites in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-permissions-filtering-for-content-search
+platformId: fb1acb36-25e9-8526-3db0-f8a243754dd6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Use search permissions filtering to let eDiscovery managers search only a subset of mailboxes and sites in your organization.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: how-to
@@ -24,30 +24,23 @@ search.appverid:
 - MOE150
 - MET150
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 51420b6c-c26c-e486-d83d-d97366aad952
 document_version_independent_id: 51420b6c-c26c-e486-d83d-d97366aad952
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-permissions-filtering-for-content-search.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-permissions-filtering-for-content-search
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-permissions-filtering-for-content-search.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: fb1acb36-25e9-8526-3db0-f8a243754dd6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-permissions-filtering-for-content-search.md
 ---
 
-# Configure permissions filtering for eDiscovery | Microsoft Learn
+# Configure permissions filtering for eDiscovery
 
 Caution
 

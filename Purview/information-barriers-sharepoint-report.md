@@ -1,20 +1,21 @@
 ---
-layout: Conceptual
 title: Create an Information Barriers policy compliance report | Microsoft Learn
+description: Learn how to find noncompliant sites after Information Barriers policies change.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint-report
+platformId: 7fb64938-82ae-be2d-9075-597faba93b8e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: srmuppana
+ms.author: nibandyo
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-ms.date: 2026-10-27T00:00:00.0000000Z
-description: Learn how to find noncompliant sites after Information Barriers policies change.
-ms.author: srmuppana
-author: srmuppana
+ms.date: 2026-10-27T00:00:00Z
 manager: dbolick
 recommendations: true
 ms.reviewer: nibandyo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: purview
 ms.subservice: purview-information-barriers
@@ -28,30 +29,23 @@ ms.collection:
 - M365-collaboration
 ai-usage: ai-assisted
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 9615f31a-ffee-626d-5375-ea0447bd2ca0
 document_version_independent_id: 9615f31a-ffee-626d-5375-ea0447bd2ca0
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/information-barriers-sharepoint-report.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: information-barriers-sharepoint-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/information-barriers-sharepoint-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 7fb64938-82ae-be2d-9075-597faba93b8e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/information-barriers-sharepoint-report.md
 ---
 
-# Create an Information Barriers policy compliance report | Microsoft Learn
+# Create an Information Barriers policy compliance report
 
 If a compliance administrator changes an existing Information Barriers policy, the change might affect the compatibility of segments already associated with a site.
 

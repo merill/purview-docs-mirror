@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Investigate and remediate Communication Compliance alerts | Microsoft Learn
+description: Investigate and remediate Communication Compliance alerts in Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/communication-compliance-investigate-remediate
+platformId: 6744d735-76a7-7bdb-525a-aa1cd9ae580a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Investigate and remediate Communication Compliance alerts in Microsoft Purview.
 keywords: Microsoft 365, Microsoft Purview, compliance, Communication Compliance
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-06-22T00:00:00.0000000Z
+ms.date: 2026-06-22T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -23,34 +24,23 @@ search.appverid:
 - MET150
 - MOE150
 ai-usage: ai-assisted
-locale: en-us
 document_id: f5943932-8723-73be-b15b-8fc3f5e6cb5a
 document_version_independent_id: f5943932-8723-73be-b15b-8fc3f5e6cb5a
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/communication-compliance-investigate-remediate.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: communication-compliance-investigate-remediate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/communication-compliance-investigate-remediate.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: 6744d735-76a7-7bdb-525a-aa1cd9ae580a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/communication-compliance-investigate-remediate.md
 ---
 
-# Investigate and remediate Communication Compliance alerts | Microsoft Learn
+# Investigate and remediate Communication Compliance alerts
 
 Important
 

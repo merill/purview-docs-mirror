@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Quickstart - Share data | Microsoft Learn
+description: Learn how to securely share data from your environment using Microsoft Purview Data Sharing.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/legacy/quickstart-data-share
+platformId: 24d6dbd8-9e89-f370-bef1-c94a137ed0ce
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to securely share data from your environment using Microsoft Purview Data Sharing.
-author: chvukosw
-ms.author: chvukosw
-manager: laurawi
 ms.reviewer: sidnotha
 ms.service: purview
 ms.subservice: purview-data-governance-classic
 ms.topic: quickstart
 ms.custom: references_regions, devx-track-azurepowershell, msecd-doc-authoring-1030
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: c0df742e-104f-a11a-5b1f-4216347cc175
 document_version_independent_id: c0df742e-104f-a11a-5b1f-4216347cc175
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/legacy/quickstart-data-share.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: legacy/quickstart-data-share
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/legacy/quickstart-data-share.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7cf8f81d-2989-4e5d-aa91-5191d10a3323
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1cb9c90f-9a3f-4389-8367-0a20c542621f
-platformId: 24d6dbd8-9e89-f370-bef1-c94a137ed0ce
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/legacy/quickstart-data-share.md
 ---
 
-# Quickstart - Share data | Microsoft Learn
+# Quickstart - Share data
 
 Important
 

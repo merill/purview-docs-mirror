@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Assign eDiscovery permissions in the Microsoft Purview portal | Microsoft Learn
+description: Learn how to assign eDiscovery permissions in the Microsoft Purview portal so users can search, hold, and export content in compliance cases.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-assign-permissions
+platformId: 2f10c983-751b-a312-14ed-079502cb6756
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to assign eDiscovery permissions in the Microsoft Purview portal so users can search, hold, and export content in compliance cases.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: how-to
@@ -26,32 +26,23 @@ search.appverid:
 ms.custom:
 - seo-marvel-apr2020
 - admindeeplinkCOMPLIANCE
-locale: en-us
 document_id: fceb5d1f-6741-8219-ec80-e50d0f21169f
 document_version_independent_id: fceb5d1f-6741-8219-ec80-e50d0f21169f
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-assign-permissions.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-assign-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-assign-permissions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 2f10c983-751b-a312-14ed-079502cb6756
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-assign-permissions.md
 ---
 
-# Assign eDiscovery permissions in the Microsoft Purview portal | Microsoft Learn
+# Assign eDiscovery permissions in the Microsoft Purview portal
 
 Caution
 

@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: Create resource set pattern rules in Microsoft Purview | Microsoft Learn
+description: Learn how to create a resource set pattern rule to overwrite how assets get grouped into resource sets in Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-map-resource-set-pattern-rules
+platformId: 97302e93-adcc-604e-e1d0-2f8a9e35a9d6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: blessonj
+ms.author: blessonj
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+f1.keywords: NOCSH
 ms.reviewer: blessonj
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
 ms.subservice: purview-data-map
-ms.collection: 
+ms.collection: ''
 search.appverid:
 - MET150
 - MOE150
-description: Learn how to create a resource set pattern rule to overwrite how assets get grouped into resource sets in Microsoft Purview.
-locale: en-us
 document_id: 1b7bffe7-c7dd-a6c3-8a25-de15ff051d9e
 document_version_independent_id: 1b7bffe7-c7dd-a6c3-8a25-de15ff051d9e
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-map-resource-set-pattern-rules.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-map-resource-set-pattern-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-map-resource-set-pattern-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 97302e93-adcc-604e-e1d0-2f8a9e35a9d6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-map-resource-set-pattern-rules.md
 ---
 
-# Create resource set pattern rules in Microsoft Purview | Microsoft Learn
+# Create resource set pattern rules in Microsoft Purview
 
 Important
 

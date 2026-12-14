@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Configure SharePoint with a sensitivity label to extend permissions to downloaded documents | Microsoft Learn
+description: Configure a SharePoint document library with a sensitivity label to extend existing permissions to documents that are downloaded, and protect files from being copied or moved.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/sensitivity-labels-sharepoint-extend-permissions
+platformId: 36fd6bb5-ab10-1957-19f0-1cf4714c7f23
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2026-02-23T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-02-23T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -21,31 +22,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-description: Configure a SharePoint document library with a sensitivity label to extend existing permissions to documents that are downloaded, and protect files from being copied or moved.
-locale: en-us
 document_id: 7267b82b-0831-0980-7831-b32011310aa8
 document_version_independent_id: 7267b82b-0831-0980-7831-b32011310aa8
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/sensitivity-labels-sharepoint-extend-permissions.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sensitivity-labels-sharepoint-extend-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/sensitivity-labels-sharepoint-extend-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 36fd6bb5-ab10-1957-19f0-1cf4714c7f23
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/sensitivity-labels-sharepoint-extend-permissions.md
 ---
 
-# Configure SharePoint with a sensitivity label to extend permissions to downloaded documents | Microsoft Learn
+# Configure SharePoint with a sensitivity label to extend permissions to downloaded documents
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

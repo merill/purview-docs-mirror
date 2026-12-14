@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Email threading in eDiscovery (Premium) | Microsoft Learn
+description: When conducting an eDiscovery (Premium) analysis, email threading parses an email conversation and separates each message into different categories.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-email-threading
+platformId: ba95df16-632f-9ce2-300f-1c1e89d4130a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: When conducting an eDiscovery (Premium) analysis, email threading parses an email conversation and separates each message into different categories.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: article
@@ -24,34 +24,23 @@ search.appverid:
 - MOE150
 - MET150
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: 655f6558-e312-bfc7-acf7-dc2b26dc4050
 document_version_independent_id: 655f6558-e312-bfc7-acf7-dc2b26dc4050
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-email-threading.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-email-threading
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-email-threading.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: ba95df16-632f-9ce2-300f-1c1e89d4130a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-email-threading.md
 ---
 
-# Email threading in eDiscovery (Premium) | Microsoft Learn
+# Email threading in eDiscovery (Premium)
 
 Caution
 

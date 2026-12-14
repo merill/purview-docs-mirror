@@ -1,40 +1,35 @@
 ---
-layout: Hub
 title: Microsoft Purview | Microsoft Learn
+description: Microsoft documentation and resources you need to get started with Microsoft Purview for data governance, data security, and data compliance capabilities.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/
+platformId: 0b3758da-a166-938c-d3ff-9cf5376bdf6f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: hub
 summary: Microsoft Purview is a comprehensive portfolio of products spanning data governance, data security, and data compliance solutions.
+schema: Hub
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Microsoft documentation and resources you need to get started with Microsoft Purview for data governance, data security, and data compliance capabilities.
 ms.service: purview
 ms.topic: hub-page
 ms.collection:
 - purview-compliance
 - essentials-navigation
-author: chvukosw
-ms.author: chvukosw
-ms.date: 2025-04-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-25T00:00:00Z
 document_id: 27495d50-4884-58a2-7e71-85d0140717e2
 document_version_independent_id: 27495d50-4884-58a2-7e71-85d0140717e2
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/index.yml
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: hub
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 0b3758da-a166-938c-d3ff-9cf5376bdf6f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/index.yml
 ---
 
 # Microsoft Purview

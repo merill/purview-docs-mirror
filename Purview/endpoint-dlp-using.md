@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Endpoint DLP policy scenarios in Microsoft Purview | Microsoft Learn
+description: Explore scenario-based guidance for using Microsoft Purview Endpoint DLP to audit, alert, block, and enforce controls on sensitive data across devices and integrated services.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/endpoint-dlp-using
+platformId: 65bcb2d4-19b4-ba0e-9081-b7ccf5a84c1d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- CSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-06-26T00:00:00.0000000Z
+f1.keywords: CSH
+ms.date: 2026-06-26T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.service: purview
@@ -19,35 +20,26 @@ ms.collection:
 - highpri
 - purview-compliance
 - SPO_Content
-search.appverid:
-- MET150
-description: Explore scenario-based guidance for using Microsoft Purview Endpoint DLP to audit, alert, block, and enforce controls on sensitive data across devices and integrated services.
+search.appverid: MET150
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: 1e2b3a3a-d052-48e8-d81f-a8f396ffc3f6
 document_version_independent_id: 1e2b3a3a-d052-48e8-d81f-a8f396ffc3f6
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/endpoint-dlp-using.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: endpoint-dlp-using
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/endpoint-dlp-using.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 65bcb2d4-19b4-ba0e-9081-b7ccf5a84c1d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/endpoint-dlp-using.md
 ---
 
-# Endpoint DLP policy scenarios in Microsoft Purview | Microsoft Learn
+# Endpoint DLP policy scenarios in Microsoft Purview
 
 This article provides guidance on using Endpoint Data Loss Prevention (DLP) capabilities within Microsoft Purview to help safeguard sensitive information across organizational devices. It focuses on practical, scenario-based approaches for creating and modifying DLP policies, including auditing, alerting, blocking actions, and enforcing controls on how sensitive data is accessed, shared, or transferred. By addressing common administrative use cases, this guidance helps define how policies can be applied across endpoints and integrated services to monitor and regulate user activity effectively.
 

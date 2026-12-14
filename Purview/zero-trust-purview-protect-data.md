@@ -1,45 +1,35 @@
 ---
-layout: Conceptual
 title: Security guidance - Protect data | Microsoft Learn
+description: Improve your security posture with the Microsoft Purview Zero Trust assessment to protect your organization's data.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/zero-trust-purview-protect-data
+platformId: c24183a6-d5bb-7853-9227-399cb713268a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Improve your security posture with the Microsoft Purview Zero Trust assessment to protect your organization's data.
 ms.service: purview
 ms.topic: concept-article
-ms.date: 2026-03-31T00:00:00.0000000Z
-ms.author: tracyp
-author: MSFTTracyP
-manager: laurawi
-locale: en-us
+ms.date: 2026-03-31T00:00:00Z
 document_id: 7226a485-7e28-e4d9-1acb-ee6b10248858
 document_version_independent_id: 7226a485-7e28-e4d9-1acb-ee6b10248858
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/zero-trust-purview-protect-data.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: zero-trust-purview-protect-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/zero-trust-purview-protect-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: c24183a6-d5bb-7853-9227-399cb713268a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/zero-trust-purview-protect-data.md
 ---
 
-# Security guidance - Protect data | Microsoft Learn
+# Security guidance - Protect data
 
 Protecting your organization's data means ensuring that encrypted content can flow securely to and from authorized users, both inside and outside your organization. Misconfigured settings can silently block legitimate collaboration on protected content, leaving users unable to open encrypted files or emails from external partners.
 

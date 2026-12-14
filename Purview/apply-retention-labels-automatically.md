@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Automatically apply a retention label to Microsoft 365 items | Microsoft Learn
+description: Create auto-labeling retention policies so you can automatically apply labels to retain what you need and delete what you don't
 canonicalUrl: https://learn.microsoft.com/en-us/purview/apply-retention-labels-automatically
+platformId: b1ce1dce-ecf4-5d69-4716-7b82382aa321
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2026-02-26T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-02-26T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -22,35 +23,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-description: Create auto-labeling retention policies so you can automatically apply labels to retain what you need and delete what you don't
-locale: en-us
 document_id: b0f44eb6-740f-9145-dbe4-548a6426e024
 document_version_independent_id: b0f44eb6-740f-9145-dbe4-548a6426e024
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/apply-retention-labels-automatically.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: apply-retention-labels-automatically
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/apply-retention-labels-automatically.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: b1ce1dce-ecf4-5d69-4716-7b82382aa321
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/apply-retention-labels-automatically.md
 ---
 
-# Automatically apply a retention label to Microsoft 365 items | Microsoft Learn
+# Automatically apply a retention label to Microsoft 365 items
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

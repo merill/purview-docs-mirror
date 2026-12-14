@@ -1,56 +1,45 @@
 ---
-layout: Conceptual
 title: Troubleshoot Power BI tenant scans in Microsoft Purview | Microsoft Learn
+description: Learn how to troubleshoot Power BI tenant scans in Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/register-scan-power-bi-tenant-troubleshoot
+platformId: f2ab218a-5d6f-c747-560b-53299cc8d5a4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: Chinmaya-Gupta
+ms.author: chigupta
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+f1.keywords: NOCSH
 ms.reviewer: chigupta
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
 ms.subservice: purview-data-map
-ms.collection: 
+ms.collection: ''
 search.appverid:
 - MET150
 - MOE150
-description: Learn how to troubleshoot Power BI tenant scans in Microsoft Purview.
-locale: en-us
 document_id: 3e052391-2cae-2675-836e-74caebfad199
 document_version_independent_id: 3e052391-2cae-2675-836e-74caebfad199
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/register-scan-power-bi-tenant-troubleshoot.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: register-scan-power-bi-tenant-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/register-scan-power-bi-tenant-troubleshoot.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: f2ab218a-5d6f-c747-560b-53299cc8d5a4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/register-scan-power-bi-tenant-troubleshoot.md
 ---
 
-# Troubleshoot Power BI tenant scans in Microsoft Purview | Microsoft Learn
+# Troubleshoot Power BI tenant scans in Microsoft Purview
 
 Important
 

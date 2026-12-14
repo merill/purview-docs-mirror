@@ -1,15 +1,16 @@
 ---
-layout: Conceptual
 title: Create a search for a case in eDiscovery | Microsoft Learn
+description: Learn how to create and run a search for a Microsoft Purview eDiscovery case, select data sources, build queries, and review search results.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/edisc-search-query
+platformId: 809384f0-3094-fad0-4184-51ac80d42253
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to create and run a search for a Microsoft Purview eDiscovery case, select data sources, build queries, and review search results.
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-09-19T00:00:00.0000000Z
+ms.date: 2026-09-19T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -20,35 +21,26 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ai-usage: ai-assisted
-ms.custom:
-- msecd-doc-authoring-1028
-locale: en-us
+ms.custom: msecd-doc-authoring-1028
 document_id: 8665a433-e076-6aef-98ba-dfe57a9a0ac7
 document_version_independent_id: 8665a433-e076-6aef-98ba-dfe57a9a0ac7
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-search-query.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: edisc-search-query
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/edisc-search-query.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 809384f0-3094-fad0-4184-51ac80d42253
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-search-query.md
 ---
 
-# Create a search for a case in eDiscovery | Microsoft Learn
+# Create a search for a case in eDiscovery
 
 Use search in eDiscovery to find in-place content such as email, documents, and instant messaging conversations in your organization that are relevant to a case. Use search to find content in these cloud-based Microsoft 365 data sources:
 

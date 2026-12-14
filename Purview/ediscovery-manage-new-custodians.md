@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Manage custodians in an eDiscovery (Premium) case | Microsoft Learn
+description: Learn how to view details, edit, and bulk edit the list of custodians in an eDiscovery (Premium) case.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-manage-new-custodians
+platformId: b0b935d8-bf65-a287-d956-5e743c5527ce
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to view details, edit, and bulk edit the list of custodians in an eDiscovery (Premium) case.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: how-to
@@ -24,34 +24,23 @@ search.appverid:
 - MOE150
 - MET150
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 420816ba-4080-b0f1-0dce-88f8521e294a
 document_version_independent_id: 420816ba-4080-b0f1-0dce-88f8521e294a
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-manage-new-custodians.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-manage-new-custodians
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-manage-new-custodians.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: b0b935d8-bf65-a287-d956-5e743c5527ce
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-manage-new-custodians.md
 ---
 
-# Manage custodians in an eDiscovery (Premium) case | Microsoft Learn
+# Manage custodians in an eDiscovery (Premium) case
 
 Caution
 

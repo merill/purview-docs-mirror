@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Learn about DLP file quarantine for SharePoint and OneDrive | Microsoft Learn
+description: Learn how DLP file quarantine for SharePoint and OneDrive automatically moves sensitive files to an admin-controlled quarantine location.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/dlp-spo-odb-quarantine-learn
+platformId: fed472a4-21b8-bd83-6357-0e478ee73f32
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- CSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-03-24T00:00:00.0000000Z
+f1.keywords: CSH
+ms.date: 2026-03-24T00:00:00Z
 audience: ITPro
 ms.topic: article
 ms.service: purview
@@ -19,36 +20,25 @@ ms.collection:
 - purview-compliance
 - m365solution-mip
 - m365initiative-compliance
-search.appverid:
-- MET150
-description: Learn how DLP file quarantine for SharePoint and OneDrive automatically moves sensitive files to an admin-controlled quarantine location.
+search.appverid: MET150
 ai-usage: ai-assisted
-locale: en-us
 document_id: 3bc69fa7-4006-4395-06aa-75dfbc3f641a
 document_version_independent_id: 3bc69fa7-4006-4395-06aa-75dfbc3f641a
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-spo-odb-quarantine-learn.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dlp-spo-odb-quarantine-learn
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/dlp-spo-odb-quarantine-learn.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: fed472a4-21b8-bd83-6357-0e478ee73f32
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-spo-odb-quarantine-learn.md
 ---
 
-# Learn about DLP file quarantine for SharePoint and OneDrive | Microsoft Learn
+# Learn about DLP file quarantine for SharePoint and OneDrive
 
 Note
 

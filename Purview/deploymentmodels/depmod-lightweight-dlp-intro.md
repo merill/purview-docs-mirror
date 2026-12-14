@@ -1,50 +1,39 @@
 ---
-layout: Conceptual
 title: Lightweight guide to mitigate data leakage | Microsoft Learn
+description: Learn how to mitigate data leakage with minimal configuration by using Microsoft Purview Information Protection and Data Loss Prevention.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-lightweight-dlp-intro
+platformId: 0fabf175-1b9a-a7f5-6c0c-7a154eb863a1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: maximebombardier
+ms.author: maximeb
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to mitigate data leakage with minimal configuration by using Microsoft Purview Information Protection and Data Loss Prevention.
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: maximeb
-ms.date: 2026-03-31T00:00:00.0000000Z
+ms.date: 2026-03-31T00:00:00Z
 audience: ITPro
 ms.topic: best-practice
 ms.service: purview
-ms.collection:
-- purview-deployment-models
+ms.collection: purview-deployment-models
 ai-usage: ai-assisted
-locale: en-us
 document_id: 13747dea-f80f-a9db-8b63-e4ce84e8aae9
 document_version_independent_id: 13747dea-f80f-a9db-8b63-e4ce84e8aae9
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-lightweight-dlp-intro.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploymentmodels/depmod-lightweight-dlp-intro
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/deploymentmodels/depmod-lightweight-dlp-intro.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 0fabf175-1b9a-a7f5-6c0c-7a154eb863a1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-lightweight-dlp-intro.md
 ---
 
-# Lightweight guide to mitigate data leakage | Microsoft Learn
+# Lightweight guide to mitigate data leakage
 
 This deployment model enables core data security capabilities with minimal configuration, focusing on essential steps to get started quickly. It's designed for organizations that want to protect confidential data across their Microsoft 365 estate using a progressive Good/Better/Best approach.
 

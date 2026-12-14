@@ -1,51 +1,40 @@
 ---
-layout: Conceptual
 title: 'Step 3: Continuous improvement - Lightweight guide to mitigate data leakage | Microsoft Learn'
+description: Apply encryption to labeled content, extend service-side auto-labeling, and enable Adaptive Protection for dynamic DLP policies.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-lightweight-dlp-step3
+platformId: af9f5590-f717-db7b-e35d-061e3311683d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: maximebombardier
+ms.author: maximeb
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Apply encryption to labeled content, extend service-side auto-labeling, and enable Adaptive Protection for dynamic DLP policies.
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: maximeb
-ms.date: 2026-10-14T00:00:00.0000000Z
+ms.date: 2026-10-14T00:00:00Z
 audience: ITPro
 ms.topic: best-practice
 ms.service: purview
-ms.collection:
-- purview-deployment-models
+ms.collection: purview-deployment-models
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 8b06988f-4dd4-d282-a88c-778f256a44d5
 document_version_independent_id: 8b06988f-4dd4-d282-a88c-778f256a44d5
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-lightweight-dlp-step3.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploymentmodels/depmod-lightweight-dlp-step3
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/deploymentmodels/depmod-lightweight-dlp-step3.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: af9f5590-f717-db7b-e35d-061e3311683d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-lightweight-dlp-step3.md
 ---
 
-# Step 3: Continuous improvement - Lightweight guide to mitigate data leakage | Microsoft Learn
+# Step 3: Continuous improvement - Lightweight guide to mitigate data leakage
 
 This guide is divided into three steps:
 

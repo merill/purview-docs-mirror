@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Troubleshooting endpoint data loss prevention configuration and policy sync | Microsoft Learn
+description: Learn the steps to troubleshoot configuration and policy synchronization on endpoint dlp devices.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/dlp-edlp-tshoot-sync
+platformId: 89b35cf3-5f6a-5b28-c973-6af0cb89193c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- CSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-06-02T00:00:00.0000000Z
+f1.keywords: CSH
+ms.date: 2026-06-02T00:00:00Z
 audience: ITPro
 ms.topic: troubleshooting-general
 ms.service: purview
@@ -19,37 +20,24 @@ ms.collection:
 - highpri
 - purview-compliance
 - SPO_Content
-search.appverid:
-- MET150
-description: Learn the steps to troubleshoot configuration and policy synchronization on endpoint dlp devices.
-locale: en-us
+search.appverid: MET150
 document_id: 829ce19e-6330-f63a-c13f-de6f97e8cf99
 document_version_independent_id: 829ce19e-6330-f63a-c13f-de6f97e8cf99
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-edlp-tshoot-sync.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dlp-edlp-tshoot-sync
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/dlp-edlp-tshoot-sync.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 89b35cf3-5f6a-5b28-c973-6af0cb89193c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-edlp-tshoot-sync.md
 ---
 
-# Troubleshooting endpoint data loss prevention configuration and policy sync | Microsoft Learn
+# Troubleshooting endpoint data loss prevention configuration and policy sync
 
 This article provides detailed instructions for:
 

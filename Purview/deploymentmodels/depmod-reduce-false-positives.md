@@ -1,50 +1,39 @@
 ---
-layout: Conceptual
 title: Reduce false positives by using SITs and advanced classifiers | Microsoft Learn
+description: Learn how to reduce false positives by using Microsoft Purview sensitive information types, EDM, trainable classifiers, and document fingerprinting.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-reduce-false-positives
+platformId: 67829f94-288f-4128-9df9-aa612ed34896
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: maximebombardier
+ms.author: maximeb
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to reduce false positives by using Microsoft Purview sensitive information types, EDM, trainable classifiers, and document fingerprinting.
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: maximeb
-ms.date: 2026-03-31T00:00:00.0000000Z
+ms.date: 2026-03-31T00:00:00Z
 audience: ITPro
 ms.topic: best-practice
 ms.service: purview
-ms.collection:
-- purview-deployment-models
+ms.collection: purview-deployment-models
 ai-usage: ai-assisted
-locale: en-us
 document_id: 82ac320b-d0a8-4505-8d4a-0e8399cc3786
 document_version_independent_id: 82ac320b-d0a8-4505-8d4a-0e8399cc3786
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-reduce-false-positives.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploymentmodels/depmod-reduce-false-positives
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/deploymentmodels/depmod-reduce-false-positives.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-platformId: 67829f94-288f-4128-9df9-aa612ed34896
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-reduce-false-positives.md
 ---
 
-# Reduce false positives by using SITs and advanced classifiers | Microsoft Learn
+# Reduce false positives by using SITs and advanced classifiers
 
 Accurate data identification and classification is the foundation of robust data security. It enables enterprises to confidently deploy data protection policies across their digital estate. Microsoft Purview supports this critical step with [sensitive information types (SITs)](../sit-sensitive-information-type-learn-about) and advanced classification technologies such as [Exact Data Match (EDM)](../sit-get-started-exact-data-match-based-sits-overview), [trainable classifiers](../trainable-classifiers-learn-about), and [document fingerprinting](../sit-document-fingerprinting).
 

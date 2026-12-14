@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: Encryption in Azure | Microsoft Learn
+description: Learn about encryption available in Azure, such as Azure Disk Encryption
 canonicalUrl: https://learn.microsoft.com/en-us/purview/office-365-azure-encryption
+platformId: f16546e4-5773-0587-84bd-6bb8aea97b9e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2025-04-22T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-04-22T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: purview
 ms.subservice: purview-encryption
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.collection:
 - Strat_O365_Enterprise
 - purview-compliance
-description: Learn about encryption available in Azure, such as Azure Disk Encryption
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: fa7d3202-5030-782b-0526-4ba59f4fde81
 document_version_independent_id: fa7d3202-5030-782b-0526-4ba59f4fde81
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/office-365-azure-encryption.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: office-365-azure-encryption
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/office-365-azure-encryption.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de8ce683-cbe1-461b-bae7-77db0888ec6d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a06cf482-4ca9-4582-a142-bcf842258d42
-platformId: f16546e4-5773-0587-84bd-6bb8aea97b9e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/office-365-azure-encryption.md
 ---
 
-# Encryption in Azure | Microsoft Learn
+# Encryption in Azure
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

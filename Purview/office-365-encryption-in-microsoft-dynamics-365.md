@@ -1,51 +1,43 @@
 ---
-layout: Conceptual
 title: Encryption in Microsoft Dynamics 365 | Microsoft Learn
+description: Learn how Microsoft uses encryption technology to protect customer data in Microsoft Dynamics 365 while at rest in a Microsoft database and while in transit.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/office-365-encryption-in-microsoft-dynamics-365
+platformId: 3acbd0b9-f13e-acfb-c86c-3672f10de000
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2023-09-08T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2023-09-08T00:00:00Z
 audience: ITPro
 ms.topic: article
 ms.service: purview
 ms.subservice: purview-encryption
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.collection:
 - Strat_O365_Enterprise
 - purview-compliance
-description: Learn how Microsoft uses encryption technology to protect customer data in Microsoft Dynamics 365 while at rest in a Microsoft database and while in transit.
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: ea0575bc-b6da-02b3-4bbe-f2c7216917af
 document_version_independent_id: ea0575bc-b6da-02b3-4bbe-f2c7216917af
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/office-365-encryption-in-microsoft-dynamics-365.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: office-365-encryption-in-microsoft-dynamics-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/office-365-encryption-in-microsoft-dynamics-365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/c1641ec8-45f4-44f8-96be-791a543c4e4e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2433524-1328-496f-9385-a27d967008a9
-platformId: 3acbd0b9-f13e-acfb-c86c-3672f10de000
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/office-365-encryption-in-microsoft-dynamics-365.md
 ---
 
-# Encryption in Microsoft Dynamics 365 | Microsoft Learn
+# Encryption in Microsoft Dynamics 365
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

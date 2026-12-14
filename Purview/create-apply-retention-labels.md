@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Publish and apply retention labels | Microsoft Learn
+description: Instructions to publish retention labels so you can then apply them in apps to retain what you need and delete what you don't.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/create-apply-retention-labels
+platformId: d9163201-ba86-2375-3cab-51b5d549b700
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2025-10-20T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-10-20T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: purview
@@ -22,35 +23,23 @@ ms.custom: admindeeplinkCOMPLIANCE
 search.appverid:
 - MOE150
 - MET150
-description: Instructions to publish retention labels so you can then apply them in apps to retain what you need and delete what you don't.
-locale: en-us
 document_id: 3a4100df-30f3-338e-6335-17218c31f78c
 document_version_independent_id: 3a4100df-30f3-338e-6335-17218c31f78c
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/create-apply-retention-labels.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-apply-retention-labels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/create-apply-retention-labels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0850fefd-e402-4507-ae98-46cfdfc2e16c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6ecf98a5-97c7-4249-b209-a9d9e42633a0
-platformId: d9163201-ba86-2375-3cab-51b5d549b700
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/create-apply-retention-labels.md
 ---
 
-# Publish and apply retention labels | Microsoft Learn
+# Publish and apply retention labels
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

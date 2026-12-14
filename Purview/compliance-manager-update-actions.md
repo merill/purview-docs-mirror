@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Update improvement actions and bring compliance data into Microsoft Purview Compliance Manager | Microsoft Learn
+description: Migrate your existing compliance data into Microsoft Purview Compliance Manager using an Excel based upload process.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/compliance-manager-update-actions
+platformId: a0a8b3c7-3f59-619a-6a5a-4813f0ce90c0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-07-01T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-07-01T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -22,35 +23,25 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-description: Migrate your existing compliance data into Microsoft Purview Compliance Manager using an Excel based upload process.
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: 02758485-1f5d-79f1-20ba-e9cd26aba373
 document_version_independent_id: 02758485-1f5d-79f1-20ba-e9cd26aba373
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/compliance-manager-update-actions.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: compliance-manager-update-actions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/compliance-manager-update-actions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/eab1aabc-e18c-405b-ac29-e35eb0b15e3b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60932d05-feee-4685-a73b-595e25dd9318
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/574d2eb1-e22a-49c0-b4eb-64e86dbeee6b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/c43bb58b-1190-419b-8d18-e6052371b599
-platformId: a0a8b3c7-3f59-619a-6a5a-4813f0ce90c0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/compliance-manager-update-actions.md
 ---
 
-# Update improvement actions and bring compliance data into Microsoft Purview Compliance Manager | Microsoft Learn
+# Update improvement actions and bring compliance data into Microsoft Purview Compliance Manager
 
 ## Overview
 

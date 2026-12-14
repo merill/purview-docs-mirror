@@ -1,54 +1,44 @@
 ---
-layout: Conceptual
 title: Predictive coding in eDiscovery (Premium) - Quick start | Microsoft Learn
+description: Learn how to get started using the predictive coding module in eDiscovery (Premium). This article walks you through the end-to-end process of using predictive coding to identify content in a review set that's most relevant to your investigation.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-predictive-coding-quick-start
+platformId: 856b4668-54c5-c7a0-e4ae-a6db9b9cc71a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to get started using the predictive coding module in eDiscovery (Premium). This article walks you through the end-to-end process of using predictive coding to identify content in a review set that's most relevant to your investigation.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
+f1.keywords: NOCSH
 ms.reviewer: jefwan
-ms.date: 2024-10-31T00:00:00.0000000Z
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
-manager: laurawi
 audience: Admin
 ms.topic: article
 ms.service: purview
 ms.subservice: purview-ediscovery
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.collection:
 - purview-compliance
 - ediscovery
-locale: en-us
 document_id: 83d80095-ee02-b7af-404b-e4706436ee6b
 document_version_independent_id: 83d80095-ee02-b7af-404b-e4706436ee6b
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-predictive-coding-quick-start.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-predictive-coding-quick-start
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-predictive-coding-quick-start.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 856b4668-54c5-c7a0-e4ae-a6db9b9cc71a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-predictive-coding-quick-start.md
 ---
 
-# Predictive coding in eDiscovery (Premium) - Quick start | Microsoft Learn
+# Predictive coding in eDiscovery (Premium) - Quick start
 
 Caution
 

@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Free trial of Microsoft Purview Suite solutions | Microsoft Learn
+description: Try Microsoft Purview data compliance solutions at the E5 level for free for 90 days. Get details on trial eligibility and how to sign up.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/purview-trial
+platformId: ad0c761a-b04c-66f3-40fa-3d1bf0a9e0ed
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-03-30T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-03-30T00:00:00Z
 audience: Admin
 ms.topic: get-started
 ms.service: purview
@@ -22,32 +23,24 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-description: Try Microsoft Purview data compliance solutions at the E5 level for free for 90 days. Get details on trial eligibility and how to sign up.
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 841e2ef0-0895-a549-bc08-5ce26b78c79d
 document_version_independent_id: 841e2ef0-0895-a549-bc08-5ce26b78c79d
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview-trial.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: purview-trial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/purview-trial.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: ad0c761a-b04c-66f3-40fa-3d1bf0a9e0ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview-trial.md
 ---
 
-# Free trial of Microsoft Purview Suite solutions | Microsoft Learn
+# Free trial of Microsoft Purview Suite solutions
 
 The Microsoft Purview Suite trial is a free and easy way to try [compliance capabilities](purview-compliance) of Microsoft Purview solutions. After a quick setup taking only a couple of minutes, the features of the Microsoft E5 license package are available for you to use for up to 90 days.
 

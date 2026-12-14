@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Overview of Content search | Microsoft Learn
+description: Use the Content search eDiscovery tool in the Microsoft Purview portal to quickly find email in Exchange mailboxes, documents in SharePoint sites and OneDrive locations, and instant messaging conversations in Skype for Business.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-content-search-overview
+platformId: fbc9fab0-1643-7ea4-5c51-63275094c155
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Use the Content search eDiscovery tool in the Microsoft Purview portal to quickly find email in Exchange mailboxes, documents in SharePoint sites and OneDrive locations, and instant messaging conversations in Skype for Business.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: concept-article
@@ -21,30 +21,23 @@ ms.collection:
 - highpri
 - purview-compliance
 - content-search
-locale: en-us
 document_id: 11bdfe6f-2e5f-8a33-2580-83e548918ec0
 document_version_independent_id: 11bdfe6f-2e5f-8a33-2580-83e548918ec0
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-content-search-overview.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-content-search-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-content-search-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: fbc9fab0-1643-7ea4-5c51-63275094c155
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-content-search-overview.md
 ---
 
-# Overview of Content search | Microsoft Learn
+# Overview of Content search
 
 Caution
 

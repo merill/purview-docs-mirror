@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: Data lineage user guide for classic Microsoft Purview Data Catalog | Microsoft Learn
+description: Get an overview of using the catalog lineage feature of Microsoft Purview with the classic Data Catalog.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-gov-classic-lineage-user-guide
+platformId: acb40972-c04a-c7c6-016a-a996b4eb13c6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickdoughty
+ms.author: nidought
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+f1.keywords: NOCSH
 ms.reviewer: nidought
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
 ms.subservice: purview-data-governance
-ms.collection: 
+ms.collection: ''
 search.appverid:
 - MET150
 - MOE150
-description: Get an overview of using the catalog lineage feature of Microsoft Purview with the classic Data Catalog.
-locale: en-us
 document_id: ae87b391-bd8d-fdd1-b7be-c13a3e2e1339
 document_version_independent_id: ae87b391-bd8d-fdd1-b7be-c13a3e2e1339
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-gov-classic-lineage-user-guide.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-gov-classic-lineage-user-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-gov-classic-lineage-user-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: acb40972-c04a-c7c6-016a-a996b4eb13c6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-gov-classic-lineage-user-guide.md
 ---
 
-# Data lineage user guide for classic Microsoft Purview Data Catalog | Microsoft Learn
+# Data lineage user guide for classic Microsoft Purview Data Catalog
 
 Important
 

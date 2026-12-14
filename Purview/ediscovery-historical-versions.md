@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Set up historical versions in eDiscovery (Premium) | Microsoft Learn
+description: Use historical versions in eDiscovery (Premium) to collect content from all versions of documents stored in SharePoint and OneDrive.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-historical-versions
+platformId: 5e00feed-7b9a-d738-00d7-3000497eccf2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Use historical versions in eDiscovery (Premium) to collect content from all versions of documents stored in SharePoint and OneDrive.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: install-set-up-deploy
@@ -24,32 +24,23 @@ search.appverid:
 - MOE150
 - MET150
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 0834464e-34a9-0896-a555-9618bd8a328b
 document_version_independent_id: 0834464e-34a9-0896-a555-9618bd8a328b
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-historical-versions.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-historical-versions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-historical-versions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 5e00feed-7b9a-d738-00d7-3000497eccf2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-historical-versions.md
 ---
 
-# Set up historical versions in eDiscovery (Premium) | Microsoft Learn
+# Set up historical versions in eDiscovery (Premium)
 
 Caution
 

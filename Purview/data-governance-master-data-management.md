@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: Master Data Management in Microsoft Purview | Microsoft Learn
+description: Learn about Microsoft Purview's master data management strategies for helping organizations build a comprehensive data governance framework.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-governance-master-data-management
+platformId: 0b0dbe60-e1c5-fc65-82ca-cc2e76720bfe
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+f1.keywords: NOCSH
 ms.reviewer: mannan
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
 ms.subservice: purview-data-governance
-ms.collection: 
+ms.collection: ''
 search.appverid:
 - MET150
 - MOE150
-description: Learn about Microsoft Purview's master data management strategies for helping organizations build a comprehensive data governance framework.
-locale: en-us
 document_id: 1db4464d-ecc1-972b-ef7c-500837528ab4
 document_version_independent_id: 1db4464d-ecc1-972b-ef7c-500837528ab4
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-governance-master-data-management.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-governance-master-data-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-governance-master-data-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 0b0dbe60-e1c5-fc65-82ca-cc2e76720bfe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-governance-master-data-management.md
 ---
 
-# Master Data Management in Microsoft Purview | Microsoft Learn
+# Master Data Management in Microsoft Purview
 
 Important
 

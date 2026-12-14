@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: How to identify the hold on an Exchange Online mailbox | Microsoft Learn
+description: Learn how to identify the different types of hold that can be placed on an Exchange Online mailbox in Microsoft Purview and Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-identify-a-hold-on-an-exchange-online-mailbox
+platformId: cefedc50-b265-96b7-8824-1a576d99e510
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to identify the different types of hold that can be placed on an Exchange Online mailbox in Microsoft Purview and Microsoft 365.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: ITPro
 ms.topic: how-to
@@ -20,39 +20,27 @@ ms.subservice: purview-ediscovery
 ms.collection:
 - purview-compliance
 - ediscovery
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.custom:
 - seo-marvel-apr2020
 - admindeeplinkEXCHANGE
-locale: en-us
 document_id: 25b8f324-1ed9-2c71-2f5c-17f05c7d8148
 document_version_independent_id: 25b8f324-1ed9-2c71-2f5c-17f05c7d8148
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-identify-a-hold-on-an-exchange-online-mailbox.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-identify-a-hold-on-an-exchange-online-mailbox
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-identify-a-hold-on-an-exchange-online-mailbox.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: cefedc50-b265-96b7-8824-1a576d99e510
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-identify-a-hold-on-an-exchange-online-mailbox.md
 ---
 
-# How to identify the hold on an Exchange Online mailbox | Microsoft Learn
+# How to identify the hold on an Exchange Online mailbox
 
 Caution
 

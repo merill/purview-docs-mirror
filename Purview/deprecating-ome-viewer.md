@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Deprecating OME Viewer app | Microsoft Learn
+description: The Office 365 Message Encryption (OME) Viewer app was removed from Android and Apple stores in 2018.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/deprecating-ome-viewer
+platformId: b7d25e8b-8e86-4525-670f-f1374aa465e9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2025-01-10T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-01-10T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: purview
@@ -18,39 +19,25 @@ ms.subservice: purview-encryption
 search.appverid:
 - MET150
 - MOE150
-ms.collection:
-- purview-compliance
-ms.custom:
-- seo-marvel-apr2020
-description: The Office 365 Message Encryption (OME) Viewer app was removed from Android and Apple stores in 2018.
-locale: en-us
+ms.collection: purview-compliance
+ms.custom: seo-marvel-apr2020
 document_id: d7f0a0ad-9749-720d-e764-b2be0d61fbda
 document_version_independent_id: d7f0a0ad-9749-720d-e764-b2be0d61fbda
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deprecating-ome-viewer.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deprecating-ome-viewer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/deprecating-ome-viewer.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: b7d25e8b-8e86-4525-670f-f1374aa465e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deprecating-ome-viewer.md
 ---
 
-# Deprecating OME Viewer app | Microsoft Learn
+# Deprecating OME Viewer app
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

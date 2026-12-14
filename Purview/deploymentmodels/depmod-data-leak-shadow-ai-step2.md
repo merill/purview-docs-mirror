@@ -1,50 +1,39 @@
 ---
-layout: Conceptual
 title: 'Step 2: Block access to unsanctioned AI apps - Prevent data leak to shadow AI | Microsoft Learn'
+description: Block organizational and user-level access to unsanctioned AI apps by using Microsoft Defender for Cloud Apps, Microsoft Entra, and Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-data-leak-shadow-ai-step2
+platformId: 0b1889d9-43b7-18a0-497e-1c52e4cf40a1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: maximebombardier
+ms.author: maximeb
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Block organizational and user-level access to unsanctioned AI apps by using Microsoft Defender for Cloud Apps, Microsoft Entra, and Microsoft Intune.
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: maximeb
-ms.date: 2026-03-31T00:00:00.0000000Z
+ms.date: 2026-03-31T00:00:00Z
 audience: ITPro
 ms.topic: best-practice
 ms.service: purview
-ms.collection:
-- purview-deployment-models
+ms.collection: purview-deployment-models
 ai-usage: ai-assisted
-locale: en-us
 document_id: 68e20c1e-76d1-9876-d3b0-4501159e9dfd
 document_version_independent_id: 68e20c1e-76d1-9876-d3b0-4501159e9dfd
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-data-leak-shadow-ai-step2.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploymentmodels/depmod-data-leak-shadow-ai-step2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/deploymentmodels/depmod-data-leak-shadow-ai-step2.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 0b1889d9-43b7-18a0-497e-1c52e4cf40a1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-data-leak-shadow-ai-step2.md
 ---
 
-# Step 2: Block access to unsanctioned AI apps - Prevent data leak to shadow AI | Microsoft Learn
+# Step 2: Block access to unsanctioned AI apps - Prevent data leak to shadow AI
 
 This guide is divided into four steps:
 

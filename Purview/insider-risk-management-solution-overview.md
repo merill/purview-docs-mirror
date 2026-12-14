@@ -1,21 +1,21 @@
 ---
-layout: Conceptual
 title: Insider Risk Management | Microsoft Learn
+description: Learn how to configure Insider Risk Management. Insider Risk Management allows you to define specific policies to identify risk indicators.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/insider-risk-management-solution-overview
+platformId: 130f32a8-2b21-3772-6c2a-7f55ed877bd4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to configure Insider Risk Management. Insider Risk Management allows you to define specific policies to identify risk indicators.
 keywords: Microsoft 365, Microsoft Purview, insider risk, risk management, compliance
 ms.service: purview
 ms.subservice: purview-insider-risk-management
 ms.topic: article
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2025-02-27T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-02-27T00:00:00Z
 audience: itpro
 ms.collection:
 - purview-compliance
@@ -23,30 +23,23 @@ ms.collection:
 - m365initiative-compliance
 - m365solution-scenario
 - highpri
-locale: en-us
 document_id: 9bf6c5ad-20b0-2488-513f-91dca0f8310d
 document_version_independent_id: 9bf6c5ad-20b0-2488-513f-91dca0f8310d
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/insider-risk-management-solution-overview.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: insider-risk-management-solution-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/insider-risk-management-solution-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 130f32a8-2b21-3772-6c2a-7f55ed877bd4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/insider-risk-management-solution-overview.md
 ---
 
-# Insider Risk Management | Microsoft Learn
+# Insider Risk Management
 
 Important
 

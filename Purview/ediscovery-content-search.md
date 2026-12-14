@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Get started with Content search | Microsoft Learn
+description: Use the Content search eDiscovery tool in the Microsoft Purview portal to search for content in different Microsoft 365 services.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-content-search
+platformId: 8992e0ec-fa50-a728-e920-ae8162ae3981
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Use the Content search eDiscovery tool in the Microsoft Purview portal to search for content in different Microsoft 365 services.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: how-to
@@ -27,30 +27,23 @@ search.appverid:
 ms.custom:
 - seo-marvel-apr2020
 - admindeeplinkCOMPLIANCE
-locale: en-us
 document_id: f2db87b7-1d87-fd4a-31de-e58b3379220d
 document_version_independent_id: f2db87b7-1d87-fd4a-31de-e58b3379220d
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-content-search.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-content-search
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-content-search.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 8992e0ec-fa50-a728-e920-ae8162ae3981
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-content-search.md
 ---
 
-# Get started with Content search | Microsoft Learn
+# Get started with Content search
 
 Caution
 

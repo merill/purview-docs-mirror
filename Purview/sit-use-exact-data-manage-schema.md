@@ -1,52 +1,44 @@
 ---
-layout: Conceptual
 title: Manage your exact data match schema | Microsoft Learn
+description: Edit or delete an exact data match schema used by Microsoft Purview to support exact data match classification. Follow the required management steps before updating related data sets or rules.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/sit-use-exact-data-manage-schema
+platformId: 88e142ee-2e74-6604-e38e-882cc5e15cb1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
+f1.keywords: NOCSH
 audience: Admin
 ms.topic: how-to
 ms.service: purview
 ms.subservice: purview-sensitive-information-types
-ms.date: 2026-06-22T00:00:00.0000000Z
-ms.collection:
-- purview-compliance
+ms.date: 2026-06-22T00:00:00Z
+ms.collection: purview-compliance
 search.appverid:
 - MOE150
 - MET150
-description: Edit or delete an exact data match schema used by Microsoft Purview to support exact data match classification. Follow the required management steps before updating related data sets or rules.
 ms.custom: seo-marvel-apr2020, msecd-doc-authoring-1014
 ai-usage: ai-assisted
-locale: en-us
 document_id: a5344a37-3c2b-f87a-3e5b-1538775085ad
 document_version_independent_id: a5344a37-3c2b-f87a-3e5b-1538775085ad
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/sit-use-exact-data-manage-schema.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sit-use-exact-data-manage-schema
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/sit-use-exact-data-manage-schema.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 88e142ee-2e74-6604-e38e-882cc5e15cb1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/sit-use-exact-data-manage-schema.md
 ---
 
-# Manage your exact data match schema | Microsoft Learn
+# Manage your exact data match schema
 
 ## Editing the schema for EDM-based classification manually
 

@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Use Network Data Security to help prevent sharing sensitive information with unmanaged AI | Microsoft Learn
+description: Create a DLP policy that uses network data security to help prevent sharing sensitive information with unmanaged AI apps.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/dlp-create-policy-ai-network-data-security
+platformId: 4d2ce845-0f9d-baa7-bead-04908fdaf6a9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: brenle
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- CSH
-ms.author: brenle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-11-23T00:00:00.0000000Z
+f1.keywords: CSH
+ms.date: 2026-11-23T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.service: purview
@@ -22,38 +23,25 @@ ms.collection:
 - m365solution-mip
 - m365initiative-compliance
 ms.custom: admindeeplinkCOMPLIANCE, msecd-doc-authoring-1014
-search.appverid:
-- MET150
-description: Create a DLP policy that uses network data security to help prevent sharing sensitive information with unmanaged AI apps.
+search.appverid: MET150
 ai-usage: ai-assisted
-locale: en-us
 document_id: f5fd493c-94e1-fb14-ff1d-8d7783ee91df
 document_version_independent_id: f5fd493c-94e1-fb14-ff1d-8d7783ee91df
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-create-policy-ai-network-data-security.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dlp-create-policy-ai-network-data-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/dlp-create-policy-ai-network-data-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/85ee13c4-5d0b-41b0-895d-b7e834668123
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7e79a0d4-3b49-4899-aac2-fbdd26ca15a8
-platformId: 4d2ce845-0f9d-baa7-bead-04908fdaf6a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-create-policy-ai-network-data-security.md
 ---
 
-# Use Network Data Security to help prevent sharing sensitive information with unmanaged AI | Microsoft Learn
+# Use Network Data Security to help prevent sharing sensitive information with unmanaged AI
 
 Note
 

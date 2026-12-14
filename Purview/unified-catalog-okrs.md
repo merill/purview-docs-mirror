@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: Objectives and Key Results (OKRs) in Unified Catalog | Microsoft Learn
+description: Learn how objectives and key results (OKRs) in Microsoft Purview Unified Catalog help you describe and govern your data estate.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/unified-catalog-okrs
+platformId: 6628f6bd-469d-22ef-93a4-c81cec0f0fb1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: sidontha
+ms.author: sidontha
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+f1.keywords: NOCSH
 ms.reviewer: sidontha
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
 ms.subservice: purview-data-governance
-ms.collection: 
+ms.collection: ''
 search.appverid:
 - MET150
 - MOE150
-description: Learn how objectives and key results (OKRs) in Microsoft Purview Unified Catalog help you describe and govern your data estate.
-locale: en-us
 document_id: af7851f9-d043-5c8e-5d85-e191447e7ff7
 document_version_independent_id: af7851f9-d043-5c8e-5d85-e191447e7ff7
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/unified-catalog-okrs.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: unified-catalog-okrs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/unified-catalog-okrs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 6628f6bd-469d-22ef-93a4-c81cec0f0fb1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/unified-catalog-okrs.md
 ---
 
-# Objectives and Key Results (OKRs) in Unified Catalog | Microsoft Learn
+# Objectives and Key Results (OKRs) in Unified Catalog
 
 Important
 

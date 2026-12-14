@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Use Content Search for a list of users on the mailbox & OneDrive site | Microsoft Learn
+description: Use Content Search and the script in this article to search the mailboxes and OneDrive sites for a group of users.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-search-mailboxes-and-onedrive-for-users
+platformId: d4f90b66-d2a9-8761-6000-748975608b18
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Use Content Search and the script in this article to search the mailboxes and OneDrive sites for a group of users.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: how-to
@@ -26,34 +26,23 @@ search.appverid:
 ms.custom:
 - seo-marvel-apr2020
 - sfi-ga-nochange
-locale: en-us
 document_id: f14694c9-bbd6-485d-db32-1cbc858b5ed7
 document_version_independent_id: f14694c9-bbd6-485d-db32-1cbc858b5ed7
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-search-mailboxes-and-onedrive-for-users.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-search-mailboxes-and-onedrive-for-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-search-mailboxes-and-onedrive-for-users.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: d4f90b66-d2a9-8761-6000-748975608b18
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-search-mailboxes-and-onedrive-for-users.md
 ---
 
-# Use Content Search for a list of users on the mailbox & OneDrive site | Microsoft Learn
+# Use Content Search for a list of users on the mailbox & OneDrive site
 
 Caution
 

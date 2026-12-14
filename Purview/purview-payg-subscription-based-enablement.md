@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Enable Microsoft Purview pay-as-you-go features via subscription | Microsoft Learn
+description: Learn how enable the Microsoft Purview pay-as-you-go features by associating your Microsoft 365 tenant with an Azure subscription for billing purposes.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/purview-payg-subscription-based-enablement
+platformId: 7373832d-b27c-a535-2444-b13f8f157779
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: None
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how enable the Microsoft Purview pay-as-you-go features by associating your Microsoft 365 tenant with an Azure subscription for billing purposes.
-f1.keywords:
-- NOCSH
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2025-04-04T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-04-04T00:00:00Z
 ms.service: purview
 ms.subservice: purview-portal
 audience: ITPro
@@ -23,32 +23,23 @@ ms.custom:
 - admindeeplinkCOMPLIANCE
 - intro-overview
 - sfi-ga-nochange
-locale: en-us
 document_id: 65997c8a-eabd-61cd-7d62-4ebea1b659e5
 document_version_independent_id: 65997c8a-eabd-61cd-7d62-4ebea1b659e5
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview-payg-subscription-based-enablement.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: purview-payg-subscription-based-enablement
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/purview-payg-subscription-based-enablement.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 7373832d-b27c-a535-2444-b13f8f157779
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview-payg-subscription-based-enablement.md
 ---
 
-# Enable Microsoft Purview pay-as-you-go features via subscription | Microsoft Learn
+# Enable Microsoft Purview pay-as-you-go features via subscription
 
 Applies to:
 

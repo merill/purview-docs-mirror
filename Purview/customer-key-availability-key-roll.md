@@ -1,54 +1,42 @@
 ---
-layout: Conceptual
 title: Roll or rotate a Customer Key or an availability key - Microsoft Purview | Microsoft Learn
+description: Learn how to roll root keys that you store in Azure Key Vault and use with the Microsoft Purview Customer Key.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/customer-key-availability-key-roll
+platformId: 58d3d190-5210-4272-7b2f-88869fc00efd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: chrwarren
-ms.date: 2026-06-22T00:00:00.0000000Z
+ms.date: 2026-06-22T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
 ms.subservice: purview-encryption
-search.appverid:
-- MET150
-ms.collection:
-- purview-compliance
-description: Learn how to roll root keys that you store in Azure Key Vault and use with the Microsoft Purview Customer Key.
+search.appverid: MET150
+ms.collection: purview-compliance
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-1014
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4532a051-ffce-da77-4014-0697e02942cd
 document_version_independent_id: 4532a051-ffce-da77-4014-0697e02942cd
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/customer-key-availability-key-roll.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: customer-key-availability-key-roll
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/customer-key-availability-key-roll.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 58d3d190-5210-4272-7b2f-88869fc00efd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/customer-key-availability-key-roll.md
 ---
 
-# Roll or rotate a Customer Key or an availability key - Microsoft Purview | Microsoft Learn
+# Roll or rotate a Customer Key or an availability key - Microsoft Purview
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

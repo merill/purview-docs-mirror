@@ -1,54 +1,42 @@
 ---
-layout: Conceptual
 title: Service encryption and key management - Microsoft Purview | Microsoft Learn
+description: Understand service encryption's role in data resiliency in Microsoft 365. Learn about two key management options for Microsoft 365 workloads.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/microsoft-365-service-encryption
+platformId: 342458bf-c404-7ccc-6d22-452debe8a3ea
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
+f1.keywords: NOCSH
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
 ms.subservice: purview-encryption
-ms.date: 2023-12-15T00:00:00.0000000Z
-search.appverid:
-- MET150
+ms.date: 2023-12-15T00:00:00Z
+search.appverid: MET150
 ms.collection:
 - Strat_O365_Enterprise
 - purview-compliance
-description: Understand service encryption's role in data resiliency in Microsoft 365. Learn about two key management options for Microsoft 365 workloads.
-locale: en-us
 document_id: 1c39d7dd-9137-5cb2-dbf5-599f15fef025
 document_version_independent_id: 1c39d7dd-9137-5cb2-dbf5-599f15fef025
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/microsoft-365-service-encryption.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-365-service-encryption
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/microsoft-365-service-encryption.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/72cb4d1c-66f7-4281-99d5-e04a64d084fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d9ebaec0-4879-449e-9781-0afdce99fe0a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 342458bf-c404-7ccc-6d22-452debe8a3ea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/microsoft-365-service-encryption.md
 ---
 
-# Service encryption and key management - Microsoft Purview | Microsoft Learn
+# Service encryption and key management - Microsoft Purview
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

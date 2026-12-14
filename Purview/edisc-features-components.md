@@ -1,15 +1,16 @@
 ---
-layout: Conceptual
 title: Learn about eDiscovery features and components | Microsoft Learn
+description: Explore Microsoft Purview eDiscovery features and components, including cases, data sources, searches, holds, review sets, and exports.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/edisc-features-components
+platformId: fca97184-84f5-e5bb-c98a-f676b1c04ea0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Explore Microsoft Purview eDiscovery features and components, including cases, data sources, searches, holds, review sets, and exports.
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-09-19T00:00:00.0000000Z
+ms.date: 2026-09-19T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: purview
@@ -20,36 +21,26 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1028
-locale: en-us
 document_id: 17072ac0-e872-3a51-5fde-6422a106dee0
 document_version_independent_id: 17072ac0-e872-3a51-5fde-6422a106dee0
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-features-components.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: edisc-features-components
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/edisc-features-components.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: fca97184-84f5-e5bb-c98a-f676b1c04ea0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-features-components.md
 ---
 
-# Learn about eDiscovery features and components | Microsoft Learn
+# Learn about eDiscovery features and components
 
 This article provides a summary of the key features and components in Microsoft Purview eDiscovery. Use this article to learn about what each feature and component does and to find links to more detailed guidance. For information about the overall eDiscovery workflow, see [Learn about the eDiscovery workflow](edisc-workflow).
 

@@ -1,15 +1,16 @@
 ---
-layout: Conceptual
 title: Get started with Data Security Posture Management - (classic) | Microsoft Learn
+description: Learn how to get started with Data Security Posture Management (classic).
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-security-posture-management-get-started
+platformId: a4344e5c-8468-7f53-6cf2-24992ed55d43
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to get started with Data Security Posture Management (classic).
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2025-12-15T00:00:00.0000000Z
+ms.date: 2025-12-15T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: purview
@@ -20,37 +21,25 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: b37a94ea-3ec0-8d4b-94f0-b11cc3ec7297
 document_version_independent_id: b37a94ea-3ec0-8d4b-94f0-b11cc3ec7297
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-security-posture-management-get-started.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-security-posture-management-get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-security-posture-management-get-started.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: a4344e5c-8468-7f53-6cf2-24992ed55d43
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-security-posture-management-get-started.md
 ---
 
-# Get started with Data Security Posture Management - (classic) | Microsoft Learn
+# Get started with Data Security Posture Management - (classic)
 
 Note
 

@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Advanced indexing in eDiscovery | Microsoft Learn
+description: Learn about Advanced indexing in eDiscovery.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/edisc-ref-advanced-indexing
+platformId: 205c5043-ea83-79fb-6287-3e1a2f996806
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn about Advanced indexing in eDiscovery.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2025-06-25T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-06-25T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: purview
@@ -24,30 +24,23 @@ search.appverid:
 - MOE150
 - MET150
 ai-usage: ai-assisted
-locale: en-us
 document_id: f5a4988b-88d1-8142-e993-fe35991cfd01
 document_version_independent_id: f5a4988b-88d1-8142-e993-fe35991cfd01
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-ref-advanced-indexing.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: edisc-ref-advanced-indexing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/edisc-ref-advanced-indexing.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 205c5043-ea83-79fb-6287-3e1a2f996806
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-ref-advanced-indexing.md
 ---
 
-# Advanced indexing in eDiscovery | Microsoft Learn
+# Advanced indexing in eDiscovery
 
 When you add a data source to an eDiscovery case, the system reindexes any content it deems as [partially indexed](edisc-ref-partially-indexed-items) or that has indexing errors. This reindexing process is called *advanced indexing*. Many reasons can cause content to be partially indexed or have indexing errors. These errors might include image files, the presence of images in a file, unsupported file types, or file size indexing limits.
 

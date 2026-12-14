@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Build search queries for collections | Microsoft Learn
+description: Use keywords and conditions to narrow the scope of the search when searching for data using eDiscovery (Premium) in Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-building-search-queries
+platformId: dc0e6e15-64d7-3583-a44c-e31bcc911f6e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Use keywords and conditions to narrow the scope of the search when searching for data using eDiscovery (Premium) in Microsoft Purview.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: article
@@ -24,30 +24,23 @@ search.appverid:
 - MOE150
 - MET150
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: fd79a87b-86a8-9cb4-3a45-23cd9e35fcd8
 document_version_independent_id: fd79a87b-86a8-9cb4-3a45-23cd9e35fcd8
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-building-search-queries.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-building-search-queries
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-building-search-queries.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: dc0e6e15-64d7-3583-a44c-e31bcc911f6e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-building-search-queries.md
 ---
 
-# Build search queries for collections | Microsoft Learn
+# Build search queries for collections
 
 Caution
 

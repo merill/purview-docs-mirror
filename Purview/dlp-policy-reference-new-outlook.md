@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Data loss prevention policy tip reference for new Outlook for Windows | Microsoft Learn
+description: Learn how to use data loss prevention policy tips in New Outlook for Windows to help manage sensitive information and compliance.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/dlp-policy-reference-new-outlook
+platformId: 422e36be-e069-c9d9-3ffd-6e02739c4e91
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-06-30T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-06-30T00:00:00Z
 audience: ITPro
 ms.topic: reference
 ms.service: purview
@@ -18,36 +19,25 @@ ms.subservice: purview-data-loss-prevention
 ms.collection:
 - highpri
 - purview-compliance
-search.appverid:
-- MET150
-description: Learn how to use data loss prevention policy tips in New Outlook for Windows to help manage sensitive information and compliance.
+search.appverid: MET150
 ai-usage: ai-assisted
-locale: en-us
 document_id: 351beab7-93a5-2630-53a6-e785cba5b366
 document_version_independent_id: 351beab7-93a5-2630-53a6-e785cba5b366
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-policy-reference-new-outlook.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dlp-policy-reference-new-outlook
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/dlp-policy-reference-new-outlook.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 422e36be-e069-c9d9-3ffd-6e02739c4e91
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-policy-reference-new-outlook.md
 ---
 
-# Data loss prevention policy tip reference for new Outlook for Windows | Microsoft Learn
+# Data loss prevention policy tip reference for new Outlook for Windows
 
 New Outlook now supports data loss prevention (DLP) policy tips with commonly used predicates and exceptions, advanced classifiers, and override capabilities.
 

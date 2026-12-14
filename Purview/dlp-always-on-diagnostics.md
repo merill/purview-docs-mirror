@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Always-on diagnostics for endpoint DLP | Microsoft Learn
+description: How to turn on diagnostic logging on endpoint DLP for Windows and macOS devices.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/dlp-always-on-diagnostics
+platformId: 4b48fdb4-d686-6d97-33ff-cbba4d20d2b9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- CSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-09-04T00:00:00.0000000Z
+f1.keywords: CSH
+ms.date: 2026-09-04T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.service: purview
@@ -22,38 +23,25 @@ ms.collection:
 - m365solution-mip
 - m365initiative-compliance
 ms.custom: admindeeplinkCOMPLIANCE, msecd-doc-authoring-1014
-search.appverid:
-- MET150
-description: How to turn on diagnostic logging on endpoint DLP for Windows and macOS devices.
+search.appverid: MET150
 ai-usage: ai-assisted
-locale: en-us
 document_id: f2daca2d-187e-0ec6-31f6-9f34bf56846f
 document_version_independent_id: f2daca2d-187e-0ec6-31f6-9f34bf56846f
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-always-on-diagnostics.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dlp-always-on-diagnostics
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/dlp-always-on-diagnostics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 4b48fdb4-d686-6d97-33ff-cbba4d20d2b9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-always-on-diagnostics.md
 ---
 
-# Always-on diagnostics for endpoint DLP | Microsoft Learn
+# Always-on diagnostics for endpoint DLP
 
 The Always-on diagnostics feature in Microsoft Purview enables continuous, automated trace logging for endpoint data loss prevention (DLP). This functionality significantly reduces administrative overhead by eliminating the need for manual log configuration and issue reproduction.
 

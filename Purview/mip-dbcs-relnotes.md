@@ -1,51 +1,40 @@
 ---
-layout: Conceptual
 title: Microsoft Purview support for double byte character set release notes | Microsoft Learn
+description: Release notes for support for double byte character sets.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/mip-dbcs-relnotes
+platformId: 57f777f4-b3ec-b2bb-3b45-cf6ba92a61ad
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2023-10-25T00:00:00.0000000Z
+ms.date: 2023-10-25T00:00:00Z
 audience: Admin
 ms.topic: release-notes
 ms.service: purview
-ms.collection:
-- purview-compliance
+ms.collection: purview-compliance
 search.appverid:
 - MOE150
 - MET150
-description: Release notes for support for double byte character sets.
-locale: en-us
 document_id: 39018980-4b1a-284c-75a7-3c0b602fc7dc
 document_version_independent_id: 39018980-4b1a-284c-75a7-3c0b602fc7dc
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/mip-dbcs-relnotes.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mip-dbcs-relnotes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/mip-dbcs-relnotes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 57f777f4-b3ec-b2bb-3b45-cf6ba92a61ad
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/mip-dbcs-relnotes.md
 ---
 
-# Microsoft Purview support for double byte character set release notes | Microsoft Learn
+# Microsoft Purview support for double byte character set release notes
 
 Microsoft Purview Information Protection now supports double byte character set languages for:
 

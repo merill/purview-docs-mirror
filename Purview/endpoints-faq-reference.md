@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: FAQ and reference for endpoint scans - Microsoft Purview | Microsoft Learn
+description: Answers to common questions and key terms for on-demand classification for Windows endpoints in Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/endpoints-faq-reference
+platformId: 03926d7c-a79e-71d9-e172-1dbfaae9cd50
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Answers to common questions and key terms for on-demand classification for Windows endpoints in Microsoft Purview.
-f1.keywords:
-- CSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-08-20T00:00:00.0000000Z
+f1.keywords: CSH
+ms.date: 2026-08-20T00:00:00Z
 audience: ITPro
 ms.topic: faq
 ms.service: purview
@@ -19,34 +19,24 @@ ms.subservice: purview-data-loss-prevention
 ms.collection:
 - tier1
 - M365-security-compliance
-search.appverid:
-- MET150
-locale: en-us
+search.appverid: MET150
 document_id: ef5653f0-8466-13db-4717-1be6230910b5
 document_version_independent_id: ef5653f0-8466-13db-4717-1be6230910b5
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/endpoints-faq-reference.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: endpoints-faq-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/endpoints-faq-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 03926d7c-a79e-71d9-e172-1dbfaae9cd50
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/endpoints-faq-reference.md
 ---
 
-# FAQ and reference for endpoint scans - Microsoft Purview | Microsoft Learn
+# FAQ and reference for endpoint scans - Microsoft Purview
 
 Answers to common questions and key terms for on-demand classification for Windows endpoints in Microsoft Purview.
 

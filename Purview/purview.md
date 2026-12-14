@@ -1,51 +1,43 @@
 ---
-layout: Conceptual
 title: Learn about Microsoft Purview | Microsoft Learn
+description: Discover how Microsoft Purview uses integrated solutions to help your organization govern, manage, and secure your data in the era of AI.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/purview
+platformId: 1b65d5df-a0f3-f8f8-d103-fb1eb9ef4ca0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Discover how Microsoft Purview uses integrated solutions to help your organization govern, manage, and secure your data in the era of AI.
 keywords: Microsoft Purview, security, compliance, governance, solutions, AI
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: overview
 ms.service: purview
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.collection:
 - purview-compliance
 - essentials-compliance
 - essentials-overview
-ms.date: 2026-05-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-15T00:00:00Z
 document_id: 5e57b403-227b-52e7-79e4-07aacaf122f0
 document_version_independent_id: 5e57b403-227b-52e7-79e4-07aacaf122f0
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: purview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/purview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 1b65d5df-a0f3-f8f8-d103-fb1eb9ef4ca0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview.md
 ---
 
-# Learn about Microsoft Purview | Microsoft Learn
+# Learn about Microsoft Purview
 
 Microsoft Purview is a comprehensive set of solutions that helps your organization govern, protect, and manage data in the era of AI, wherever your data lives. Microsoft Purview solutions provide integrated coverage and help address the fragmentation of data across organizations, the lack of visibility that hampers data protection and governance, the rapid acceleration of AI transformation, and the blurring of traditional IT management roles.
 

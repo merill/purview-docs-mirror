@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Create a Microsoft Purview account | Microsoft Learn
+description: This quickstart describes how to create a Microsoft Purview account and configure permissions to begin using it.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/legacy/create-microsoft-purview-portal
+platformId: 6f16064b-3333-1e65-c79f-2956424d9725
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nayenama
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: This quickstart describes how to create a Microsoft Purview account and configure permissions to begin using it.
-author: chvukosw
-ms.author: chvukosw
-manager: laurawi
 ms.reviewer: nayenama
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 ms.topic: quickstart
 ms.service: purview
 ms.subservice: purview-data-governance-classic
 ms.custom: mode-ui, msecd-doc-authoring-1030
-locale: en-us
 document_id: 4a882e45-bcdb-334b-fad9-0f19bc8d5125
 document_version_independent_id: 4a882e45-bcdb-334b-fad9-0f19bc8d5125
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/legacy/create-microsoft-purview-portal.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: legacy/create-microsoft-purview-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/legacy/create-microsoft-purview-portal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 6f16064b-3333-1e65-c79f-2956424d9725
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/legacy/create-microsoft-purview-portal.md
 ---
 
-# Create a Microsoft Purview account | Microsoft Learn
+# Create a Microsoft Purview account
 
 Important
 

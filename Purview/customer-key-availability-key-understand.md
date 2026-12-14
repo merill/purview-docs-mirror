@@ -1,52 +1,40 @@
 ---
-layout: Conceptual
 title: Learn about the availability key for Customer Key - Microsoft Purview | Microsoft Learn
+description: Learn about the availability key used to recover lost customer keys.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/customer-key-availability-key-understand
+platformId: 6996df8f-387f-845a-9eef-5dcef1104058
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: chrwarren
-ms.date: 2025-10-09T00:00:00.0000000Z
+ms.date: 2025-10-09T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: purview
 ms.subservice: purview-encryption
-ms.collection:
-- purview-compliance
-search.appverid:
-- MET150
-description: Learn about the availability key used to recover lost customer keys.
-locale: en-us
+ms.collection: purview-compliance
+search.appverid: MET150
 document_id: b0e733fc-fe67-436a-c465-d1f8a5e58a1a
 document_version_independent_id: b0e733fc-fe67-436a-c465-d1f8a5e58a1a
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/customer-key-availability-key-understand.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: customer-key-availability-key-understand
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/customer-key-availability-key-understand.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 6996df8f-387f-845a-9eef-5dcef1104058
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/customer-key-availability-key-understand.md
 ---
 
-# Learn about the availability key for Customer Key - Microsoft Purview | Microsoft Learn
+# Learn about the availability key for Customer Key - Microsoft Purview
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

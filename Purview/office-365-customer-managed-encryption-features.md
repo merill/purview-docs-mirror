@@ -1,56 +1,43 @@
 ---
-layout: Conceptual
 title: Customer-managed encryption features | Microsoft Learn
+description: In this article, you'll learn about encryption technologies that you can manage and configure in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/office-365-customer-managed-encryption-features
+platformId: 6d0d62df-7779-bcbf-97e9-007cafd2b874
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2024-03-19T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-03-19T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: purview
 ms.subservice: purview-encryption
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.collection:
 - Strat_O365_Enterprise
 - purview-compliance
-ms.custom:
-- seo-marvel-mar2020
-description: In this article, you'll learn about encryption technologies that you can manage and configure in Microsoft 365.
-locale: en-us
+ms.custom: seo-marvel-mar2020
 document_id: 603cd9f9-39dd-1b05-606c-e7e4dc09f18e
 document_version_independent_id: 603cd9f9-39dd-1b05-606c-e7e4dc09f18e
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/office-365-customer-managed-encryption-features.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: office-365-customer-managed-encryption-features
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/office-365-customer-managed-encryption-features.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 6d0d62df-7779-bcbf-97e9-007cafd2b874
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/office-365-customer-managed-encryption-features.md
 ---
 
-# Customer-managed encryption features | Microsoft Learn
+# Customer-managed encryption features
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

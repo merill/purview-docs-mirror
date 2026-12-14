@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Best practices for on-demand classification on endpoints and billing - Microsoft Purview | Microsoft Learn
+description: Plan large-scale on-demand classification scans on Windows endpoints and optimize usage in Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/endpoints-best-practices
+platformId: 92d723f0-cdba-5b3e-1640-e1354abddc11
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Plan large-scale on-demand classification scans on Windows endpoints and optimize usage in Microsoft Purview.
-f1.keywords:
-- CSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-08-20T00:00:00.0000000Z
+f1.keywords: CSH
+ms.date: 2026-08-20T00:00:00Z
 audience: ITPro
 ms.topic: best-practice
 ms.service: purview
@@ -19,28 +19,24 @@ ms.subservice: purview-data-loss-prevention
 ms.collection:
 - tier1
 - M365-security-compliance
-search.appverid:
-- MET150
-locale: en-us
+search.appverid: MET150
 document_id: 365fe754-870e-3e97-0939-01bdc41050d7
 document_version_independent_id: 365fe754-870e-3e97-0939-01bdc41050d7
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/endpoints-best-practices.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: endpoints-best-practices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/endpoints-best-practices.md
-platformId: 92d723f0-cdba-5b3e-1640-e1354abddc11
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/endpoints-best-practices.md
 ---
 
-# Best practices for on-demand classification on endpoints and billing - Microsoft Purview | Microsoft Learn
+# Best practices for on-demand classification on endpoints and billing - Microsoft Purview
 
 Understand how to plan large-scale scans and how to optimize usage.
 

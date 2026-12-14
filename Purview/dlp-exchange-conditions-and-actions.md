@@ -1,54 +1,44 @@
 ---
-layout: Conceptual
 title: Data loss prevention Exchange conditions and actions reference | Microsoft Learn
+description: Learn about DLP policy conditions that identify sensitive items that the policy is applied to.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/dlp-exchange-conditions-and-actions
+platformId: 3ed997a1-99cc-cb6e-fac3-894a8dfee56d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2025-10-09T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-10-09T00:00:00Z
 audience: Admin
 ms.topic: reference
 ms.service: purview
 ms.subservice: purview-data-loss-prevention
-ms.collection:
-- purview-compliance
+ms.collection: purview-compliance
 search.appverid:
 - MOE150
 - MET150
 recommendations: false
-description: Learn about DLP policy conditions that identify sensitive items that the policy is applied to.
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 6fd3eb32-9042-e4cd-13c1-1df64b03444f
 document_version_independent_id: 6fd3eb32-9042-e4cd-13c1-1df64b03444f
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-exchange-conditions-and-actions.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dlp-exchange-conditions-and-actions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/dlp-exchange-conditions-and-actions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 3ed997a1-99cc-cb6e-fac3-894a8dfee56d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dlp-exchange-conditions-and-actions.md
 ---
 
-# Data loss prevention Exchange conditions and actions reference | Microsoft Learn
+# Data loss prevention Exchange conditions and actions reference
 
 Conditions in Microsoft Purview Data Loss Prevention (DLP) policies identify sensitive items that the policy is applied to. Actions define what happens as a consequence of a condition being met.
 

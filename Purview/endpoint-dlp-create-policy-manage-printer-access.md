@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Create policy to manage printer access using authorization groups | Microsoft Learn
+description: Use Microsoft Purview DLP authorization groups to block printing of sensitive legal content by default and allow printing only to approved legal department printers.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/endpoint-dlp-create-policy-manage-printer-access
+platformId: 0e206729-15f8-2921-6aa6-26f0cde747fe
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- CSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-06-26T00:00:00.0000000Z
+f1.keywords: CSH
+ms.date: 2026-06-26T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.service: purview
@@ -22,34 +23,25 @@ ms.collection:
 - m365solution-mip
 - m365initiative-compliance
 ms.custom: admindeeplinkCOMPLIANCE, msecd-doc-authoring-1014
-search.appverid:
-- MET150
-description: Use Microsoft Purview DLP authorization groups to block printing of sensitive legal content by default and allow printing only to approved legal department printers.
+search.appverid: MET150
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2ec32034-89df-5d23-8d53-7ab2cede08d8
 document_version_independent_id: 2ec32034-89df-5d23-8d53-7ab2cede08d8
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/endpoint-dlp-create-policy-manage-printer-access.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: endpoint-dlp-create-policy-manage-printer-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/endpoint-dlp-create-policy-manage-printer-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 0e206729-15f8-2921-6aa6-26f0cde747fe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/endpoint-dlp-create-policy-manage-printer-access.md
 ---
 
-# Create policy to manage printer access using authorization groups | Microsoft Learn
+# Create policy to manage printer access using authorization groups
 
 This scenario demonstrates how to use **authorization groups** in Microsoft Purview DLP to enforce a default block on sensitive data actions while allowing controlled exceptions. In this example, printing of documents classified as legal content is restricted across all devices, except for a defined set of approved **legal department printers**.
 

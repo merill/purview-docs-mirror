@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Get started with Insider Risk Management forensic evidence | Microsoft Learn
+description: Get started with Insider Risk Management forensic evidence in Microsoft Purview. Forensic evidence is an investigative tool for viewing captured security-related user activity to help determine whether the user's actions pose a risk and might lead to a security incident.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/insider-risk-management-forensic-evidence-configure
+platformId: e33de33b-cbd3-28a5-1f15-5f830f82482a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Get started with Insider Risk Management forensic evidence in Microsoft Purview. Forensic evidence is an investigative tool for viewing captured security-related user activity to help determine whether the user's actions pose a risk and might lead to a security incident.
 keywords: Microsoft 365, Microsoft Purview, insider risk, risk management, compliance
 ms.service: purview
 ms.subservice: purview-insider-risk-management
 ms.topic: article
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2025-02-27T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-02-27T00:00:00Z
 audience: itpro
 ms.collection: m365-security-compliance
-locale: en-us
 document_id: d9e5ca16-22eb-b083-9add-d3e53ac4fe28
 document_version_independent_id: d9e5ca16-22eb-b083-9add-d3e53ac4fe28
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/insider-risk-management-forensic-evidence-configure.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: insider-risk-management-forensic-evidence-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/insider-risk-management-forensic-evidence-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: e33de33b-cbd3-28a5-1f15-5f830f82482a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/insider-risk-management-forensic-evidence-configure.md
 ---
 
-# Get started with Insider Risk Management forensic evidence | Microsoft Learn
+# Get started with Insider Risk Management forensic evidence
 
 Important
 

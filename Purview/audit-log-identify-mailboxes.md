@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Investigate shared mailbox activities using audit logs | Microsoft Learn
+description: Discover how to use Microsoft Purview audit logs to monitor shared mailbox activities, including email deletions, delegate access, and rule modifications.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/audit-log-identify-mailboxes
+platformId: ba8deda8-d461-6eb8-1bb7-a43219b08ae3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Discover how to use Microsoft Purview audit logs to monitor shared mailbox activities, including email deletions, delegate access, and rule modifications.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-06-19T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-06-19T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -24,34 +24,23 @@ search.appverid:
 - MET150
 ms.custom: seo-marvel-apr2020, admindeeplinkEXCHANGE, msecd-doc-authoring-1014
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4626c77a-c5a3-24c8-4443-3300a5d28ea7
 document_version_independent_id: 4626c77a-c5a3-24c8-4443-3300a5d28ea7
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/audit-log-identify-mailboxes.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: audit-log-identify-mailboxes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/audit-log-identify-mailboxes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: ba8deda8-d461-6eb8-1bb7-a43219b08ae3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/audit-log-identify-mailboxes.md
 ---
 
-# Investigate shared mailbox activities using audit logs | Microsoft Learn
+# Investigate shared mailbox activities using audit logs
 
 This article explains how to investigate shared mailbox activity by using the Microsoft Purview audit log and Exchange Online PowerShell. It describes practical search patterns and remediation steps to find deletions, sent‑as activity, folder browsing, mailbox rule and forwarding changes, and other delegate actions.
 

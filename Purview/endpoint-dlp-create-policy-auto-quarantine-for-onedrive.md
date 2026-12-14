@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Help prevent exposure of sensitive files by configuring auto-quarantine for OneDrive sync | Microsoft Learn
+description: Configure Endpoint DLP to automatically quarantine highly confidential files when users try to sync them to OneDrive or other cloud sync apps, reducing repeat notifications while protecting sensitive data.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/endpoint-dlp-create-policy-auto-quarantine-for-onedrive
+platformId: 098958a9-81f4-8b30-425d-8e670fcb600b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- CSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-06-26T00:00:00.0000000Z
+f1.keywords: CSH
+ms.date: 2026-06-26T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.service: purview
@@ -22,34 +23,25 @@ ms.collection:
 - m365solution-mip
 - m365initiative-compliance
 ms.custom: admindeeplinkCOMPLIANCE, msecd-doc-authoring-1014
-search.appverid:
-- MET150
-description: Configure Endpoint DLP to automatically quarantine highly confidential files when users try to sync them to OneDrive or other cloud sync apps, reducing repeat notifications while protecting sensitive data.
+search.appverid: MET150
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1b2608cd-5c90-abac-e2d9-c3dd7a7697c2
 document_version_independent_id: 1b2608cd-5c90-abac-e2d9-c3dd7a7697c2
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/endpoint-dlp-create-policy-auto-quarantine-for-onedrive.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: endpoint-dlp-create-policy-auto-quarantine-for-onedrive
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/endpoint-dlp-create-policy-auto-quarantine-for-onedrive.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 098958a9-81f4-8b30-425d-8e670fcb600b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/endpoint-dlp-create-policy-auto-quarantine-for-onedrive.md
 ---
 
-# Help prevent exposure of sensitive files by configuring auto-quarantine for OneDrive sync | Microsoft Learn
+# Help prevent exposure of sensitive files by configuring auto-quarantine for OneDrive sync
 
 This scenario shows how to configure Endpoint DLP to prevent synchronization of **Highly Confidential** files to cloud sync apps like OneDrive while avoiding repeated notifications. By using **auto‑quarantine** and restricted app controls, sensitive files are automatically moved to a secure location and replaced with a placeholder, enabling effective protection without creating a poor user experience from repeated sync attempts.
 

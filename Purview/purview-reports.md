@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Purview posture reports overview | Microsoft Learn
+description: Learn how Microsoft Purview posture reports help admins evaluate sensitivity-label adoption, DLP policy effectiveness, and information-protection coverage across your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/purview-reports
+platformId: 4c1134ce-f84a-9282-e3fd-a3e0e0425efe
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-05-20T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-05-20T00:00:00Z
 audience: Admin
 ms.topic: concept-article
 ai-usage: ai-assisted
@@ -27,31 +28,23 @@ ms.custom:
 search.appverid:
 - MOE150
 - MET150
-description: Learn how Microsoft Purview posture reports help admins evaluate sensitivity-label adoption, DLP policy effectiveness, and information-protection coverage across your organization.
-locale: en-us
 document_id: 40fc139a-3072-7c4f-c461-9484cddc70d9
 document_version_independent_id: 40fc139a-3072-7c4f-c461-9484cddc70d9
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview-reports.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: purview-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/purview-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 4c1134ce-f84a-9282-e3fd-a3e0e0425efe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview-reports.md
 ---
 
-# Microsoft Purview posture reports overview | Microsoft Learn
+# Microsoft Purview posture reports overview
 
 Note
 

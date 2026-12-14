@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Configure a default sensitivity label for a SharePoint document library | Microsoft Learn
+description: Configure a default sensitivity label for a SharePoint document library for new and unlabeled documents.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/sensitivity-labels-sharepoint-default-label
+platformId: 8586b8c8-bd87-3364-9195-d4b986142c52
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2026-11-13T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-11-13T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -23,31 +24,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-description: Configure a default sensitivity label for a SharePoint document library for new and unlabeled documents.
-locale: en-us
 document_id: e2a23172-888b-fa1e-1ea4-c0c71bfb19ff
 document_version_independent_id: e2a23172-888b-fa1e-1ea4-c0c71bfb19ff
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/sensitivity-labels-sharepoint-default-label.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sensitivity-labels-sharepoint-default-label
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/sensitivity-labels-sharepoint-default-label.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 8586b8c8-bd87-3364-9195-d4b986142c52
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/sensitivity-labels-sharepoint-default-label.md
 ---
 
-# Configure a default sensitivity label for a SharePoint document library | Microsoft Learn
+# Configure a default sensitivity label for a SharePoint document library
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

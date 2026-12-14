@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: 'Step 4: Govern data sent to AI apps - Prevent data leak to shadow AI | Microsoft Learn'
+description: Govern, audit, retain, and investigate AI interactions by using Microsoft Purview Audit, Communication Compliance, Data Lifecycle Management, and Microsoft Purview eDiscovery.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-data-leak-shadow-ai-step4
+platformId: 60bddf47-abd6-4b6b-de02-cdcef004ccd0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: maximebombardier
+ms.author: maximeb
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Govern, audit, retain, and investigate AI interactions by using Microsoft Purview Audit, Communication Compliance, Data Lifecycle Management, and Microsoft Purview eDiscovery.
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: maximeb
-ms.date: 2026-03-31T00:00:00.0000000Z
+ms.date: 2026-03-31T00:00:00Z
 audience: ITPro
 ms.topic: best-practice
 ms.service: purview
-ms.collection:
-- purview-deployment-models
+ms.collection: purview-deployment-models
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9fbb53c8-9521-c3d0-a252-f7f21fc1c3c5
 document_version_independent_id: 9fbb53c8-9521-c3d0-a252-f7f21fc1c3c5
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-data-leak-shadow-ai-step4.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploymentmodels/depmod-data-leak-shadow-ai-step4
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/deploymentmodels/depmod-data-leak-shadow-ai-step4.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 60bddf47-abd6-4b6b-de02-cdcef004ccd0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-data-leak-shadow-ai-step4.md
 ---
 
-# Step 4: Govern data sent to AI apps - Prevent data leak to shadow AI | Microsoft Learn
+# Step 4: Govern data sent to AI apps - Prevent data leak to shadow AI
 
 This guide is divided into four steps:
 

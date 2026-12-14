@@ -1,24 +1,23 @@
 ---
-layout: Conceptual
 title: Get started with privileged access management | Microsoft Learn
+description: Microsoft Purview privileged access management helps you control and audit elevated permissions in Microsoft 365. Follow our guide to get started now.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/privileged-access-management-configuration
+platformId: 5af3fbfa-bdf3-ec99-4659-9b63dd94d2b7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Microsoft Purview privileged access management helps you control and audit elevated permissions in Microsoft 365. Follow our guide to get started now.
 keywords: Microsoft 365, Microsoft Purview, compliance, privileged access management
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2023-08-20T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2023-08-20T00:00:00Z
 audience: Admin
 ms.topic: overview
 ms.service: purview
 ms.subservice: purview-privileged-access-management
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.collection:
 - purview-compliance
 - m365solution-insiderrisk
@@ -28,34 +27,25 @@ ms.custom:
 - Ent_Solutions
 - seo-marvel-apr2020
 - admindeeplinkMAC
-ms.assetid: 
+ms.assetid: ''
 ai-usage: ai-assisted
-locale: en-us
 document_id: fd2b58bc-14e8-c26a-2705-4e1eebeb5c86
 document_version_independent_id: fd2b58bc-14e8-c26a-2705-4e1eebeb5c86
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/privileged-access-management-configuration.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privileged-access-management-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/privileged-access-management-configuration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 5af3fbfa-bdf3-ec99-4659-9b63dd94d2b7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/privileged-access-management-configuration.md
 ---
 
-# Get started with privileged access management | Microsoft Learn
+# Get started with privileged access management
 
 This article guides you through enabling and configuring privileged access management in your organization. You can use either the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339) or Exchange Management PowerShell to manage and use privileged access.
 

@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Get started with sensitivity labels | Microsoft Learn
+description: Prescriptive steps for admins, licensing requirements, and common scenarios that use sensitivity labels to help protect your organization's data.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/get-started-with-sensitivity-labels
+platformId: 6bd23cb0-e7f1-b57a-542a-ca7bd53e6ed1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- CSH
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2026-04-16T00:00:00.0000000Z
+f1.keywords: CSH
+ms.date: 2026-04-16T00:00:00Z
 audience: Admin
 ms.topic: get-started
 ms.service: purview
@@ -25,31 +26,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-description: Prescriptive steps for admins, licensing requirements, and common scenarios that use sensitivity labels to help protect your organization's data.
-locale: en-us
 document_id: 992f56b8-4ca9-57ed-e651-38ca779ce082
 document_version_independent_id: 992f56b8-4ca9-57ed-e651-38ca779ce082
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/get-started-with-sensitivity-labels.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started-with-sensitivity-labels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/get-started-with-sensitivity-labels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 6bd23cb0-e7f1-b57a-542a-ca7bd53e6ed1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/get-started-with-sensitivity-labels.md
 ---
 
-# Get started with sensitivity labels | Microsoft Learn
+# Get started with sensitivity labels
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

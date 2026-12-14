@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Learn about regulations in Microsoft Purview Compliance Manager | Microsoft Learn
+description: Understand how to use and manage regulatory templates for building assessments in Microsoft Purview Compliance Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/compliance-manager-regulations
+platformId: 3a5b1478-6c7a-e49b-2f70-e6b0db7724a2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-11-04T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-11-04T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.custom:
@@ -25,31 +26,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-description: Understand how to use and manage regulatory templates for building assessments in Microsoft Purview Compliance Manager.
-locale: en-us
 document_id: 4476387b-9baa-23a2-e6f2-c52131b0f443
 document_version_independent_id: 4476387b-9baa-23a2-e6f2-c52131b0f443
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/compliance-manager-regulations.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: compliance-manager-regulations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/compliance-manager-regulations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/eab1aabc-e18c-405b-ac29-e35eb0b15e3b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/574d2eb1-e22a-49c0-b4eb-64e86dbeee6b
-platformId: 3a5b1478-6c7a-e49b-2f70-e6b0db7724a2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/compliance-manager-regulations.md
 ---
 
-# Learn about regulations in Microsoft Purview Compliance Manager | Microsoft Learn
+# Learn about regulations in Microsoft Purview Compliance Manager
 
 Important
 

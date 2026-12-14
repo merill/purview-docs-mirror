@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Creating regulation templates in Compliance Manager | Microsoft Learn
+description: Create a regulation template in Microsoft Purview Compliance Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/compliance-manager-create-template
+platformId: 4d6620cb-1424-b72e-1197-5d2f0cd94ada
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2025-12-03T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-12-03T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -23,31 +24,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-description: Create a regulation template in Microsoft Purview Compliance Manager.
-locale: en-us
 document_id: 1b0dd573-a51b-02fc-2cb0-d9d9414e7eee
 document_version_independent_id: 1b0dd573-a51b-02fc-2cb0-d9d9414e7eee
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/compliance-manager-create-template.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: compliance-manager-create-template
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/compliance-manager-create-template.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/eab1aabc-e18c-405b-ac29-e35eb0b15e3b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/574d2eb1-e22a-49c0-b4eb-64e86dbeee6b
-platformId: 4d6620cb-1424-b72e-1197-5d2f0cd94ada
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/compliance-manager-create-template.md
 ---
 
-# Creating regulation templates in Compliance Manager | Microsoft Learn
+# Creating regulation templates in Compliance Manager
 
 Compliance Manager helps organizations manage regulatory requirements by providing ready-to-use templates. For organizations with unique compliance needs, you can create custom regulation templates using one of two methods:
 

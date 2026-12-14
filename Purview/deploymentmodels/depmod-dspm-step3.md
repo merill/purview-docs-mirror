@@ -1,50 +1,39 @@
 ---
-layout: Conceptual
 title: 'Step 3: Understand data landscape and risks - Deploy and use Data Security Posture Management | Microsoft Learn'
+description: Review Data Security Posture Management reports, trends, and recommendations to understand your data landscape and identify risks.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-dspm-step3
+platformId: b6705b46-a585-2c17-698f-aa23bd9dea5a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: maximebombardier
+ms.author: maximeb
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Review Data Security Posture Management reports, trends, and recommendations to understand your data landscape and identify risks.
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: maximeb
-ms.date: 2026-03-31T00:00:00.0000000Z
+ms.date: 2026-03-31T00:00:00Z
 audience: ITPro
 ms.topic: best-practice
 ms.service: purview
-ms.collection:
-- purview-deployment-models
+ms.collection: purview-deployment-models
 ai-usage: ai-assisted
-locale: en-us
 document_id: 63ca54d0-6eaa-df9c-11ff-0178cbb5c251
 document_version_independent_id: 63ca54d0-6eaa-df9c-11ff-0178cbb5c251
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-dspm-step3.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploymentmodels/depmod-dspm-step3
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/deploymentmodels/depmod-dspm-step3.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: b6705b46-a585-2c17-698f-aa23bd9dea5a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-dspm-step3.md
 ---
 
-# Step 3: Understand data landscape and risks - Deploy and use Data Security Posture Management | Microsoft Learn
+# Step 3: Understand data landscape and risks - Deploy and use Data Security Posture Management
 
 This guide is divided into four steps:
 

@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Customize what happens at the end of the retention period | Microsoft Learn
+description: Instructions how to configure a retention label with custom actions and logic when the retention period has expired by using Power Automate flows.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/retention-label-flow
+platformId: bc9c930d-1d13-7500-fa2d-5abdb908b40c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2026-02-10T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-02-10T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -22,31 +23,23 @@ ms.custom: admindeeplinkCOMPLIANCE
 search.appverid:
 - MOE150
 - MET150
-description: Instructions how to configure a retention label with custom actions and logic when the retention period has expired by using Power Automate flows.
-locale: en-us
 document_id: 1b2cc594-2c5f-3c45-6cd2-5431549037db
 document_version_independent_id: 1b2cc594-2c5f-3c45-6cd2-5431549037db
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/retention-label-flow.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: retention-label-flow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/retention-label-flow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: bc9c930d-1d13-7500-fa2d-5abdb908b40c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/retention-label-flow.md
 ---
 
-# Customize what happens at the end of the retention period | Microsoft Learn
+# Customize what happens at the end of the retention period
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

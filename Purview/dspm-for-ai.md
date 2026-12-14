@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: Learn how Microsoft Purview Data Security Posture Management for AI provides data security and compliance protections for Copilots and other generative AI apps - (classic) | Microsoft Learn
+description: Use Microsoft Purview Data Security Posture Management for AI to help you protect and manage data security and compliance protections for generative AI apps - (classic).
 canonicalUrl: https://learn.microsoft.com/en-us/purview/dspm-for-ai
+platformId: ed9bb40f-fd98-4cd9-0453-57132a7922f5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
 ms.reviewer: helenachen-microsoft
 ms.service: purview
 ms.subservice: purview-data-security-posture-management
 ms.update-cycle: 180-days
-ms.date: 2025-12-15T00:00:00.0000000Z
+ms.date: 2025-12-15T00:00:00Z
 audience: Admin
 ms.topic: concept-article
 ms.collection:
 - highpri
 - m365copilot
 - msec-ai-copilot
-description: Use Microsoft Purview Data Security Posture Management for AI to help you protect and manage data security and compliance protections for generative AI apps - (classic).
-locale: en-us
 document_id: 79b758ae-bae0-2520-99f4-539f3fc3661f
 document_version_independent_id: 79b758ae-bae0-2520-99f4-539f3fc3661f
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dspm-for-ai.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dspm-for-ai
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/dspm-for-ai.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0fc65d4-7c73-4029-a261-7f99ff744363
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b2daec57-5914-4967-8ed3-1d444897ba59
-platformId: ed9bb40f-fd98-4cd9-0453-57132a7922f5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/dspm-for-ai.md
 ---
 
-# Learn how Microsoft Purview Data Security Posture Management for AI provides data security and compliance protections for Copilots and other generative AI apps - (classic) | Microsoft Learn
+# Learn how Microsoft Purview Data Security Posture Management for AI provides data security and compliance protections for Copilots and other generative AI apps - (classic)
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

@@ -1,15 +1,16 @@
 ---
-layout: Conceptual
 title: Configure export settings in eDiscovery | Microsoft Learn
+description: Manage eDiscovery export download settings, including pre-authorized links for large export packages. Learn when to enable resumable downloads based on your environment, security requirements, and network conditions.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/edisc-settings-export
+platformId: 77bd556c-7b0f-10d2-6724-49631b35d9d5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Manage eDiscovery export download settings, including pre-authorized links for large export packages. Learn when to enable resumable downloads based on your environment, security requirements, and network conditions.
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2026-06-19T00:00:00.0000000Z
+ms.date: 2026-06-19T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -20,36 +21,26 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: b2cc73bb-4b6d-9ca2-6f3f-8cc6f4ee454a
 document_version_independent_id: b2cc73bb-4b6d-9ca2-6f3f-8cc6f4ee454a
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-settings-export.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: edisc-settings-export
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/edisc-settings-export.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e2c04606-9985-4e10-b018-2943639291c7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f257d737-c427-4ae9-949f-35f6148166cf
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 77bd556c-7b0f-10d2-6724-49631b35d9d5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/edisc-settings-export.md
 ---
 
-# Configure export settings in eDiscovery | Microsoft Learn
+# Configure export settings in eDiscovery
 
 Note
 

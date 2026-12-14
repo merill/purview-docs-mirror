@@ -1,20 +1,20 @@
 ---
-layout: Conceptual
 title: Microsoft Purview Insider Risk Management and Communication Compliance privacy guide | Microsoft Learn
+description: Learn how Microsoft Purview Insider Risk Management and Microsoft Purview Communication Compliance are built with privacy by design, and how the solutions balance user privacy with tools that help detect and mitigate organizational risks.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/insider-risk-solution-privacy
+platformId: 39ae770b-1a53-9f40-ebd1-6d4cc036d3a9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how Microsoft Purview Insider Risk Management and Microsoft Purview Communication Compliance are built with privacy by design, and how the solutions balance user privacy with tools that help detect and mitigate organizational risks.
 ms.service: purview
 ms.subservice: purview-insider-risk-management
 ms.topic: article
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2025-02-18T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-02-18T00:00:00Z
 audience: itpro
 ms.collection:
 - purview-compliance
@@ -22,30 +22,23 @@ ms.collection:
 - m365solution-overview
 - highpri
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: fa75f828-58dd-b923-2ae2-c882c5ef4429
 document_version_independent_id: fa75f828-58dd-b923-2ae2-c882c5ef4429
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/insider-risk-solution-privacy.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: insider-risk-solution-privacy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/insider-risk-solution-privacy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 39ae770b-1a53-9f40-ebd1-6d4cc036d3a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/insider-risk-solution-privacy.md
 ---
 
-# Microsoft Purview Insider Risk Management and Communication Compliance privacy guide | Microsoft Learn
+# Microsoft Purview Insider Risk Management and Communication Compliance privacy guide
 
 Microsoft Purview insider risk solutions give organizations the tools to help detect and reduce potential risks and policy violations. The Microsoft Purview insider risk solutions include:
 

@@ -1,22 +1,22 @@
 ---
-layout: Conceptual
 title: Create and manage inactive mailboxes | Microsoft Learn
+description: Create and manage inactive mailboxes that retain the contents of deleted mailboxes in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/create-and-manage-inactive-mailboxes
+platformId: bc90ac7d-870c-da6c-c4d2-e1996aeb9b1a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2026-08-05T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-08-05T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
 ms.subservice: purview-mailboxes
-ms.collection:
-- purview-compliance
+ms.collection: purview-compliance
 search.appverid:
 - MOE150
 - MET150
@@ -24,35 +24,23 @@ ms.assetid: 296a02bd-ebde-4022-900e-547acf38ddd7
 ms.custom:
 - seo-marvel-apr2020
 - admindeeplinkMAC
-description: Create and manage inactive mailboxes that retain the contents of deleted mailboxes in Microsoft 365.
-locale: en-us
 document_id: d34127f0-a48d-9995-785a-64e8764e3ee5
 document_version_independent_id: d34127f0-a48d-9995-785a-64e8764e3ee5
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/create-and-manage-inactive-mailboxes.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-and-manage-inactive-mailboxes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/create-and-manage-inactive-mailboxes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: bc90ac7d-870c-da6c-c4d2-e1996aeb9b1a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/create-and-manage-inactive-mailboxes.md
 ---
 
-# Create and manage inactive mailboxes | Microsoft Learn
+# Create and manage inactive mailboxes
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

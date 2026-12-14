@@ -1,61 +1,49 @@
 ---
-layout: Conceptual
 title: Enable auto-expanding archiving | Microsoft Learn
+description: 'For administrators: Learn how to enable auto-expanding archiving, which provides your users with additional storage for their Exchange Online mailboxes. You can enable auto-expanding archiving for your entire organization or just for specific users.'
 canonicalUrl: https://learn.microsoft.com/en-us/purview/enable-autoexpanding-archiving
+platformId: 157fae12-ed5f-8b58-b285-2c0a11e9e5cb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: sspandey11
+ms.author: sourpandey
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
+f1.keywords: NOCSH
 ms.reviewer: sspandey11
-ms.date: 2026-10-14T00:00:00.0000000Z
+ms.date: 2026-10-14T00:00:00Z
 ai-usage: ai-assisted
 audience: Admin
 ms.topic: how-to
 ms.service: purview
 ms.subservice: purview-mailboxes
-ms.collection:
-- purview-compliance
+ms.collection: purview-compliance
 search.appverid:
 - MOE150
 - MET150
 ms.assetid: e2a789f2-9962-4960-9fd4-a00aa063559e
-description: 'For administrators: Learn how to enable auto-expanding archiving, which provides your users with additional storage for their Exchange Online mailboxes. You can enable auto-expanding archiving for your entire organization or just for specific users.'
 ms.custom:
 - seo-marvel-apr2020
 - sfi-ga-nochange
 - msecd-doc-authoring-1030
-locale: en-us
 document_id: e0c30e53-4e1e-cd3d-5f85-5477bab31eb3
 document_version_independent_id: e0c30e53-4e1e-cd3d-5f85-5477bab31eb3
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/enable-autoexpanding-archiving.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: enable-autoexpanding-archiving
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/enable-autoexpanding-archiving.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 157fae12-ed5f-8b58-b285-2c0a11e9e5cb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/enable-autoexpanding-archiving.md
 ---
 
-# Enable auto-expanding archiving | Microsoft Learn
+# Enable auto-expanding archiving
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

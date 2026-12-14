@@ -1,19 +1,19 @@
 ---
-layout: Conceptual
 title: Commit a collection estimate to a review set | Microsoft Learn
+description: After you create and iterate on a collection estimate, you can commit it to a review set. When you commit a collection estimate, the collected items are added to review set in the case. After the collected items are in the review set, you can analyze, review, and export them.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-commit-draft-collection
+platformId: 8bec7bb4-dd29-e217-a3f3-d6ac0ac81e39
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: After you create and iterate on a collection estimate, you can commit it to a review set. When you commit a collection estimate, the collected items are added to review set in the case. After the collected items are in the review set, you can analyze, review, and export them.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
+f1.keywords: NOCSH
 ms.reviewer: nickrob
-ms.date: 2024-10-31T00:00:00.0000000Z
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
-manager: laurawi
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -25,34 +25,23 @@ search.appverid:
 - MOE150
 - MET150
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: b8098196-8de6-5b65-02e0-a018dc877712
 document_version_independent_id: b8098196-8de6-5b65-02e0-a018dc877712
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-commit-draft-collection.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-commit-draft-collection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-commit-draft-collection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 8bec7bb4-dd29-e217-a3f3-d6ac0ac81e39
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-commit-draft-collection.md
 ---
 
-# Commit a collection estimate to a review set | Microsoft Learn
+# Commit a collection estimate to a review set
 
 Caution
 

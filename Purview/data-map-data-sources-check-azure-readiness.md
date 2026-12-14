@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: Check Azure data sources to register and scan in Microsoft Purview | Microsoft Learn
+description: In this tutorial, you'll verify the readiness of your Azure data sources before you register and scan them in Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-map-data-sources-check-azure-readiness
+platformId: 8ab830cf-c851-a701-a28b-7641f76efc14
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: blessonj
+ms.author: blessonj
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+f1.keywords: NOCSH
 ms.reviewer: blessonj
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
 ms.subservice: purview-data-map
-ms.collection: 
+ms.collection: ''
 search.appverid:
 - MET150
 - MOE150
-description: In this tutorial, you'll verify the readiness of your Azure data sources before you register and scan them in Microsoft Purview.
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
-locale: en-us
 document_id: a9eee132-a06b-4c8c-9ffa-382c5c61fd37
 document_version_independent_id: a9eee132-a06b-4c8c-9ffa-382c5c61fd37
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-map-data-sources-check-azure-readiness.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-map-data-sources-check-azure-readiness
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-map-data-sources-check-azure-readiness.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 8ab830cf-c851-a701-a28b-7641f76efc14
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-map-data-sources-check-azure-readiness.md
 ---
 
-# Check Azure data sources to register and scan in Microsoft Purview | Microsoft Learn
+# Check Azure data sources to register and scan in Microsoft Purview
 
 Important
 

@@ -1,21 +1,22 @@
 ---
-layout: Conceptual
 title: Overview of Customer Key - Microsoft Purview | Microsoft Learn
+description: In this article, learn about how Microsoft Purview Customer Key works to protect your data in Microsoft's datacenters using keys you provide and control.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/customer-key-overview
+platformId: 1eb8eab3-70db-b754-9399-82712cbfb542
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: chrwarren
-ms.date: 2025-02-03T00:00:00.0000000Z
+ms.date: 2025-02-03T00:00:00Z
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
 ms.subservice: purview-encryption
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.collection:
 - purview-compliance
 - m365solution-mip
@@ -24,35 +25,23 @@ ms.collection:
 ms.custom:
 - seo-marvel-apr2020
 - sfi-ga-nochange
-description: In this article, learn about how Microsoft Purview Customer Key works to protect your data in Microsoft's datacenters using keys you provide and control.
-locale: en-us
 document_id: 6a3a6d3d-823d-6b0f-98f4-c8051caa35e5
 document_version_independent_id: 6a3a6d3d-823d-6b0f-98f4-c8051caa35e5
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/customer-key-overview.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: customer-key-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/customer-key-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/72cb4d1c-66f7-4281-99d5-e04a64d084fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d9ebaec0-4879-449e-9781-0afdce99fe0a
-platformId: 1eb8eab3-70db-b754-9399-82712cbfb542
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/customer-key-overview.md
 ---
 
-# Overview of Customer Key - Microsoft Purview | Microsoft Learn
+# Overview of Customer Key - Microsoft Purview
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

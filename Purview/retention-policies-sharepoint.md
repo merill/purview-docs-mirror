@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Learn about retention for SharePoint and OneDrive | Microsoft Learn
+description: Learn how Microsoft 365 retention works for SharePoint and OneDrive, using retention policies and retention labels to manage the automatic retention or deletion of data for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/retention-policies-sharepoint
+platformId: 3ce29e94-f4c4-8663-5f94-5ae18e459c30
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2025-09-22T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-09-22T00:00:00Z
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
@@ -22,33 +23,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-description: Learn how Microsoft 365 retention works for SharePoint and OneDrive, using retention policies and retention labels to manage the automatic retention or deletion of data for your organization.
-locale: en-us
 document_id: 7411a4d7-82e8-d8e3-0c0c-7841d3ae6baa
 document_version_independent_id: 7411a4d7-82e8-d8e3-0c0c-7841d3ae6baa
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/retention-policies-sharepoint.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: retention-policies-sharepoint
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/retention-policies-sharepoint.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 3ce29e94-f4c4-8663-5f94-5ae18e459c30
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/retention-policies-sharepoint.md
 ---
 
-# Learn about retention for SharePoint and OneDrive | Microsoft Learn
+# Learn about retention for SharePoint and OneDrive
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

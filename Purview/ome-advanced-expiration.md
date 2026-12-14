@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Set an expiration date for email encrypted by Microsoft Purview Advanced Message Encryption | Microsoft Learn
+description: Use Microsoft Purview Advanced Message Encryption to extend your email security by setting an expiration date on emails through a custom branded template.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ome-advanced-expiration
+platformId: 747bfd8b-affa-1a60-640b-5bf965c92ec9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-06-26T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-06-26T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
 ms.subservice: purview-encryption
-search.appverid:
-- MET150
-ms.collection:
-- purview-compliance
-description: Use Microsoft Purview Advanced Message Encryption to extend your email security by setting an expiration date on emails through a custom branded template.
+search.appverid: MET150
+ms.collection: purview-compliance
 ms.custom: msecd-doc-authoring-1014, seo-marvel-apr2020, sfi-ga-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: a49ddf85-9cdc-8d7c-25da-12f71dee136e
 document_version_independent_id: a49ddf85-9cdc-8d7c-25da-12f71dee136e
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ome-advanced-expiration.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ome-advanced-expiration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ome-advanced-expiration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 747bfd8b-affa-1a60-640b-5bf965c92ec9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ome-advanced-expiration.md
 ---
 
-# Set an expiration date for email encrypted by Microsoft Purview Advanced Message Encryption | Microsoft Learn
+# Set an expiration date for email encrypted by Microsoft Purview Advanced Message Encryption
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

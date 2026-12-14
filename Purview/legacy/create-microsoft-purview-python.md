@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Create a Microsoft Purview (formerly Azure Purview) account using Python | Microsoft Learn'
+description: This article will guide you through creating a Microsoft Purview (formerly Azure Purview) account using Python.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/legacy/create-microsoft-purview-python
+platformId: 392ec56d-873d-2ca3-9439-7c3721cd4c21
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nayenama
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: This article will guide you through creating a Microsoft Purview (formerly Azure Purview) account using Python.
-author: chvukosw
-ms.author: chvukosw
-manager: laurawi
 ms.reviewer: nayenama
 ms.service: purview
 ms.subservice: purview-data-governance-classic
 ms.devlang: python
 ms.topic: quickstart
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: mode-api, devx-track-python, msecd-doc-authoring-1030
-locale: en-us
 document_id: ca1c5876-8ff1-548a-e61b-0cdf11ef05c9
 document_version_independent_id: ca1c5876-8ff1-548a-e61b-0cdf11ef05c9
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/legacy/create-microsoft-purview-python.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: legacy/create-microsoft-purview-python
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/legacy/create-microsoft-purview-python.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 392ec56d-873d-2ca3-9439-7c3721cd4c21
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/legacy/create-microsoft-purview-python.md
 ---
 
-# Quickstart: Create a Microsoft Purview (formerly Azure Purview) account using Python | Microsoft Learn
+# Quickstart: Create a Microsoft Purview (formerly Azure Purview) account using Python
 
 Important
 
@@ -195,6 +189,7 @@ def main():
 
     # Azure subscription ID
     subscription_id = '<subscription ID>'
+	
     # This program creates this resource group. If it's an existing resource group, comment out the code that creates the resource group
     rg_name = '<resource group>'
 
@@ -208,6 +203,7 @@ def main():
     credentials = ClientSecretCredential(client_id='<service principal ID>', client_secret='<service principal key>', tenant_id='<tenant ID>') 
     resource_client = ResourceManagementClient(credentials, subscription_id)
     purview_client = PurviewManagementClient(credentials, subscription_id)
+	
     # create the resource group
     # comment out if the resource group already exits
     resource_client.resource_groups.create_or_update(rg_name, {"location": location})

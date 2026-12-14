@@ -1,43 +1,35 @@
 ---
-layout: Landing
 title: Microsoft Purview deployment models | Microsoft Learn
+description: Microsoft Purview deployment models are scenario-based guides created by the engineering team from proven customer deployments. Each model provides step-by-step guidance to help your organization deploy Microsoft Purview solutions for key data security scenarios, including Information Protection, Data Loss Prevention (DLP), Insider Risk Management, and AI Governance.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/deploymentmodels/
+platformId: d8130611-82eb-3f32-389e-4bf3a4fac240
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: landing
 summary: Microsoft Purview deployment models are scenario-based guides created by the engineering team from proven customer deployments. Each model provides step-by-step guidance to help your organization deploy Microsoft Purview solutions for key data security scenarios, including Information Protection, Data Loss Prevention (DLP), Insider Risk Management, and AI Governance.
+schema: Landing
+author: maximebombardier
+ms.author: maximeb
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Microsoft Purview deployment models are scenario-based guides created by the engineering team from proven customer deployments. Each model provides step-by-step guidance to help your organization deploy Microsoft Purview solutions for key data security scenarios, including Information Protection, Data Loss Prevention (DLP), Insider Risk Management, and AI Governance.
 ms.service: purview
 ms.topic: landing-page
 ms.collection: purview-deployment-models
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: maximeb
-ms.date: 2026-03-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-31T00:00:00Z
 document_id: b874f900-874a-1d1c-f5be-75d9a38adc28
 document_version_independent_id: b874f900-874a-1d1c-f5be-75d9a38adc28
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/index.yml
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: landing
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploymentmodels/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/deploymentmodels/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: d8130611-82eb-3f32-389e-4bf3a4fac240
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/index.yml
 ---
 
 # Microsoft Purview deployment models

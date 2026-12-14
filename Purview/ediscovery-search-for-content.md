@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Search for content in an eDiscovery (Standard) case | Microsoft Learn
+description: Search for content that may be relevant to an eDiscovery (Standard) case.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ediscovery-search-for-content
+platformId: d372aa81-cf1c-f45b-8f2e-83590b79bdd6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: ninacchen
+ms.author: ninachen
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Search for content that may be relevant to an eDiscovery (Standard) case.
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-10-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-31T00:00:00Z
 ROBOTS: NOINDEX, NOFOLLOW
 audience: Admin
 ms.topic: how-to
@@ -23,30 +23,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-locale: en-us
 document_id: 1384bc3e-4b12-2ea4-6a2a-31748b498268
 document_version_independent_id: 1384bc3e-4b12-2ea4-6a2a-31748b498268
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-search-for-content.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ediscovery-search-for-content
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ediscovery-search-for-content.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: d372aa81-cf1c-f45b-8f2e-83590b79bdd6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ediscovery-search-for-content.md
 ---
 
-# Search for content in an eDiscovery (Standard) case | Microsoft Learn
+# Search for content in an eDiscovery (Standard) case
 
 Caution
 

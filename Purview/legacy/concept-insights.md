@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Understand Insights reports in Microsoft Purview | Microsoft Learn
+description: This article explains what Insights are in Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/legacy/concept-insights
+platformId: 75d701c4-45c4-e1f1-4890-3b5a86d92869
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: This article explains what Insights are in Microsoft Purview.
-author: chvukosw
-ms.author: chvukosw
-manager: laurawi
 ms.reviewer: suvirdi
 ms.service: purview
 ms.subservice: purview-data-governance-classic
 ms.custom: event-tier1-build-2022, msecd-doc-authoring-1030
 ms.topic: concept-article
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: c8585974-9718-a270-4f9a-bcd71b6d8824
 document_version_independent_id: c8585974-9718-a270-4f9a-bcd71b6d8824
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/legacy/concept-insights.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: legacy/concept-insights
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/legacy/concept-insights.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 75d701c4-45c4-e1f1-4890-3b5a86d92869
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/legacy/concept-insights.md
 ---
 
-# Understand Insights reports in Microsoft Purview | Microsoft Learn
+# Understand Insights reports in Microsoft Purview
 
 Important
 

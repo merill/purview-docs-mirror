@@ -1,50 +1,39 @@
 ---
-layout: Conceptual
 title: 'Step 1: Discover risks and identify gaps - Secure and govern Microsoft 365 Copilot agents | Microsoft Learn'
+description: Discover oversharing risks, sensitive info in Dataverse, and risky AI activities by using Microsoft Purview Audit, DSPM, and Compliance Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-sc-agents-step1
+platformId: c2064399-aae6-237e-f794-e0e67fbdc65d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: maximebombardier
+ms.author: maximeb
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Discover oversharing risks, sensitive info in Dataverse, and risky AI activities by using Microsoft Purview Audit, DSPM, and Compliance Manager.
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: maximeb
-ms.date: 2026-03-31T00:00:00.0000000Z
+ms.date: 2026-03-31T00:00:00Z
 audience: ITPro
 ms.topic: best-practice
 ms.service: purview
-ms.collection:
-- purview-deployment-models
+ms.collection: purview-deployment-models
 ai-usage: ai-assisted
-locale: en-us
 document_id: fe8ddbd2-4c96-7379-5a0a-d924320d00e6
 document_version_independent_id: fe8ddbd2-4c96-7379-5a0a-d924320d00e6
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-sc-agents-step1.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploymentmodels/depmod-sc-agents-step1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/deploymentmodels/depmod-sc-agents-step1.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0ceb3227-2ff7-4d97-8e75-3d7b9ccc937a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4d680e1a-c470-4772-a236-5c714bd09be0
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: c2064399-aae6-237e-f794-e0e67fbdc65d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-sc-agents-step1.md
 ---
 
-# Step 1: Discover risks and identify gaps - Secure and govern Microsoft 365 Copilot agents | Microsoft Learn
+# Step 1: Discover risks and identify gaps - Secure and govern Microsoft 365 Copilot agents
 
 This guide is divided into four steps:
 

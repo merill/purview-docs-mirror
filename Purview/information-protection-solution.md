@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Deploy an information protection solution with Microsoft Purview | Microsoft Learn
+description: Prescriptive guidance to deploy Microsoft Purview Information Protection for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/information-protection-solution
+platformId: 70cc433d-66f0-b28b-8780-780c9aed908b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2026-03-31T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-03-31T00:00:00Z
 audience: Admin
 ms.topic: solution-overview
 ms.service: purview
@@ -23,31 +24,23 @@ ms.collection:
 - m365solution-mip
 - zerotrust-solution
 - highpri
-description: Prescriptive guidance to deploy Microsoft Purview Information Protection for your organization.
-locale: en-us
 document_id: 9d025747-e7b7-0152-3d0a-922d5094c85f
 document_version_independent_id: 9d025747-e7b7-0152-3d0a-922d5094c85f
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/information-protection-solution.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: information-protection-solution
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/information-protection-solution.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 70cc433d-66f0-b28b-8780-780c9aed908b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/information-protection-solution.md
 ---
 
-# Deploy an information protection solution with Microsoft Purview | Microsoft Learn
+# Deploy an information protection solution with Microsoft Purview
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

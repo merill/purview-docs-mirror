@@ -1,17 +1,17 @@
 ---
-layout: Conceptual
 title: Consent to use use pay-as-you-go capabilities | Microsoft Learn
+description: Learn how enable the Microsoft Purview pay-as-you-go features via consent for existing Azure Purview and Microsoft Purview Insider Risk Management preview customers.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/purview-payg-consent-based-enablement
+platformId: a0a723eb-fc32-4634-a64e-51976563d216
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: None
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how enable the Microsoft Purview pay-as-you-go features via consent for existing Azure Purview and Microsoft Purview Insider Risk Management preview customers.
-f1.keywords:
-- NOCSH
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2025-04-08T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-04-08T00:00:00Z
 ms.service: purview
 ms.subservice: purview-portal
 audience: ITPro
@@ -23,30 +23,23 @@ ms.custom:
 - admindeeplinkCOMPLIANCE
 - intro-overview
 - sfi-ga-nochange
-locale: en-us
 document_id: 286857de-0308-3aad-a49e-54edd0e9bb8b
 document_version_independent_id: 286857de-0308-3aad-a49e-54edd0e9bb8b
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview-payg-consent-based-enablement.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: purview-payg-consent-based-enablement
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/purview-payg-consent-based-enablement.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: a0a723eb-fc32-4634-a64e-51976563d216
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/purview-payg-consent-based-enablement.md
 ---
 
-# Consent to use use pay-as-you-go capabilities | Microsoft Learn
+# Consent to use use pay-as-you-go capabilities
 
 Applies to:
 

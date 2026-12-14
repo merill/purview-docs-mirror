@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Learn about retention for Copilot and AI apps | Microsoft Learn
+description: Learn about Microsoft 365 retention policies that apply to Copilot and AI apps so you can automatically retain or delete Copilot messages for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/retention-policies-copilot
+platformId: 6232dfe2-c3fa-d651-4508-4a7b40eec254
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2025-09-23T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-09-23T00:00:00Z
 ms.update-cycle: 180-days
 audience: Admin
 ms.topic: concept-article
@@ -25,31 +26,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-description: Learn about Microsoft 365 retention policies that apply to Copilot and AI apps so you can automatically retain or delete Copilot messages for your organization.
-locale: en-us
 document_id: 149538d3-5039-fbef-f30b-937486eba010
 document_version_independent_id: 149538d3-5039-fbef-f30b-937486eba010
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/retention-policies-copilot.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: retention-policies-copilot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/retention-policies-copilot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: 6232dfe2-c3fa-d651-4508-4a7b40eec254
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/retention-policies-copilot.md
 ---
 
-# Learn about retention for Copilot and AI apps | Microsoft Learn
+# Learn about retention for Copilot and AI apps
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

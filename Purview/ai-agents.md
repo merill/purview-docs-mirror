@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Use Microsoft Purview to manage data security & compliance for AI agents | Microsoft Learn
+description: Use Microsoft Purview to help you protect and manage data security and compliance protections for AI agents.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/ai-agents
+platformId: 58aa4a5d-b9dc-1b56-9762-aa664008c819
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
 ms.reviewer: minz
 ms.service: purview
-ms.date: 2026-05-27T00:00:00.0000000Z
+ms.date: 2026-05-27T00:00:00Z
 ms.update-cycle: 180-days
 audience: Admin
 ms.topic: concept-article
@@ -18,31 +20,23 @@ ms.collection:
 - highpri
 - m365copilot
 - msec-ai-copilot
-description: Use Microsoft Purview to help you protect and manage data security and compliance protections for AI agents.
-locale: en-us
 document_id: e722fae6-d5db-991c-cd4a-ab2bcaccbc3b
 document_version_independent_id: e722fae6-d5db-991c-cd4a-ab2bcaccbc3b
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ai-agents.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ai-agents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/ai-agents.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 58aa4a5d-b9dc-1b56-9762-aa664008c819
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/ai-agents.md
 ---
 
-# Use Microsoft Purview to manage data security & compliance for AI agents | Microsoft Learn
+# Use Microsoft Purview to manage data security & compliance for AI agents
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

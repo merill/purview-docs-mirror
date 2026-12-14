@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Build custom assessments (preview) in Microsoft Purview Compliance Manager | Microsoft Learn
+description: Build custom assessments (preview) by adding or modifying controls and improvement actions with Microsoft Purview Compliance Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/compliance-manager-assessments-custom
+platformId: e4ca9ebc-d326-ce62-cc03-69b12e5d92db
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
-ms.date: 2024-11-27T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-11-27T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -22,31 +23,23 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-description: Build custom assessments (preview) by adding or modifying controls and improvement actions with Microsoft Purview Compliance Manager.
-locale: en-us
 document_id: 3469b96e-ede1-6a87-ccd0-1c8cf93bc56c
 document_version_independent_id: 3469b96e-ede1-6a87-ccd0-1c8cf93bc56c
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/compliance-manager-assessments-custom.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: compliance-manager-assessments-custom
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/compliance-manager-assessments-custom.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/eab1aabc-e18c-405b-ac29-e35eb0b15e3b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/574d2eb1-e22a-49c0-b4eb-64e86dbeee6b
-platformId: e4ca9ebc-d326-ce62-cc03-69b12e5d92db
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/compliance-manager-assessments-custom.md
 ---
 
-# Build custom assessments (preview) in Microsoft Purview Compliance Manager | Microsoft Learn
+# Build custom assessments (preview) in Microsoft Purview Compliance Manager
 
 Compliance Manager provides the option to modify a regulatory template by adding controls and improvement actions to suit your needs for building a custom assessment. First you copy a regulation, then add controls and improvement actions and services, then publish it so that you can start using it for assessments. This article explains how to copy and modify a regulation in order to create a customized assessment.
 

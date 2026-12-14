@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Technical reference details about encryption | Microsoft Learn
+description: Learn about the various certificates, technologies, and Transport Layer Security (TLS) cipher suites used for encryption in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/technical-reference-details-about-encryption
+platformId: 7df9fccf-a8eb-b96a-0834-a82640c8d379
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-11-12T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-11-12T00:00:00Z
 audience: ITPro
 ms.topic: reference
 ms.service: purview
@@ -22,36 +23,24 @@ ms.collection:
 search.appverid:
 - MET150
 - MOE150
-description: Learn about the various certificates, technologies, and Transport Layer Security (TLS) cipher suites used for encryption in Microsoft 365.
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: cb433e3c-42fb-682f-202b-688ca03151ae
 document_version_independent_id: cb433e3c-42fb-682f-202b-688ca03151ae
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/technical-reference-details-about-encryption.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: technical-reference-details-about-encryption
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/technical-reference-details-about-encryption.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e93f3d5f-c77d-4365-a7fb-c9f2234416c7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/62e8d07a-cc62-4934-b30b-e168a571e51d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: 7df9fccf-a8eb-b96a-0834-a82640c8d379
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/technical-reference-details-about-encryption.md
 ---
 
-# Technical reference details about encryption | Microsoft Learn
+# Technical reference details about encryption
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

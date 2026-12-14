@@ -1,50 +1,39 @@
 ---
-layout: Conceptual
 title: Deploy and use Data Security Posture Management | Microsoft Learn
+description: Learn how to deploy and use Microsoft Purview Data Security Posture Management (DSPM) with step-by-step guidance.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-dspm-intro
+platformId: 1bb0c181-348a-064f-3dea-ed7519f43a54
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: maximebombardier
+ms.author: maximeb
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to deploy and use Microsoft Purview Data Security Posture Management (DSPM) with step-by-step guidance.
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: maximeb
-ms.date: 2026-03-31T00:00:00.0000000Z
+ms.date: 2026-03-31T00:00:00Z
 audience: ITPro
 ms.topic: best-practice
 ms.service: purview
-ms.collection:
-- purview-deployment-models
+ms.collection: purview-deployment-models
 ai-usage: ai-assisted
-locale: en-us
 document_id: 572a878f-36f8-7bc2-e26c-0e1246357d30
 document_version_independent_id: 572a878f-36f8-7bc2-e26c-0e1246357d30
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-dspm-intro.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploymentmodels/depmod-dspm-intro
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/deploymentmodels/depmod-dspm-intro.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: 1bb0c181-348a-064f-3dea-ed7519f43a54
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-dspm-intro.md
 ---
 
-# Deploy and use Data Security Posture Management | Microsoft Learn
+# Deploy and use Data Security Posture Management
 
 Microsoft Purview Data Security Posture Management (DSPM) provides a centralized view of your organization's data security posture. DSPM helps you understand your data landscape, identify risks, and take action by providing analytics reports, trends, and actionable recommendations for creating Data Loss Prevention (DLP) and Insider Risk Management policies.
 

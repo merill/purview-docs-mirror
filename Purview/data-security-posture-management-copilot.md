@@ -1,15 +1,16 @@
 ---
-layout: Conceptual
 title: Use Microsoft Security Copilot with Data Security Posture Management - (classic) | Microsoft Learn
+description: Learn how to use Microsoft Security Copilot with Data Security Posture Management (classic).
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-security-posture-management-copilot
+platformId: 0b791919-b3bb-35e5-c0e8-2dd7d20fe67c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to use Microsoft Security Copilot with Data Security Posture Management (classic).
-ms.author: TracyP
-author: MSFTTracyP
-manager: laurawi
-ms.date: 2025-12-15T00:00:00.0000000Z
+ms.date: 2025-12-15T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: purview
@@ -20,34 +21,24 @@ ms.collection:
 search.appverid:
 - MOE150
 - MET150
-f1.keywords:
-- NOCSH
-locale: en-us
+f1.keywords: NOCSH
 document_id: 66d8b373-b3a0-d538-61db-897c689c6961
 document_version_independent_id: 66d8b373-b3a0-d538-61db-897c689c6961
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-security-posture-management-copilot.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-security-posture-management-copilot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-security-posture-management-copilot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 0b791919-b3bb-35e5-c0e8-2dd7d20fe67c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-security-posture-management-copilot.md
 ---
 
-# Use Microsoft Security Copilot with Data Security Posture Management - (classic) | Microsoft Learn
+# Use Microsoft Security Copilot with Data Security Posture Management - (classic)
 
 Note
 

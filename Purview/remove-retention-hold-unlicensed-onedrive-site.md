@@ -1,47 +1,41 @@
 ---
-layout: Conceptual
 title: Remove a retention hold from an unlicensed OneDrive site | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/purview/remove-retention-hold-unlicensed-onedrive-site
-breadcrumb_path: /purview/breadcrumb/toc.json
-feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
 description: Learn how to use Security & Compliance PowerShell to remove a blocking retention hold from an unlicensed OneDrive for Business site and allow its deletion.
+canonicalUrl: https://learn.microsoft.com/en-us/purview/remove-retention-hold-unlicensed-onedrive-site
+platformId: 3e1320df-f303-64c8-5009-4d51ea0ee486
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
 author: prateekbhamri
 ms.author: pbhamri
+breadcrumb_path: /purview/breadcrumb/toc.json
+feedback_system: Standard
 manager: rasrivas
-ms.date: 2026-08-17T00:00:00.0000000Z
+ms.date: 2026-08-17T00:00:00Z
 ai-usage: ai-generated
 audience: Admin
 ms.topic: how-to
 ms.service: purview
 ms.subservice: purview-data-lifecycle-management
-ms.collection:
-- purview-compliance
+ms.collection: purview-compliance
 ms.custom: msecd-doc-authoring-1023
-locale: en-us
 document_id: 91296eae-24d9-f90a-58b4-8dc9f6496980
 document_version_independent_id: 91296eae-24d9-f90a-58b4-8dc9f6496980
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/remove-retention-hold-unlicensed-onedrive-site.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remove-retention-hold-unlicensed-onedrive-site
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/remove-retention-hold-unlicensed-onedrive-site.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 3e1320df-f303-64c8-5009-4d51ea0ee486
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/remove-retention-hold-unlicensed-onedrive-site.md
 ---
 
-# Remove a retention hold from an unlicensed OneDrive site | Microsoft Learn
+# Remove a retention hold from an unlicensed OneDrive site
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

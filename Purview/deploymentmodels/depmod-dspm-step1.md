@@ -1,50 +1,39 @@
 ---
-layout: Conceptual
 title: 'Step 1: Establish foundational elements - Deploy and use Data Security Posture Management | Microsoft Learn'
+description: Identify sensitive information types, configure labeling, define an Insider Risk Management program, and enable Microsoft Security Copilot for DSPM.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-dspm-step1
+platformId: f8dabd17-13be-225e-ed65-bbc8acb15161
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: maximebombardier
+ms.author: maximeb
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Identify sensitive information types, configure labeling, define an Insider Risk Management program, and enable Microsoft Security Copilot for DSPM.
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
 ms.reviewer: maximeb
-ms.date: 2026-03-31T00:00:00.0000000Z
+ms.date: 2026-03-31T00:00:00Z
 audience: ITPro
 ms.topic: best-practice
 ms.service: purview
-ms.collection:
-- purview-deployment-models
+ms.collection: purview-deployment-models
 ai-usage: ai-assisted
-locale: en-us
 document_id: d4effffb-20b1-7023-6472-8f47e07ddf20
 document_version_independent_id: d4effffb-20b1-7023-6472-8f47e07ddf20
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-dspm-step1.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploymentmodels/depmod-dspm-step1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/deploymentmodels/depmod-dspm-step1.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: f8dabd17-13be-225e-ed65-bbc8acb15161
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/deploymentmodels/depmod-dspm-step1.md
 ---
 
-# Step 1: Establish foundational elements - Deploy and use Data Security Posture Management | Microsoft Learn
+# Step 1: Establish foundational elements - Deploy and use Data Security Posture Management
 
 This guide is divided into four steps:
 

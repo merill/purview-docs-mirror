@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: API authentication for Microsoft Purview data planes | Microsoft Learn
+description: Learn how to authenticate APIs to access the contents of your Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/data-gov-api-rest-data-plane
+platformId: cf119bf6-4295-6cf4-7988-acd08c461daf
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: blessonj
+ms.author: blessonj
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-f1.keywords:
-- NOCSH
-ms.author: chvukosw
-author: chvukosw
-manager: laurawi
+f1.keywords: NOCSH
 ms.reviewer: blessonj
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
 audience: Admin
 ms.topic: concept-article
 ms.service: purview
 ms.subservice: purview-data-map
-ms.collection: 
+ms.collection: ''
 search.appverid:
 - MET150
 - MOE150
-description: Learn how to authenticate APIs to access the contents of your Microsoft Purview.
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
-locale: en-us
 document_id: 07dfe94b-c677-de6d-7839-d34aec00e2fa
 document_version_independent_id: 07dfe94b-c677-de6d-7839-d34aec00e2fa
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-gov-api-rest-data-plane.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-gov-api-rest-data-plane
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/data-gov-api-rest-data-plane.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: cf119bf6-4295-6cf4-7988-acd08c461daf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/data-gov-api-rest-data-plane.md
 ---
 
-# API authentication for Microsoft Purview data planes | Microsoft Learn
+# API authentication for Microsoft Purview data planes
 
 Important
 

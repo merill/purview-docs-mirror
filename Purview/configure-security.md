@@ -1,42 +1,36 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Purview for increased security | Microsoft Learn
+description: Learn how to improve your data security posture with Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/configure-security
+platformId: cd7b4f40-768f-fc9f-c7dd-93f8900e2d26
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-description: Learn how to improve your data security posture with Microsoft Purview.
 ms.service: purview
 ms.topic: concept-article
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ai-usage: ai-assisted
-ms.author: tracyp
-author: MSFTTracyP
-manager: laurawi
-locale: en-us
 document_id: f355d0dd-472b-accc-46ce-0f875530f466
 document_version_independent_id: f355d0dd-472b-accc-46ce-0f875530f466
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/configure-security.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/configure-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: cd7b4f40-768f-fc9f-c7dd-93f8900e2d26
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/configure-security.md
 ---
 
-# Configure Microsoft Purview for increased security | Microsoft Learn
+# Configure Microsoft Purview for increased security
 
 In Microsoft Purview, we group our security recommendations into multiple themes based on the Secure Future Initiative (SFI). This structure allows organizations to logically break up projects into related consumable chunks.
 

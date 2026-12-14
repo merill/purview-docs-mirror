@@ -1,54 +1,42 @@
 ---
-layout: Conceptual
 title: Manage Customer Key encryption policies - Microsoft Purview | Microsoft Learn
+description: After you set up Customer Key, learn how to manage it by restoring Azure Key Vault keys, managing permissions, and creating and assigning data encryption policies.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/customer-key-manage
+platformId: 6cf30564-b6ed-27cf-9911-8edf4a11a504
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-ms.author: kreagle
-author: k-reagle
-manager: laurawi
-ms.date: 2026-06-22T00:00:00.0000000Z
+ms.date: 2026-06-22T00:00:00Z
 ms.reviewer: chrwarren
 audience: Admin
 ms.topic: how-to
 ms.service: purview
 ms.subservice: purview-encryption
-search.appverid:
-- MET150
-ms.collection:
-- purview-compliance
-description: After you set up Customer Key, learn how to manage it by restoring Azure Key Vault keys, managing permissions, and creating and assigning data encryption policies.
+search.appverid: MET150
+ms.collection: purview-compliance
 ms.custom: msecd-doc-authoring-1014, sfi-ga-nochange, sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1ed160f0-703f-e23e-3db4-e883a04a926f
 document_version_independent_id: 1ed160f0-703f-e23e-3db4-e883a04a926f
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/customer-key-manage.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: customer-key-manage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/customer-key-manage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 6cf30564-b6ed-27cf-9911-8edf4a11a504
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/customer-key-manage.md
 ---
 
-# Manage Customer Key encryption policies - Microsoft Purview | Microsoft Learn
+# Manage Customer Key encryption policies - Microsoft Purview
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*

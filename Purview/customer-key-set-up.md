@@ -1,51 +1,41 @@
 ---
-layout: Conceptual
 title: Set up Customer Key - Microsoft Purview | Microsoft Learn
+description: This article describes the steps to create and configure the required Azure resources and then provides the steps to set up Customer Key.
 canonicalUrl: https://learn.microsoft.com/en-us/purview/customer-key-set-up
+platformId: 2e6c71cd-c413-f6fd-de69-4311fa52c47e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Purview
+page_type: conceptual
+author: nickjrobinson
+ms.author: nickrob
 breadcrumb_path: /purview/breadcrumb/toc.json
 feedback_system: Standard
-uhfHeaderId: MSDocsHeader-Purview
-ms.author: kreagle
-ms.date: 2025-09-08T00:00:00.0000000Z
-author: k-reagle
-manager: laurawi
+ms.date: 2025-09-08T00:00:00Z
 ms.reviewer: chrwarren
 audience: Admin
 ms.topic: install-set-up-deploy
 ms.service: purview
 ms.subservice: purview-encryption
-search.appverid:
-- MET150
-ms.collection:
-- purview-compliance
-description: This article describes the steps to create and configure the required Azure resources and then provides the steps to set up Customer Key.
+search.appverid: MET150
+ms.collection: purview-compliance
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 4e9c6974-b9b2-e8c5-218c-7bfa070748a7
 document_version_independent_id: 4e9c6974-b9b2-e8c5-218c-7bfa070748a7
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/customer-key-set-up.md
 site_name: Docs
 depot_name: MSDN.Purview
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: customer-key-set-up
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Purview/customer-key-set-up.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 2e6c71cd-c413-f6fd-de69-4311fa52c47e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/customer-key-set-up.md
 ---
 
-# Set up Customer Key - Microsoft Purview | Microsoft Learn
+# Set up Customer Key - Microsoft Purview
 
 > 
 > *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*
