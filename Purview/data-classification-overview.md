@@ -61,8 +61,6 @@ Important
 
 The new Classifiers experience in Microsoft Purview is in preview and is available alongside the existing classification experiences. Classifiers you create, edit, or delete in either experience are reflected in the other. Features and functionality in the new experience might change before general availability.
 
-**Known issue:** When training fails, the new Classifiers experience continues to show the trainable classifier as training. To see the failed status, open the classic Trainable classifiers page.
-
 Explore the following classification types and related capabilities.
 
 ### Sensitive information types
