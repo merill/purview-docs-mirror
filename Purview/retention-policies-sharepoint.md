@@ -14,6 +14,8 @@ f1.keywords: NOCSH
 ms.date: 2025-09-22T00:00:00Z
 audience: Admin
 ms.topic: concept-article
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1033
 ms.service: purview
 ms.subservice: purview-data-lifecycle-management
 ms.collection:
@@ -64,6 +66,8 @@ All files stored in SharePoint (and SharePoint Embedded) or OneDrive sites can b
 The following files can be deleted:
 
 - When you use a retention policy: All files in document libraries, which include any automatically created SharePoint document libraries, such as **Site Assets**.
+
+    Retention policies don't delete files in the following library types: web page libraries and XML form libraries.
 - When you use retention labels: All files in all document libraries, and all files at the root level that aren't in a folder.
 
 Tip
@@ -83,7 +87,7 @@ When you apply a retention label to a supported list item that has a document at
 
 Retention settings from both retention policies and retention labels don't apply to organizing structures that include libraries, lists, folders, and Loop workspaces.
 
-For retention policies and label policies: SharePoint sites must be indexed for the retention settings to be applied. However, if items in SharePoint document libraries are configured to not appear in search results, this configuration doesn't exclude files from the retention settings.
+For retention policies and label policies: SharePoint sites must be indexed for retention settings to be applied. If a document library is set so its items don't appear in search results, files in that library are still retained, but they aren't deleted at the end of the retention period.
 
 If a site is configured with the [Set-SPOSite](/en-us/powershell/module/sharepoint-online/set-sposite) parameter *LockState* that's set to NoAccess or ReadOnly, items in that site can't be deleted with this site configuration.
 
