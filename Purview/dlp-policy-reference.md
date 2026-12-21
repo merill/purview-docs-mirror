@@ -384,7 +384,7 @@ When you select multiple locations for a policy, a "no" value for a content defi
 | On-premises repositories | Yes | Yes | No |
 | Fabric and Power BI | Yes | Yes | No |
 | Microsoft 365 Copilot (preview) | No | Yes | No |
-| Managed cloud apps | Yes | No | No |
+| Managed cloud apps | Yes | Yes | No |
 | Unmanaged cloud apps | Yes | Yes | No |
 
 DLP supports using trainable classifiers as a condition to detect sensitive information. Content can be defined by trainable classifiers in Exchange, SharePoint sites, OneDrive accounts, Teams Chat and Channels, Devices, and unmanaged cloud apps. For more information, see [Trainable Classifiers](trainable-classifiers-learn-about).
