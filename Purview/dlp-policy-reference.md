@@ -260,7 +260,7 @@ If you choose to include specific distribution groups in Exchange, the DLP polic
 
 | Group Type | Membership Type | Supported during Policy Creation | Supported during Rule Evaluation | Notes |
 | --- | --- | --- | --- | --- |
-| Non-Mail Enabled Security Groups | Assigned | Yes | No | Enabled for specific customers only |
+| Non-Mail Enabled Security Groups | Assigned | Yes | No |  |
 | Non-Mail Enabled Security Groups | Dynamic | Yes | No |  |
 | Mail-Enabled Security Groups | Assigned | Yes | Yes |  |
 | Distribution Groups | Assigned | Yes | Yes |  |
