@@ -26,7 +26,7 @@ ms.assetid: e2a789f2-9962-4960-9fd4-a00aa063559e
 ms.custom:
 - seo-marvel-apr2020
 - sfi-ga-nochange
-- msecd-doc-authoring-1030
+- msecd-doc-authoring-1033
 document_id: e0c30e53-4e1e-cd3d-5f85-5477bab31eb3
 document_version_independent_id: e0c30e53-4e1e-cd3d-5f85-5477bab31eb3
 original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/enable-autoexpanding-archiving.md
@@ -77,9 +77,6 @@ If auto-expanding archiving is already enabled, no additional configuration or p
 
     - After you turn on auto-expanding archiving for your organization or for a specific user, it can't be turned off.
     - Administrators can't adjust the storage quota for auto-expanding archiving.
-    - Auto-expanding archiving prevents you from recovering or restoring an [inactive mailbox](inactive-mailboxes-in-office-365#what-are-inactive-mailboxes). This means if you enable auto-expanding archiving for a mailbox, and the mailbox becomes inactive in the future, you won't be able to [recover the inactive mailbox](recover-an-inactive-mailbox) or [restore it](restore-an-inactive-mailbox).
-
-        After you enable auto-expanding archiving for an inactive mailbox, the only way to recover data is by using the content search tool in the Microsoft Purview portal to export the data from the mailbox and import to another mailbox. For more information, see the [Inactive mailboxes and auto-expanding archives](inactive-mailboxes-in-office-365#inactive-mailboxes-and-auto-expanding-archives).
 - To enable auto-expanding archiving, you must be a global administrator in your organization or a member of the Organization Management role group in your Exchange Online organization. Alternately, to enable auto-expanding archiving for specific users, you must be a member of a role group that includes the Mail Recipients role.
 - A user's mailbox must already be [enabled for archive](enable-archive-mailboxes) before you can enable auto-expanding archiving.
 - After you turn on auto-expanding archiving, an archive mailbox is converted to an auto-expanding archive when the archive mailbox (including the Recoverable Items folder) reaches 90 GB. It can take up to 30 days for the additional storage space to be provisioned.
