@@ -16,6 +16,8 @@ audience: Admin
 ms.topic: reference
 ms.service: purview
 ms.subservice: purview-data-lifecycle-management
+ms.custom: msecd-doc-authoring-1033
+ai-usage: ai-assisted
 ms.collection:
 - purview-compliance
 - SPO_Content
@@ -43,6 +45,19 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blo
 Use the following sections to identify the main PowerShell cmdlets that are available for retention policies and retention labels that you might need for configuration at-scale, automated scripts, or advanced configuration scenarios. For the full list of cmdlets, see the [policy-and-compliance-retention list](/en-us/powershell/module/exchange#policy-and-compliance-retention) from the PowerShell documentation.
 
 Before you use these cmdlets, you must first [connect to Security & Compliance PowerShell](/en-us/powershell/exchange/connect-to-scc-powershell).
+
+Note
+
+If you plan on running retention cmdlets, the connection must meet the following requirements:
+
+- Version 3.9.0 (August 2025) or later of the Exchange Online PowerShell module.
+- The connect command must include the *EnableSearchOnlySession* switch.
+
+If your Security & Compliance PowerShell connection doesn't meet these requirements, you receive the following error when you try to run retention cmdlets:
+
+`Please close the current PowerShell session and open a new session using Connect-IPPSSession with the -EnableSearchOnlySession flag. This requires using ExchangeOnlineManagement v3.9.0 or higher.`
+
+The minimum module version 3.9.0 described in this section applies to connections that use interactive sign-in. App-only authentication for retention cmdlets is unsupported. For existing app-only automations that continue to use this configuration, use module version 3.10.1 or later and include the *EnableSearchOnlySession* switch.
 
 In the descriptions that follow, a policy for retention can refer to a retention policy (no labels), or a retention label policy. Each policy defines whether it's static or adaptive and the locations for the policy to be applied.
 
